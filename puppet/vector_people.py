@@ -777,7 +777,8 @@ def _item(item, hx, hy, f):
     cv = V.cv
     cv.save()
     cv.translate(hx, hy)
-    cv.scale(ITEM_SCALE, ITEM_SCALE)
+    k = 1.0 if item in DZ.PROPS else ITEM_SCALE     # designed/built-in props already carry their own bigger size
+    cv.scale(k, k)
     cv.translate(-hx, -hy)
     try:
         _item_base(item, hx, hy, f)

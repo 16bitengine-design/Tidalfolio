@@ -59,6 +59,42 @@
    },
    "things": [
     {
+     "type": "prop",
+     "id": "bgs0_0",
+     "item": "bg_lamp",
+     "x": 330.0,
+     "y": 1150.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs0_1",
+     "item": "bg_tree",
+     "x": 560.0,
+     "y": 1168.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs0_2",
+     "item": "bg_flowers",
+     "x": 120.0,
+     "y": 1195.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
      "type": "human",
      "id": "farmer",
      "scale": 1.0,
@@ -286,6 +322,54 @@
     }
    },
    "things": [
+    {
+     "type": "prop",
+     "id": "bgs1_0",
+     "item": "bg_lamp",
+     "x": 70.0,
+     "y": 1150.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs1_1",
+     "item": "bg_tree_gold",
+     "x": 590.0,
+     "y": 1168.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs1_2",
+     "item": "bg_bush",
+     "x": 330.0,
+     "y": 1195.0,
+     "scale": 0.6375,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "prop0",
+     "item": "bg_cat",
+     "x": 130.0,
+     "y": 1240.0,
+     "scale": 1.0,
+     "face": 1,
+     "show": [
+      "@stray cats"
+     ]
+    },
     {
      "type": "human",
      "id": "boy",
@@ -583,6 +667,42 @@
    "things": [
     {
      "type": "prop",
+     "id": "bgs3_0",
+     "item": "bg_lamp",
+     "x": 330.0,
+     "y": 1150.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs3_1",
+     "item": "bg_tree",
+     "x": 560.0,
+     "y": 1168.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs3_2",
+     "item": "bg_flowers",
+     "x": 120.0,
+     "y": 1195.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
      "id": "prop0",
      "item": "soup",
      "x": 470.0,
@@ -806,6 +926,42 @@
    "things": [
     {
      "type": "prop",
+     "id": "bgs4_0",
+     "item": "bg_lamp",
+     "x": 560.0,
+     "y": 1150.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs4_1",
+     "item": "bg_pine",
+     "x": 30.0,
+     "y": 1168.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs4_2",
+     "item": "bg_bush",
+     "x": 330.0,
+     "y": 1195.0,
+     "scale": 0.6375,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
      "id": "prop0",
      "item": "soup",
      "x": 300.0,
@@ -816,7 +972,7 @@
     {
      "type": "human",
      "id": "grandmother",
-     "scale": 1.0,
+     "scale": 0.92,
      "face": 1,
      "show": [
       -0.1,
@@ -875,8 +1031,68 @@
     },
     {
      "type": "human",
+     "id": "farmer",
+     "scale": 0.92,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "farmer",
+     "gender": "male",
+     "age": "adult",
+     "skin": "light",
+     "hair": "brown",
+     "extras": [],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "offer",
+     "seed": 39,
+     "carry": "none",
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 1.5
+      }
+     },
+     "t_offset": 1.85,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        4.6,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        5.5,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 300.0
+    },
+    {
+     "type": "human",
      "id": "boy",
-     "scale": 1.0,
+     "scale": 0.92,
      "face": -1,
      "show": [
       -0.1,
@@ -1010,6 +1226,42 @@
     }
    },
    "things": [
+    {
+     "type": "prop",
+     "id": "bgs5_0",
+     "item": "bg_lamp",
+     "x": 70.0,
+     "y": 1150.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs5_1",
+     "item": "bg_tree_gold",
+     "x": 590.0,
+     "y": 1168.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs5_2",
+     "item": "bg_bush",
+     "x": 330.0,
+     "y": 1195.0,
+     "scale": 0.6375,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
     {
      "type": "human",
      "id": "boy",
@@ -1158,6 +1410,42 @@
     }
    },
    "things": [
+    {
+     "type": "prop",
+     "id": "bgs6_0",
+     "item": "bg_lamp",
+     "x": 330.0,
+     "y": 1150.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs6_1",
+     "item": "bg_tree",
+     "x": 560.0,
+     "y": 1168.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs6_2",
+     "item": "bg_flowers",
+     "x": 120.0,
+     "y": 1195.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
     {
      "type": "prop",
      "id": "prop0",
@@ -1424,6 +1712,42 @@
    "things": [
     {
      "type": "prop",
+     "id": "bgs7_0",
+     "item": "bg_lamp",
+     "x": 70.0,
+     "y": 1150.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs7_1",
+     "item": "bg_tree",
+     "x": 590.0,
+     "y": 1168.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs7_2",
+     "item": "bg_bush",
+     "x": 330.0,
+     "y": 1195.0,
+     "scale": 0.6375,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
      "id": "prop0",
      "item": "soup",
      "x": 470.0,
@@ -1572,6 +1896,42 @@
    "things": [
     {
      "type": "prop",
+     "id": "bgs8_0",
+     "item": "bg_lamp",
+     "x": 560.0,
+     "y": 1150.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs8_1",
+     "item": "bg_pine",
+     "x": 30.0,
+     "y": 1168.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs8_2",
+     "item": "bg_bush",
+     "x": 330.0,
+     "y": 1195.0,
+     "scale": 0.6375,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
      "id": "prop0",
      "item": "soup",
      "x": 470.0,
@@ -1714,6 +2074,42 @@
     }
    },
    "things": [
+    {
+     "type": "prop",
+     "id": "bgs9_0",
+     "item": "bg_lamp",
+     "x": 330.0,
+     "y": 1150.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs9_1",
+     "item": "bg_tree",
+     "x": 560.0,
+     "y": 1168.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs9_2",
+     "item": "bg_flowers",
+     "x": 120.0,
+     "y": 1195.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
     {
      "type": "human",
      "id": "boy",
@@ -1985,6 +2381,42 @@
    },
    "things": [
     {
+     "type": "prop",
+     "id": "bgs11_0",
+     "item": "bg_lamp",
+     "x": 70.0,
+     "y": 1150.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs11_1",
+     "item": "bg_tree",
+     "x": 590.0,
+     "y": 1168.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs11_2",
+     "item": "bg_bush",
+     "x": 330.0,
+     "y": 1195.0,
+     "scale": 0.6375,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
      "type": "human",
      "id": "grandmother",
      "scale": 1.0,
@@ -2181,6 +2613,136 @@
     }
    },
    "things": [
+    {
+     "type": "prop",
+     "id": "bgs12_0",
+     "item": "bg_lamp",
+     "x": 330.0,
+     "y": 1150.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs12_1",
+     "item": "bg_tree",
+     "x": 560.0,
+     "y": 1168.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs12_2",
+     "item": "bg_flowers",
+     "x": 120.0,
+     "y": 1195.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "human",
+     "id": "bg12_0",
+     "scale": 0.52,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "mother",
+     "gender": "male",
+     "age": "adult",
+     "skin": "fair",
+     "hair": "black",
+     "extras": [],
+     "eye": "open",
+     "brow": [
+      0,
+      0
+     ],
+     "mood": "neutral",
+     "action": "stand",
+     "seed": 46,
+     "carry": "none",
+     "bounce": {
+      "sin": {
+       "amp": 1.5,
+       "rate": 2.5,
+       "phase": 1.0
+      }
+     },
+     "t_offset": 4.4399999999999995,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        2.5,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        3.6999999999999997,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1170.0,
+     "x": {
+      "kf": [
+       [
+        0,
+        300.0
+       ],
+       [
+        "@end",
+        190.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "prop",
+     "id": "bgthing12",
+     "item": "bg_bus",
+     "face": 1,
+     "show": [
+      -0.1
+     ],
+     "scale": 0.62,
+     "y": 1140.0,
+     "x": {
+      "kf": [
+       [
+        0,
+        -260.0
+       ],
+       [
+        "@end",
+        920.0
+       ]
+      ]
+     }
+    },
     {
      "type": "prop",
      "id": "prop0",
