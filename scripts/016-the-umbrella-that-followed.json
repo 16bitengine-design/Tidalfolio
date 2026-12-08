@@ -78,7 +78,18 @@
       -8
      ],
      "mood": "shocked",
-     "action": "stand",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@opened",
+        "reach"
+       ]
+      ]
+     },
      "seed": 34,
      "carry": "none",
      "bounce": {

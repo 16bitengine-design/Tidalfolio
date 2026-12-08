@@ -77,6 +77,15 @@ def test_beat_rules_catch_an_idle_beat_a_crammed_beat_and_a_blur():
     assert SY.check_beats(ok) == []
 
 
+def test_autodirect_gives_the_doer_a_gesture_so_nobody_stands_idle():
+    s = _script("She opened the door and handed him the letter.", [_human("mother", "female", who="m"), _human("boy", x=470.0, who="b")])
+    assert SY.check_beats(s)
+    SY.autodirect(s)
+    m = [t for t in s["scenes"][0]["things"] if t.get("id") == "m"][0]
+    assert isinstance(m["action"], dict) and m["action"]["step"][-1][1] in ("reach", "offer")
+    assert not any("nobody on screen" in p for p in SY.check_beats(s))
+
+
 def test_the_writer_prompt_carries_the_beat_rules():
     from puppet import storywriter as W
     assert "BEATS (the picture must show every line)" in W._system_prompt_text(8, 14, 1)

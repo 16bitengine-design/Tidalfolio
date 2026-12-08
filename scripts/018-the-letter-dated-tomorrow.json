@@ -365,7 +365,18 @@
       0
      ],
      "mood": "neutral",
-     "action": "stand",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@took",
+        "reach"
+       ]
+      ]
+     },
      "seed": 12,
      "carry": "none",
      "bounce": {

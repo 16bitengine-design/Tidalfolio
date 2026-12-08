@@ -387,6 +387,39 @@ def _direct_objects(sc, si, changes):
             changes.append(f"scene {si + 1}: the {h.get('role')} now holds the {label} the narration names")
 
 
+GESTURE = {  # what a person's body does when the narration says they ... (names are the engine's own actions)
+    "reach": "opened shut grabbed took taken pulled pushed picked snatched reached knocked folded",
+    "offer": "handed gave passed threw",
+    "place": "put placed dropped poured sprinkled closed painted wrote mended swept stirred baked decorated",
+    "hold": "held carried lifted read",
+    "wrap": "hugged wrapped tied",
+    "point": "pointed",
+    "wave": "waved rang whistled blew",
+    "hop": "jumped climbed",
+    "wipe": "cried",
+    "laugh": "laughed",
+    "cower": "knelt bowed",
+}
+_VERB_GESTURE = {v: g for g, vs in GESTURE.items() for v in vs.split()}
+
+
+def _direct_gestures(sc, si, changes):
+    """nobody stands idle while the narration has them doing something: the doer's body does it, from that word on"""
+    nar = sc.get("narration", "")
+    text = _blank_quotes(nar)
+    done = set()
+    for m in DOING.finditer(text):
+        g = _VERB_GESTURE.get(m.group(0).lower())
+        h = _subject(sc, text, m.start())
+        if not g or h is None or id(h) in done or not isinstance(h.get("action"), str) or h.get("action") != "stand" or _moving(h):
+            continue
+        if NEGATED.search(text[max(0, m.start() - 22):m.start()]):
+            continue
+        h["action"] = {"step": [[0, "stand"], ["@" + _uniq(nar, m.start()), g]]}
+        done.add(id(h))
+        changes.append(f"scene {si + 1}: the {h.get('role')} now '{g}' where the narration says '{m.group(0)}' (nobody stands idle)")
+
+
 def _direct_place(sc, si, changes):
     pl = _wrong_place(sc)
     if not pl:
@@ -414,6 +447,7 @@ def autodirect(script):
         _direct_people(sc, si, changes)
         _direct_motion(sc, si, changes)
         _direct_objects(sc, si, changes)
+        _direct_gestures(sc, si, changes)
     return changes
 
 
