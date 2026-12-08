@@ -566,7 +566,7 @@
   },
   {
    "narration": "By noon the office was empty, except for the boss and one very loud clock, ticking away.",
-   "world": "toon_dusk_office",
+   "world": "toon_day_office",
    "camera": {
     "x": 300,
     "y": 1100,
@@ -1014,7 +1014,7 @@
   },
   {
    "narration": "The next morning he trudged to work slower than ever, wondering if anyone would ever come back.",
-   "world": "toon_dusk_street",
+   "world": "toon_dawn_street",
    "camera": {
     "x": 300,
     "y": 1100,
@@ -1249,7 +1249,18 @@
       ]
      },
      "y": 1240.0,
-     "x": 130.0
+     "x": {
+      "kf": [
+       [
+        "@Then",
+        130.0
+       ],
+       [
+        "@end-1.0",
+        470.0
+       ]
+      ]
+     }
     },
     {
      "type": "human",
@@ -1577,7 +1588,18 @@
      "mood": "sad",
      "action": "wipe",
      "seed": 6,
-     "carry": "none",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@He",
+        "cup"
+       ]
+      ]
+     },
      "tear": {
       "kf": [
        [

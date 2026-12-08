@@ -872,6 +872,18 @@
    },
    "things": [
     {
+     "type": "prop",
+     "id": "sync5_window",
+     "item": "window",
+     "x": 130.0,
+     "y": 1240.0,
+     "scale": 1.0,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
      "type": "human",
      "id": "man",
      "scale": 1.0,
@@ -1014,7 +1026,7 @@
   },
   {
    "narration": "By afternoon he gave up and trudged home, with the umbrella drifting after him like a tired shadow.",
-   "world": "toon_dusk_street",
+   "world": "toon_day_street",
    "camera": {
     "x": 300,
     "y": 1100,
@@ -1985,7 +1997,7 @@
   },
   {
    "narration": "After that, on every sunny morning, it opened over him, and he simply smiled and let it.",
-   "world": "toon_sunset_home",
+   "world": "toon_dawn_home",
    "camera": {
     "x": {
      "lin": [

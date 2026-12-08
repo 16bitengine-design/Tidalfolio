@@ -22,7 +22,11 @@ def off_script(path):
     """the director's gate: plain-language problems if the narration names a physical thing (or the dark) that the picture does not show"""
     import json
     from puppet.audit import audit_script
-    return audit_script(json.loads(Path(path).read_text()))
+    from puppet.sync import autodirect
+    script = json.loads(Path(path).read_text())
+    if autodirect(script):                                     # show what the narrator says (motion, time of day, people, held things) before anything renders
+        Path(path).write_text(json.dumps(script, indent=1))
+    return audit_script(script)
 
 
 def main():

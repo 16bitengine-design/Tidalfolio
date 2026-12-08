@@ -976,7 +976,7 @@
   },
   {
    "narration": "He panicked and ran after her, turned left, and stumbled into a garden he had never seen.",
-   "world": "toon_day_street",
+   "world": "toon_day_park",
    "camera": {
     "x": 300,
     "y": 1100,
@@ -2323,7 +2323,7 @@
   },
   {
    "narration": "Next morning he took the long way round on purpose, arrived late, and wore a serene smile all day.",
-   "world": "toon_sunset_street",
+   "world": "toon_dawn_street",
    "camera": {
     "x": {
      "lin": [

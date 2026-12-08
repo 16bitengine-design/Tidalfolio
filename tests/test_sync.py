@@ -1,0 +1,90 @@
+"""The picture must show what the narrator says: motion, people, objects, time of day, place (puppet/sync.py).
+Run:  python tests/test_sync.py     (or pytest tests)"""
+import copy
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from puppet import audit, sync as SY   # noqa: E402
+
+
+def _human(role, gender="male", age="adult", x=300.0, who="a"):
+    return {"type": "human", "id": who, "role": role, "gender": gender, "age": age, "x": x, "y": 1240.0, "face": 1, "carry": "none"}
+
+
+def _script(narr, humans, world="toon_day_street"):
+    return {"engine": "puppet", "scenes": [{"narration": narr, "world": world, "things": humans, "popups": []}]}
+
+
+def test_a_runner_runs_across_the_screen():
+    s = _script("The boy ran after the pigeon until his legs burned.", [_human("boy", who="b")])
+    assert SY.check_script(s)                               # standing still while the narrator says he runs: caught
+    SY.autodirect(s)
+    th = s["scenes"][0]["things"][0]
+    assert isinstance(th["x"], dict) and th["run"] is True
+    assert SY.check_script(s) == []
+
+
+def test_nobody_moves_when_the_narration_says_never():
+    s = _script("He never walked anywhere without counting.", [_human("clerk", who="c")])
+    assert not any("walking" in p for p in SY.check_script(s))
+
+
+def test_time_of_day_sets_the_sky_but_a_habit_does_not():
+    s = _script("On the forty-second morning the shopkeeper marched out.", [_human("shopkeeper", who="s")], "toon_dusk_shop")
+    SY.autodirect(s)
+    assert s["scenes"][0]["world"] == "toon_dawn_shop"
+    h = _script("Every morning after that, a student arrived.", [_human("student", who="s")], "toon_sunset_shop")
+    assert not any("sky" in p for p in SY.check_script(h))
+
+
+def test_a_named_person_is_brought_on_screen_but_a_relative_is_not():
+    s = _script("The fisherman looked at the girl.", [_human("fisherman", who="f")])
+    SY.autodirect(s)
+    assert {t.get("role") for t in s["scenes"][0]["things"] if t.get("type") == "human"} >= {"fisherman", "girl"}
+    r = _script("Salt, borrowed from his mother's kitchen.", [_human("boy", who="b")], "toon_day_kitchen")
+    assert not any("mother" in p for p in SY.check_script(r))
+
+
+def test_water_is_drawn_outdoors_and_not_in_a_living_room():
+    s = _script("He sat beside the pond all day.", [_human("fisherman", who="f")], "toon_day_park")
+    assert any("water" in p for p in SY.check_script(s))
+    SY.autodirect(s)
+    assert any(t.get("item") == "pond" for t in s["scenes"][0]["things"]) and SY.check_script(s) == []
+    k = _script("She poured water into the pot.", [_human("chef", "female", who="c")], "toon_day_kitchen")
+    assert not any("water" in p for p in SY.check_script(k))
+
+
+def test_a_held_thing_is_given_to_the_right_person_and_a_negated_one_is_not():
+    s = _script("The baker carried a cake to the girl.", [_human("baker", who="b"), _human("girl", "female", "child", 470.0, "g")])
+    SY.autodirect(s)
+    assert [t["carry"] for t in s["scenes"][0]["things"] if t["id"] == "b"][0] != "none"
+    n = _script("He had never caught a fish.", [_human("fisherman", who="f")], "toon_day_park")
+    assert not any("fish" in p for p in SY.check_script(n))
+
+
+def test_the_render_gate_runs_the_sync_check():
+    s = _script("The boy ran home.", [_human("boy", who="b")])
+    assert any("running" in p for p in audit.audit_script(s))
+
+
+def test_every_story_that_has_not_gone_out_shows_what_it_says():
+    done = set((ROOT / "done-puppet.txt").read_text().split())
+    for f in sorted((ROOT / "scripts").glob("*.json")):
+        if f.name in done or not f.name[:3].isdigit() or int(f.name[:3]) < 14:
+            continue
+        s = json.loads(f.read_text())
+        t = copy.deepcopy(s)
+        SY.autodirect(t)                                   # what the render gate does
+        assert audit.audit_script(t) == [], f.name
+
+
+if __name__ == "__main__":
+    fns = [f for k, f in sorted(globals().items()) if k.startswith("test_")]
+    for f in fns:
+        f()
+        print("ok  ", f.__name__)
+    print(f"\n{len(fns)} passed")

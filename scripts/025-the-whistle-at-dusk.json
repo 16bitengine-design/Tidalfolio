@@ -619,7 +619,7 @@
   },
   {
    "narration": "One evening the gardener lay in bed, sneezing, far too sick to walk all the way to the park.",
-   "world": "toon_dusk_home",
+   "world": "toon_dusk_park",
    "camera": {
     "x": 300,
     "y": 1100,
@@ -1893,7 +1893,7 @@
   },
   {
    "narration": "At sunrise the gardener woke, sniffled, and hurried out to the park with his whistle in his hand.",
-   "world": "toon_dawn_street",
+   "world": "toon_dawn_park",
    "camera": {
     "x": 300,
     "y": 1100,
@@ -2380,7 +2380,18 @@
       ]
      },
      "y": 1240.0,
-     "x": 130.0
+     "x": {
+      "kf": [
+       [
+        "@He",
+        130.0
+       ],
+       [
+        "@end-1.0",
+        470.0
+       ]
+      ]
+     }
     },
     {
      "type": "human",

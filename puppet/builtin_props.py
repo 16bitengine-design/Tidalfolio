@@ -350,4 +350,65 @@ RAW.update(BG_THINGS)
 RAW["pigeon_fly"] = _pigeon_fly()
 RAW["pigeon_fly_letter"] = _pigeon_fly(True)
 RAW.update(BG_SCENERY)
+
+# --- props the stories name again and again that used to have no picture at all (water, a fishing rod, a window, steps, a desk, a pot on a fire) ---
+SYNC_PROPS = {
+    # a pond or river bank: a wide band of water with ripples and reeds (set piece, width about 520)
+    "pond": [
+        {"k": "oval", "x": 0, "y": -10, "rx": 270, "ry": 42, "c": "#3f86c8"},
+        {"k": "oval", "x": 0, "y": -16, "rx": 250, "ry": 32, "c": "#5aa6e6"},
+        {"k": "oval", "x": -90, "y": -18, "rx": 60, "ry": 7, "c": "#cfe8ff", "a": 190},
+        {"k": "oval", "x": 70, "y": -10, "rx": 80, "ry": 8, "c": "#cfe8ff", "a": 170},
+        {"k": "oval", "x": 150, "y": -26, "rx": 40, "ry": 5, "c": "#cfe8ff", "a": 170},
+        {"k": "line", "x0": -250, "y0": -22, "x1": -256, "y1": -92, "w": 5, "c": "#5a8f4a"},
+        {"k": "line", "x0": -230, "y0": -20, "x1": -224, "y1": -78, "w": 5, "c": "#6aa85a"},
+        {"k": "line", "x0": 244, "y0": -22, "x1": 250, "y1": -90, "w": 5, "c": "#5a8f4a"},
+    ],
+    # a fishing rod held in the hand: the rod leans up and out, the line drops to a red-and-white float
+    "fishing_rod": [
+        {"k": "line", "x0": 0, "y0": 20, "x1": 120, "y1": -250, "w": 7, "c": "#8a5a3c"},
+        {"k": "line", "x0": 120, "y0": -250, "x1": 196, "y1": -60, "w": 2, "c": "#4a3f6b"},
+        {"k": "oval", "x": 196, "y": -52, "rx": 9, "ry": 11, "c": "#e24a5a"},
+        {"k": "oval", "x": 196, "y": -42, "rx": 9, "ry": 5, "c": "#fbf4e2"},
+    ],
+    # a window with a curtain, glass and a sill (set piece, hangs in the wall above the ground)
+    "window": [
+        {"k": "rrect", "x0": -84, "y0": -330, "x1": 84, "y1": -150, "r": 8, "c": "#8a5a3c"},
+        {"k": "rrect", "x0": -70, "y0": -316, "x1": 70, "y1": -164, "r": 4, "c": "#cfe8ff"},
+        {"k": "glow", "x": 0, "y": -240, "r": 120, "c": "#ffe9a8", "a": 90},
+        {"k": "line", "x0": 0, "y0": -316, "x1": 0, "y1": -164, "w": 5, "c": "#8a5a3c"},
+        {"k": "line", "x0": -70, "y0": -240, "x1": 70, "y1": -240, "w": 5, "c": "#8a5a3c"},
+        {"k": "rrect", "x0": -100, "y0": -152, "x1": 100, "y1": -134, "r": 5, "c": "#b3a8c8"},
+        {"k": "poly", "pts": [[-70, -316], [-34, -316], [-52, -164], [-70, -164]], "c": "#e2706a"},
+    ],
+    # three stone steps, going up to the right
+    "steps": [
+        {"k": "rrect", "x0": -150, "y0": -40, "x1": 150, "y1": 0, "r": 4, "c": "#b3a8c8"},
+        {"k": "rrect", "x0": -90, "y0": -80, "x1": 150, "y1": -40, "r": 4, "c": "#a398ba"},
+        {"k": "rrect", "x0": -30, "y0": -120, "x1": 150, "y1": -80, "r": 4, "c": "#938aac"},
+    ],
+    # a wooden desk with a drawer and a small lamp
+    "desk": [
+        {"k": "rrect", "x0": -130, "y0": -120, "x1": 130, "y1": -100, "r": 5, "c": "#a8794c"},
+        {"k": "rrect", "x0": -120, "y0": -100, "x1": -96, "y1": 0, "r": 3, "c": "#8a5a3c"},
+        {"k": "rrect", "x0": 96, "y0": -100, "x1": 120, "y1": 0, "r": 3, "c": "#8a5a3c"},
+        {"k": "rrect", "x0": -60, "y0": -100, "x1": 60, "y1": -62, "r": 4, "c": "#c4946a"},
+        {"k": "oval", "x": 0, "y": -80, "rx": 6, "ry": 6, "c": "#f4d36a"},
+        {"k": "line", "x0": 90, "y0": -120, "x1": 90, "y1": -170, "w": 5, "c": "#7a6f94"},
+        {"k": "poly", "pts": [[66, -170], [114, -170], [100, -194], [80, -194]], "c": "#f4d36a"},
+    ],
+    # a cooking pot hanging over a small fire
+    "pot": [
+        {"k": "poly", "pts": [[-46, -6], [-22, -52], [-6, -6]], "c": "#e8864a"},
+        {"k": "poly", "pts": [[-14, -6], [6, -64], [26, -6]], "c": "#f4d36a"},
+        {"k": "poly", "pts": [[16, -6], [34, -46], [50, -6]], "c": "#e8864a"},
+        {"k": "oval", "x": 0, "y": -110, "rx": 62, "ry": 46, "c": "#4a3f6b"},
+        {"k": "rrect", "x0": -66, "y0": -142, "x1": 66, "y1": -124, "r": 8, "c": "#34407a"},
+        {"k": "line", "x0": -66, "y0": -132, "x1": -90, "y1": -112, "w": 6, "c": "#34407a"},
+        {"k": "line", "x0": 66, "y0": -132, "x1": 90, "y1": -112, "w": 6, "c": "#34407a"},
+        {"k": "line", "x0": -14, "y0": -156, "x1": -8, "y1": -186, "w": 5, "c": "#ffffff", "a": 150},
+        {"k": "line", "x0": 14, "y0": -158, "x1": 20, "y1": -190, "w": 5, "c": "#ffffff", "a": 150},
+    ],
+}
+RAW.update(SYNC_PROPS)
 NAMES = tuple(RAW)

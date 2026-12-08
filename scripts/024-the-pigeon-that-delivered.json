@@ -676,7 +676,18 @@
      "mood": "sad",
      "action": "hugself",
      "seed": 38,
-     "carry": "none",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@It",
+        "letter"
+       ]
+      ]
+     },
      "tear": {
       "kf": [
        [
@@ -1978,7 +1989,18 @@
      "mood": "sad",
      "action": "wipe",
      "seed": 11,
-     "carry": "none",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@He",
+        "letter"
+       ]
+      ]
+     },
      "tear": {
       "kf": [
        [
@@ -2114,7 +2136,7 @@
      "type": "human",
      "id": "grandmother",
      "scale": 1.0,
-     "face": 1,
+     "face": -1,
      "show": [
       -0.1,
       null
@@ -2168,7 +2190,19 @@
       ]
      },
      "y": 1240.0,
-     "x": 130.0
+     "x": {
+      "kf": [
+       [
+        "@She",
+        900.0
+       ],
+       [
+        "@end-1.0",
+        -300.0
+       ]
+      ]
+     },
+     "run": true
     }
    ],
    "popups": [],
@@ -2245,6 +2279,18 @@
     "z": 1.5
    },
    "things": [
+    {
+     "type": "prop",
+     "id": "sync8_steps",
+     "item": "steps",
+     "x": 470.0,
+     "y": 1240.0,
+     "scale": 1.0,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
     {
      "type": "prop",
      "id": "bgs8_0",

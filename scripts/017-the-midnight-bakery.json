@@ -209,6 +209,18 @@
    },
    "things": [
     {
+     "type": "prop",
+     "id": "sync1_window",
+     "item": "window",
+     "x": 130.0,
+     "y": 1240.0,
+     "scale": 1.0,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
      "type": "human",
      "id": "baker",
      "scale": 1.0,

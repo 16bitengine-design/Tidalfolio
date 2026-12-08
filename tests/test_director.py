@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from puppet import audit, builtin_props as BP, design as DZ, storyboard as SB   # noqa: E402
+from puppet import audit, builtin_props as BP, design as DZ, storyboard as SB, sync as SY   # noqa: E402
 
 
 def scene(narr, stage="street", world="day", props=None, carry=None):
@@ -69,6 +69,7 @@ def test_every_built_in_recipe_draws_within_limits():
 def test_story_011_is_on_script():
     for n in (1, 2, 3):
         script = json.loads((ROOT / "scripts" / f"011-the-tour-guide-part-{n}.json").read_text())
+        SY.autodirect(script)                      # the render gate directs the script (motion, time, people) before it audits
         assert audit.audit_script(script) == [], n
 
 
