@@ -86,6 +86,14 @@ def test_autodirect_gives_the_doer_a_gesture_so_nobody_stands_idle():
     assert not any("nobody on screen" in p for p in SY.check_beats(s))
 
 
+def test_three_scenes_in_the_same_outdoor_place_get_a_change_of_scenery():
+    scenes = [{"narration": "He kicked a stone along the road.", "world": "toon_day_street", "things": [_human("boy", who="b")]} for _ in range(3)]
+    s = {"engine": "puppet", "scenes": scenes}
+    assert any("same setting" in p for p in SY.check_beats(s))
+    SY.autodirect(s)
+    assert not any("same setting" in p for p in SY.check_beats(s)) and SY.check_script(s) == []
+
+
 def test_the_writer_prompt_carries_the_beat_rules():
     from puppet import storywriter as W
     assert "BEATS (the picture must show every line)" in W._system_prompt_text(8, 14, 1)

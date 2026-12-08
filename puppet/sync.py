@@ -420,6 +420,29 @@ def _direct_gestures(sc, si, changes):
         changes.append(f"scene {si + 1}: the {h.get('role')} now '{g}' where the narration says '{m.group(0)}' (nobody stands idle)")
 
 
+OUTDOOR = ("street", "park", "shop")
+
+
+def _direct_variety(scenes, changes, props=None):
+    """three scenes in a row in the same place and sky blur together: where the narration names no place, the third moves to another outdoor setting
+    (street, park, shop), as long as everything the narration names is still drawn there"""
+    import copy
+    for i in range(2, len(scenes)):
+        a, b, c = scenes[i - 2], scenes[i - 1], scenes[i]
+        key = lambda sc: (_scene_parts(sc)[0], _scene_parts(sc)[1])
+        if not (key(a) == key(b) == key(c)) or _scene_parts(c)[1] not in OUTDOOR or any(rx.search(_blank_quotes(c.get("narration", ""))) for rx, _ in PLACES):
+            continue
+        world, stage = _scene_parts(c)
+        for new in [x for x in OUTDOOR if x != stage]:
+            trial = copy.deepcopy(c)
+            trial["world"] = f"toon_{world}_{new}"
+            from . import audit as AU                          # the whole audit, so nothing the narration names stops being drawn (a park paints flowers, a street does not)
+            if AU.audit_script({"engine": "puppet", "props": props, "scenes": [trial]}) == []:
+                c["world"] = trial["world"]
+                changes.append(f"scene {i + 1}: moved to the {new} so three scenes in a row do not look the same")
+                break
+
+
 def _direct_place(sc, si, changes):
     pl = _wrong_place(sc)
     if not pl:
@@ -448,6 +471,7 @@ def autodirect(script):
         _direct_motion(sc, si, changes)
         _direct_objects(sc, si, changes)
         _direct_gestures(sc, si, changes)
+    _direct_variety([sc for sc in script.get("scenes", []) if isinstance(sc.get("things"), list)], changes, script.get("props"))
     return changes
 
 
