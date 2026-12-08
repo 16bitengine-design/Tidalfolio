@@ -1329,7 +1329,19 @@
       ]
      },
      "y": 1240.0,
-     "x": 470.0
+     "x": {
+      "kf": [
+       [
+        "@At",
+        900.0
+       ],
+       [
+        "@end-1.0",
+        -300.0
+       ]
+      ]
+     },
+     "run": true
     }
    ],
    "popups": [],
@@ -1885,7 +1897,22 @@
      "mood": "shocked",
      "action": "hold",
      "seed": 12,
-     "carry": "letter",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@bag,",
+        "bag"
+       ],
+       [
+        "@letter",
+        "letter"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 3,

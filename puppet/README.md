@@ -110,3 +110,18 @@ Whatever the narrator names that has a physical form must be on screen, in the s
 ## Standing on the floor
 
 People are drawn on the line y = 1240; the background (wall base, kerb, horizon, dressing) is drawn `vector.FLOOR_RAISE` (95) world units higher, so the floor shows behind their feet and they no longer look pasted on the back wall. Only the background moves (`vector._BG`, set inside `stage_world`); people, props, pop-ups and effects keep their coordinates, so no script needs changing. Each character also has a three-layer shadow (wide soft, tighter, and a dark contact line under the shoes: `vector.ground_shadow`). Tests: `python tests/test_grounding.py`.
+
+## The picture must show what the narrator says (puppet/sync.py)
+
+`storyboard._unseen` only knows a short list of object words. `puppet/sync.py` checks the rest of what a viewer notices, on the compiled script, for every story:
+
+- **motion**: running, chasing, walking, marching... must cross the screen (a standing actor is caught)
+- **people**: every person the narration names (boy, old woman, shopkeeper, a "fish seller"...) is on screen (a relative, "his mother's kitchen", is not)
+- **objects**: water, a fishing rod, a window, steps, a desk, a pot, letters, books, cakes, cups, bags, fish... are drawn (a negated one, "never caught a fish", is not)
+- **time of day**: morning/dawn, afternoon, evening/dusk, sunset, night match the sky (a habit, "every morning", pins nothing)
+- **place**: kitchen, classroom, office, garden/pond are not painted as another setting
+
+`autodirect()` fixes what it can without a writer (it runs in `compile_storyboard` and in the render gate); `check_script()` reports the rest and is part of `python -m puppet.audit` and of the writer's feedback in `check_storyboard`.
+
+    python -m puppet.sync scripts/020-the-customer-who-never-bought.json      # report
+    python -m puppet.sync --fix scripts/*.json                                # fix what can be fixed, write the files, report the rest

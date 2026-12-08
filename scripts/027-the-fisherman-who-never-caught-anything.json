@@ -439,6 +439,66 @@
      },
      "y": 1240.0,
      "x": 300.0
+    },
+    {
+     "type": "human",
+     "id": "sync2_shopkeeper",
+     "scale": 1.0,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "shopkeeper",
+     "gender": "male",
+     "age": "adult",
+     "skin": "fair",
+     "hair": "black",
+     "extras": [],
+     "eye": "open",
+     "brow": [
+      0,
+      0
+     ],
+     "mood": "neutral",
+     "action": "stand",
+     "seed": 17,
+     "bounce": {
+      "sin": {
+       "amp": 1.5,
+       "rate": 2.5,
+       "phase": 1.0
+      }
+     },
+     "t_offset": 0.0,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        3.2,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        4.7,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 130.0,
+     "carry": "fish"
     }
    ],
    "popups": [],
@@ -542,7 +602,18 @@
      "mood": "neutral",
      "action": "think",
      "seed": 45,
-     "carry": "none",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@Every",
+        "fishing_rod"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 1.5,
@@ -577,7 +648,18 @@
       ]
      },
      "y": 1240.0,
-     "x": 300.0
+     "x": {
+      "kf": [
+       [
+        "@Every",
+        300.0
+       ],
+       [
+        "@end-1.0",
+        470.0
+       ]
+      ]
+     }
     }
    ],
    "popups": [],
@@ -712,7 +794,18 @@
       ]
      },
      "y": 1240.0,
-     "x": 130.0
+     "x": {
+      "kf": [
+       [
+        "@One",
+        130.0
+       ],
+       [
+        "@end-1.0",
+        470.0
+       ]
+      ]
+     }
     },
     {
      "type": "human",
@@ -1069,6 +1162,18 @@
     }
    },
    "things": [
+    {
+     "type": "prop",
+     "id": "sync6_pond",
+     "item": "pond",
+     "x": 300.0,
+     "y": 1215.0,
+     "scale": 1.15,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
     {
      "type": "human",
      "id": "boy",
@@ -1504,7 +1609,18 @@
      "mood": "happy",
      "action": "cheer",
      "seed": 36,
-     "carry": "none",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@Then",
+        "fishing_rod"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 4,
@@ -1755,6 +1871,18 @@
     }
    },
    "things": [
+    {
+     "type": "prop",
+     "id": "sync10_pond",
+     "item": "pond",
+     "x": 300.0,
+     "y": 1215.0,
+     "scale": 1.15,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
     {
      "type": "human",
      "id": "fisherman",

@@ -12,6 +12,7 @@ from pathlib import Path
 
 from . import design as DZ
 from . import storyboard as SB
+from . import sync as SY
 
 
 def _scene_view(sc):
@@ -39,7 +40,7 @@ def audit_script(script):
     out = []
     for n, sc in enumerate(script.get("scenes", []), 1):
         out += SB._unseen(_scene_view(sc), f"scene {n}")
-    return out
+    return out + SY.check_script(script)           # motion, people, objects, time of day and place: the rest of what a viewer sees
 
 
 def main(argv):

@@ -1,0 +1,470 @@
+"""Narration-to-picture sync: the picture must show what the narrator says, in every video.
+
+storyboard._unseen only checks a short word list of objects. This module checks the rest of what a viewer notices:
+
+  * MOTION   a person the narration has running, chasing, walking, marching... must actually cross the screen
+  * PEOPLE   every person the narration names (the boy, the old woman, the shopkeeper...) is on screen
+  * OBJECTS  water, a fishing rod, a window, steps, a desk, a pot, letters, books, cakes, cups, bags, fish... are drawn
+  * TIME     morning/dawn, afternoon, evening/dusk, sunset and night match the scene's sky
+  * PLACE    a kitchen, classroom, office or garden is not painted as some other setting
+
+autodirect() FIXES what can be fixed without a writer (motion, time of day, a missing person); check_script() reports everything that is left,
+in plain words the story writer can act on. Both run on the COMPILED puppet script (scripts/*.json), so they cover every story, old or new:
+    python -m puppet.sync scripts/020-the-customer-who-never-bought.json        (report)
+    python -m puppet.sync --fix scripts/*.json                                  (fix what can be fixed, write the files, report the rest)
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+from . import people as PE
+
+HSLOTS = {"ground_left": 130.0, "ground_mid": 300.0, "ground_right": 470.0}
+
+
+# ------------------------------------------------------------------------------------------ text helpers
+def _blank_quotes(text):
+    """the narrator's own words only: quoted speech is blanked out with spaces so every index still lines up with the original text"""
+    t = (text or "").replace("“", '"').replace("”", '"')
+    return re.sub(r'"[^"]*("|$)', lambda m: " " * len(m.group(0)), t)
+
+
+def _uniq(nar, i):
+    """a few words of the narration starting at i that find() locates at i (so a timed @phrase means exactly that place)"""
+    while i < len(nar) and not nar[i].isalnum():
+        i += 1
+    words = nar[i:].split(" ")
+    for n in range(1, len(words) + 1):
+        ph = " ".join(words[:n]).rstrip()
+        if ph and nar.find(ph) == i:
+            return ph
+    return nar[i:].strip()
+
+
+def _sentence_start(nar, i):
+    return max(nar.rfind(c, 0, i) for c in ".!?") + 1
+
+
+def _scene_parts(sc):
+    m = re.match(r"toon_(\w+?)_(\w+)$", sc.get("world", ""))
+    return (m.group(1), m.group(2)) if m else (re.sub(r"^toon_", "", sc.get("world", "")), "cliff")
+
+
+def _is_role(h, role):
+    """does this person on screen answer to the role word ('~elder_m' = any old man, whatever the casting called him)"""
+    if role == "~elder_m":
+        return h.get("age") == "elder" and h.get("gender") == "male" or h.get("role") == "grandfather"
+    if role == "~elder_f":
+        return h.get("age") == "elder" and h.get("gender") == "female" or h.get("role") == "grandmother"
+    return h.get("role") == role
+
+
+def _humans(sc):
+    return [t for t in sc.get("things", []) if t.get("type") == "human" and not str(t.get("id", "")).startswith("bg")]
+
+
+def _moving(th):
+    x = th.get("x")
+    return isinstance(x, dict) and "kf" in x
+
+
+def _x0(th):
+    x = th.get("x")
+    if isinstance(x, dict) and "kf" in x:
+        v = x["kf"][0][1]
+        return float(v) if isinstance(v, (int, float)) else 300.0
+    return float(x) if isinstance(x, (int, float)) else 300.0
+
+
+# ------------------------------------------------------------------------------------------ MOTION
+RUN = re.compile(r"\b(ran|run|runs|running|raced|racing|chased|chase|chasing|dashed|dashing|rushed|rushing|hurried|hurrying|sprinted|bolted|darted|fled|fleeing|charged)\b", re.I)
+WALK = re.compile(r"\b(walked|walks|walking|marched|marching|strolled|shuffled|shuffling|wandered|trudged|tiptoed|crept|followed|follows|following|headed|crossed|arrived|entered|came running|went)\b", re.I)
+NEGATED = re.compile(r"\b(never|not|no|nobody|without|couldn't|didn't|wouldn't|won't|n't)\b", re.I)
+PRONOUN_M, PRONOUN_F = re.compile(r"\b(he|his|him|himself)\b", re.I), re.compile(r"\b(she|her|herself)\b", re.I)
+
+ROLE_WORDS = {}
+for _r in PE.ROLES:
+    ROLE_WORDS[_r] = _r
+for _a, _r in {"grandma": "grandmother", "granny": "grandmother", "grandpa": "grandfather", "mum": "mother", "mom": "mother", "dad": "father", "mailman": "mail carrier",
+               "postman": "mail carrier", "old man": "~elder_m", "old woman": "~elder_f", "neighbor": "neighbour", "seller": "shopkeeper", "vendor": "shopkeeper"}.items():
+    ROLE_WORDS[_a] = _r
+_ROLE_RE = re.compile(r"\b(" + "|".join(sorted((re.escape(w) for w in ROLE_WORDS), key=len, reverse=True)) + r")(s?)\b", re.I)
+_POSSESSIVE_BEFORE = re.compile(r"\b(his|her|their|its|my|our|your|whose)\s+(old\s+)?$", re.I)
+
+
+def _role_mentions(text):
+    """(index, role) for each person the narrator names on stage: not 'his mother' / 'the baker's' (a person only talked about)"""
+    out = []
+    for m in _ROLE_RE.finditer(text):
+        before = text[max(0, m.start() - 14):m.start()]
+        after = text[m.end():m.end() + 2]
+        if _POSSESSIVE_BEFORE.search(before) or after.startswith(("'s", "’s")):
+            continue
+        out.append((m.start(), ROLE_WORDS[m.group(1).lower()]))
+    return out
+
+
+def _subject(sc, text, idx):
+    """the person who does the verb at idx: the nearest person-word before it in its sentence, else he/she, else the first person on screen"""
+    hs = _humans(sc)
+    if not hs:
+        return None
+    s0 = _sentence_start(text, idx)
+    before = text[s0:idx]
+    last = None
+    for i, role in _role_mentions(before):
+        last = role
+    if last:
+        for h in hs:
+            if _is_role(h, last):
+                return h
+    pm = [(m.start(), "m") for m in PRONOUN_M.finditer(before)] + [(m.start(), "f") for m in PRONOUN_F.finditer(before)]
+    if pm:
+        g = "male" if max(pm)[1] == "m" else "female"
+        for h in hs:
+            if h.get("gender") == g:
+                return h
+    return hs[0]
+
+
+def _events(sc):
+    """motion the narration describes: [(kind, index_of_verb)] with negated ones left out"""
+    nar = sc.get("narration", "")
+    text = _blank_quotes(nar)
+    out = []
+    for kind, rx in (("run", RUN), ("walk", WALK)):
+        for m in rx.finditer(text):
+            if NEGATED.search(text[max(0, m.start() - 22):m.start()]):
+                continue
+            out.append((kind, m.start()))
+    out.sort(key=lambda e: e[1])
+    return out
+
+
+def _prop_moves(sc):
+    return any(t.get("type") == "prop" and not str(t.get("id", "")).startswith(("bg", "float")) and (_moving(t) or isinstance(t.get("float"), dict)) for t in sc.get("things", []))
+
+
+def _direct_motion(sc, si, changes):
+    nar = sc.get("narration", "")
+    done = set()
+    for kind, idx in _events(sc)[:2]:
+        h = _subject(sc, _blank_quotes(nar), idx)
+        if h is None or id(h) in done or _moving(h):
+            continue
+        s0 = _sentence_start(nar, idx)
+        t_from = "@" + _uniq(nar, s0) if s0 < 0.6 * len(nar) else 0.6
+        x = _x0(h)
+        if kind == "run":
+            right = (h.get("face", 1) or 1) > 0 if si % 2 == 0 else (h.get("face", 1) or 1) < 0
+            h["x"] = {"kf": [[t_from, -300.0 if right else 900.0], ["@end-1.0", 900.0 if right else -300.0]]}
+            h["face"] = 1 if right else -1
+            h["run"] = True
+        else:
+            x2 = 470.0 if x <= 300 else 130.0
+            h["x"] = {"kf": [[t_from, x], ["@end-1.0", x2]]}
+            h["face"] = 1 if x2 >= x else -1
+        done.add(id(h))
+        changes.append(f"scene {si + 1}: the {h.get('role')} now {'runs across' if kind == 'run' else 'walks across'} the screen where the narration says so")
+
+
+# ------------------------------------------------------------------------------------------ TIME OF DAY
+TIMES = (("dawn", re.compile(r"\b(morning|mornings|dawn|sunrise|daybreak|breakfast)\b", re.I), ("dawn", "day")),
+         ("day", re.compile(r"\b(afternoon|noon|midday|lunchtime|lunch)\b", re.I), ("day",)),
+         ("dusk", re.compile(r"\b(evening|evenings|dusk|twilight|supper)\b", re.I), ("dusk", "sunset")),
+         ("sunset", re.compile(r"\bsunset\b", re.I), ("sunset", "dusk")),
+         ("night", re.compile(r"\b(night|midnight|nightfall)\b", re.I), ("night",)))
+HABIT = re.compile(r"\b(every|each|all|most|any|good)\s+(single\s+)?$", re.I)
+
+
+def _time_wanted(sc):
+    """(category, allowed worlds) when the narration pins the time of day, else None. 'Every morning' (a habit) and mixed times pin nothing."""
+    text = _blank_quotes(sc.get("narration", ""))
+    found = {}
+    for cat, rx, allowed in TIMES:
+        for m in rx.finditer(text):
+            if HABIT.search(text[max(0, m.start() - 14):m.start()]):
+                continue
+            found[cat] = allowed
+    if len(found) != 1:
+        return None
+    cat = next(iter(found))
+    return cat, found[cat]
+
+
+def _direct_time(sc, si, changes):
+    w = _time_wanted(sc)
+    world, stage = _scene_parts(sc)
+    if w and world not in w[1]:
+        sc["world"] = f"toon_{w[0]}_{stage}"
+        changes.append(f"scene {si + 1}: the sky is now {w[0]} (the narration says so; it was {world})")
+
+
+# ------------------------------------------------------------------------------------------ PEOPLE
+def _missing_roles(sc):
+    hs = _humans(sc)
+    text = _blank_quotes(sc.get("narration", ""))
+    seen, out = set(), []
+    for _, role in _role_mentions(text):
+        if not any(_is_role(h, role) for h in hs) and role not in seen:
+            seen.add(role)
+            out.append(role)
+    return out
+
+
+def _direct_people(sc, si, changes):
+    from . import storyboard as SB
+    for role in _missing_roles(sc):
+        hs = _humans(sc)
+        used = [_x0(h) for h in hs]
+        free = [k for k, v in HSLOTS.items() if all(abs(v - u) > 120 for u in used)]
+        if not free or len(hs) >= 3:
+            continue
+        at = free[0]
+        role = {"~elder_m": "grandfather", "~elder_f": "grandmother"}.get(role, role)
+        skin, hair = PE.default_look(role, si * 7 + len(hs))
+        who = f"sync{si}_{role.replace(' ', '_')}"
+        cast = {who: {"role": role, "species": "human", "gender": PE.default_gender(role, ""), "age": PE.default_age(role), "skin": skin, "hair": hair, "extras": []}}
+        centre = sum(used) / len(used) if used else 300.0
+        a = {"who": who, "at": at, "face": "right" if HSLOTS[at] <= centre else "left", "mood": "neutral", "action": "stand"}
+        try:
+            things = SB._actor_things(a, cast, {"narration": sc.get("narration", "")}, len(hs) + 1, centre, None)
+        except Exception:
+            continue
+        sc["things"] = list(sc["things"]) + things
+        changes.append(f"scene {si + 1}: added the {role} the narration names")
+
+
+# ------------------------------------------------------------------------------------------ OBJECTS
+# noun (singular or plural, a regex) -> the built-in props, carried items or settings that show it
+def _n(rx, shows, stages=()):
+    return (re.compile(r"\b(" + rx + r")\b", re.I), set(shows), set(stages))
+
+
+NOUNS = {
+    "water": _n(r"water|waters|pond|ponds|river|rivers|lake|lakes|stream|shore|riverbank|waves", ("pond", "bridge"), ("kitchen", "home", "office", "classroom", "shop")),
+    "fishing rod": _n(r"fishing rod|fishing line|fishing lines|rod|rods", ("fishing_rod",)),
+    "window": _n(r"window|windows|windowsill|windowsills|sill", ("window",), ("street", "kitchen", "home", "classroom", "office")),
+    "steps": _n(r"stairs|staircase|stairway|(?<=the )steps|(?<=front )steps|(?<=stone )steps|(?<=porch )steps", ("steps",)),
+    "desk": _n(r"desk|desks", ("desk",), ("office", "classroom")),
+    "pot": _n(r"pot|pots|cauldron", ("pot", "soup")),
+    "letter": _n(r"letter|letters|envelope|envelopes", ("letter", "notebook_page", "pigeon_fly_letter")),
+    "book": _n(r"book|books|alphabet book|diary|storybook", ("book", "notebook")),
+    "cake": _n(r"cake|cakes|pie|pies|cookie|cookies", ("cake",)),
+    "cup": _n(r"cup|cups|mug|mugs|teacup|teacups", ("cup",)),
+    "bag": _n(r"bag|bags|satchel|backpack", ("bag",)),
+    "fish": _n(r"fish|fishes", ("fish",)),
+    "tray": _n(r"tray|trays", ("tray",)),
+    "phone": _n(r"phone|phones", ("phone",)),
+    "camera": _n(r"camera|cameras", ("camera",)),
+    "hammer": _n(r"hammer", ("hammer",)),
+    "brush": _n(r"brush|brushes|paintbrush", ("brush",)),
+    "cane": _n(r"cane|walking stick", ("cane",)),
+    "baguette": _n(r"baguette|baguettes|loaf|loaves", ("baguette",)),
+    "towel": _n(r"towel|towels", ("towel",)),
+}
+NOT_FISH_LINE = re.compile(r"\bline\s+of\s+(children|people|kids|villagers|students|neighbou?rs|customers|guests)\b", re.I)
+
+
+def _drawn(sc):
+    """every item the picture shows in this scene: set pieces, held things, floating things (not the background set dressing)"""
+    drawn = set()
+    for th in sc.get("things", []):
+        if th.get("type") == "prop" and not str(th.get("id", "")).startswith("bg"):
+            drawn.add(str(th.get("item")).lower())
+        elif th.get("type") == "human":
+            c = th.get("carry")
+            if isinstance(c, dict):
+                drawn.update(str(v).lower() for _, v in c.get("step", []) if v and v != "none")
+            elif c and c != "none":
+                drawn.add(str(c).lower())
+    return drawn
+
+
+_STORY = {"fishing": False}
+
+
+def _begin(script):
+    """facts about the whole story that a single scene's words lean on (a fisherman is in the story, so 'a line' anywhere is a fishing line)"""
+    _STORY["fishing"] = any(t.get("role") == "fisherman" for sc in script.get("scenes", []) for t in sc.get("things", []) if isinstance(t, dict))
+
+
+def _missing_objects(sc):
+    from . import storyboard as SB
+    text = _blank_quotes(sc.get("narration", ""))
+    world, stage = _scene_parts(sc)
+    drawn = _drawn(sc)
+    out = []
+    for label, (rx, shows, stages) in NOUNS.items():
+        if label in SB.MUST_SHOW or label.split()[0] in SB.MUST_SHOW:
+            pass  # the older check also covers it; this one is the stricter, still reported once
+        for m in rx.finditer(text):
+            if NEGATED.search(text[max(0, m.start() - 26):m.start()]):
+                continue                                                        # "never caught a fish": the fish must NOT be shown
+            if shows & drawn or stage in stages:
+                break
+            out.append(label)
+            break
+    # "line" is a fishing line only in a fishing scene ("a line of children" is not)
+    fishing = _STORY["fishing"] or re.search(r"\b(fish|fishing|fisherman|fishermen)\b", text, re.I)
+    if fishing and re.search(r"\b(line|lines)\b", NOT_FISH_LINE.sub("", text), re.I) and "fishing_rod" not in drawn and "fishing rod" not in out:
+        out.append("fishing rod")
+    return out
+
+
+# ------------------------------------------------------------------------------------------ PLACE
+PLACES = ((re.compile(r"\bkitchen\b", re.I), ("kitchen",)),
+          (re.compile(r"\b(classroom|school ?room)\b", re.I), ("classroom",)),
+          (re.compile(r"\boffice\b", re.I), ("office",)),
+          (re.compile(r"\b(garden|park|meadow|playground|pond|river|lake|shore|riverbank|beach)\b", re.I), ("park",)),
+          (re.compile(r"\b(bedroom|living room|attic)\b", re.I), ("home",)),
+          (re.compile(r"\b(bakery|shop|store|market)\b", re.I), ("shop", "street", "park")))
+
+
+def _wrong_place(sc):
+    text = _blank_quotes(sc.get("narration", ""))
+    world, stage = _scene_parts(sc)
+    wanted = [(rx.search(text).group(0), allowed) for rx, allowed in PLACES if rx.search(text)]
+    if len(wanted) != 1:
+        return None
+    word, allowed = wanted[0]
+    return None if stage in allowed else (word, allowed)
+
+
+ITEM_NOUNS = {"letter": "letter", "book": "book", "cake": "cake", "cup": "cup", "bag": "bag", "fish": "fish", "tray": "tray", "phone": "phone",
+              "camera": "camera", "hammer": "hammer", "brush": "brush", "cane": "cane", "baguette": "baguette", "towel": "towel", "fishing rod": "fishing_rod"}
+SET_PIECES = {"water": ("pond", 1.15, 300.0, 1215.0), "window": ("window", 1.0, None, 1240.0), "steps": ("steps", 1.0, None, 1240.0), "desk": ("desk", 1.0, None, 1240.0),
+              "pot": ("pot", 1.0, None, 1240.0)}
+PERSON_NOUN = re.compile(r"\b(fish|fishing|bread|cake)\s+(seller|stall|market|shop|vendor)\b", re.I)
+
+
+def _first_match(label, text):
+    rx = NOUNS[label][0]
+    for m in rx.finditer(text):
+        if not NEGATED.search(text[max(0, m.start() - 26):m.start()]):
+            return m
+    return None
+
+
+def _direct_objects(sc, si, changes):
+    nar = sc.get("narration", "")
+    text = _blank_quotes(nar)
+    hs = _humans(sc)
+    for label in _missing_objects(sc):
+        m = _first_match(label, text) or (re.search(r"\b(line|lines)\b", text, re.I) if label == "fishing rod" else None)
+        if m is None:
+            continue
+        if PERSON_NOUN.search(text) and label == "fish":                          # "the fish seller": the seller (added above as a shopkeeper) holds the fish
+            h = next((h for h in hs if h.get("role") == "shopkeeper" and h.get("carry") in (None, "none")), None)
+            if h is not None:
+                h["carry"] = "fish"
+                changes.append(f"scene {si + 1}: the seller now holds the fish")
+            continue
+        if label in SET_PIECES:
+            item, scale, x, y = SET_PIECES[label]
+            if x is None:
+                x = max(HSLOTS.values(), key=lambda v: min([abs(v - _x0(h)) for h in hs] or [999]))
+            sc["things"].insert(0, {"type": "prop", "id": f"sync{si}_{item}", "item": item, "x": float(x), "y": float(y), "scale": scale, "face": 1, "show": [-0.1]})
+            changes.append(f"scene {si + 1}: drew the {item} the narration names")
+        elif label in ITEM_NOUNS and hs:
+            subj = _subject(sc, text, m.start())
+            cands = [h for h in ([subj] if subj else []) + hs if h is not None and (h.get("carry") in (None, "none"))]
+            if not cands and subj is not None and isinstance(subj.get("carry"), str):   # already holds something else: show both, each from the word that names it
+                old = subj["carry"]
+                olabel = next((k for k, v in ITEM_NOUNS.items() if v == old), None)
+                om = _first_match(olabel, text) if olabel else None
+                if om is not None:
+                    first, second = sorted([(om.start(), old), (m.start(), ITEM_NOUNS[label])])
+                    subj["carry"] = {"step": [[0, None], ["@" + _uniq(nar, first[0]), first[1]], ["@" + _uniq(nar, second[0]), second[1]]]}
+                    changes.append(f"scene {si + 1}: the {subj.get('role')} holds the {first[1]}, then the {second[1]}, each from the word that names it")
+                continue
+            if not cands:
+                continue
+            h = cands[0]
+            t0 = "@" + _uniq(nar, _sentence_start(nar, m.start())) if _sentence_start(nar, m.start()) < 0.6 * len(nar) else 0
+            h["carry"] = {"step": [[0, None], [t0, ITEM_NOUNS[label]]]} if t0 != 0 else ITEM_NOUNS[label]
+            changes.append(f"scene {si + 1}: the {h.get('role')} now holds the {label} the narration names")
+
+
+def _direct_place(sc, si, changes):
+    pl = _wrong_place(sc)
+    if not pl:
+        return
+    world, stage = _scene_parts(sc)
+    new = pl[1][0]
+    sc["world"] = f"toon_{world}_{new}"
+    if new not in ("park", "street", "shop"):
+        sc["things"] = [t for t in sc["things"] if not str(t.get("id", "")).startswith("bg")]
+    changes.append(f"scene {si + 1}: the setting is now the {new} (the narration says {pl[0]}; it was painted as a {stage})")
+
+
+# ------------------------------------------------------------------------------------------ the two entry points
+def autodirect(script):
+    """fix, in place, what can be fixed without a writer: motion, time of day, a missing person. Returns the list of changes made."""
+    changes = []
+    if script.get("engine") != "puppet":
+        return changes
+    _begin(script)
+    for si, sc in enumerate(script.get("scenes", [])):
+        if not isinstance(sc.get("things"), list):
+            continue
+        _direct_time(sc, si, changes)
+        _direct_place(sc, si, changes)
+        _direct_people(sc, si, changes)
+        _direct_motion(sc, si, changes)
+        _direct_objects(sc, si, changes)
+    return changes
+
+
+def check_script(script):
+    """plain-language problems left in a compiled script: the narration says something the picture does not show"""
+    bad = []
+    if script.get("engine") != "puppet":
+        return bad
+    _begin(script)
+    for si, sc in enumerate(script.get("scenes", []), 1):
+        if not isinstance(sc.get("things"), list):
+            continue
+        where = f"scene {si}"
+        for kind, idx in _events(sc):
+            h = _subject(sc, _blank_quotes(sc.get("narration", "")), idx)
+            if h is not None and not _moving(h) and not _prop_moves(sc):
+                bad.append(f"{where}: the narration has someone {'running' if kind == 'run' else 'walking'} but nobody moves. Give that actor \"go\" (and \"run\": true for running) with from/to words.")
+                break
+        for role in _missing_roles(sc):
+            bad.append(f"{where}: the narration names the {role.replace('~elder_m', 'old man').replace('~elder_f', 'old woman')} but they are not on screen. Put them in the scene's actors, or take them out of the narration.")
+        for obj in _missing_objects(sc):
+            bad.append(f"{where}: the narration names {obj} but it is not drawn. Use a built-in prop or carry for it (see puppet/builtin_props.py) or take it out of the narration.")
+        w = _time_wanted(sc)
+        world, stage = _scene_parts(sc)
+        if w and world not in w[1]:
+            bad.append(f"{where}: the narration says it is {w[0]} but the sky is {world}. Set the scene's world to {w[0]}.")
+        pl = _wrong_place(sc)
+        if pl:
+            bad.append(f"{where}: the narration names the {pl[0]} but the scene is painted as a {stage}. Use stage {' or '.join(pl[1])}.")
+    return bad
+
+
+def main(argv):
+    fix = "--fix" in argv
+    files = [a for a in argv if a != "--fix"] or sorted(str(p) for p in Path("scripts").glob("*.json"))
+    left = 0
+    for f in files:
+        script = json.loads(Path(f).read_text())
+        changes = autodirect(script) if fix else []
+        if changes:
+            Path(f).write_text(json.dumps(script, indent=1))
+        problems = check_script(script)
+        print(f"{'OFF SCRIPT' if problems else 'ok        '}  {f}" + (f"   ({len(changes)} fixed)" if changes else ""))
+        for c in changes:
+            print("    + " + c)
+        for p in problems:
+            print("    - " + p[:200])
+        left += bool(problems)
+    print(f"\n{left} of {len(files)} scripts still show something different from what the narrator says.")
+    return 1 if left else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

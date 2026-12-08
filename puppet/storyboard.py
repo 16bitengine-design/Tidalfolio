@@ -32,6 +32,7 @@ from . import people as PE
 from . import design as DZ
 from . import builtin_props as BP
 from . import towns as TW
+from . import sync as SY
 
 CHANNEL_THEME = os.environ.get("CHANNEL_THEME", "nursery")      # the channel's music: "nursery" (the lullaby Tidal Hush) or "fusion"
 SPECIES = ("human", "eagle", "squirrel", "rabbit", "cat", "fox")     # new stories use people only; the animals stay for stories already made
@@ -477,6 +478,12 @@ def check_storyboard(sb):
         bad.append("'youtube' needs description, tags and pinned_comment.")
     if not isinstance(sb.get("tiktok"), dict) or not sb["tiktok"].get("caption"):
         bad.append("'tiktok' needs caption and hashtags.")
+    if not bad:                      # the picture must show what the narrator says: whatever the auto-director could not fix goes back to the writer
+        try:
+            for scr in compile_storyboard(sb):
+                bad += [f"{scr.get('title', '')}: {p}" for p in SY.check_script(scr)]
+        except Exception as e:       # never let the extra check break a story that is otherwise valid
+            print(f"(sync check skipped: {e})")
     return bad
 
 
@@ -947,4 +954,5 @@ def compile_storyboard(sb, number=None):
             "story": {"lesson": sb["lesson"].strip(), "cause": sb["cause"]},
             "uncommon_word": {"word": word.get("word", ""), "meaning": word.get("meaning", "")} if pi == 1 else {},
             "props": DZ.sanitize_props(sb.get("props")), "scenes": scenes, "youtube": yt, "tiktok": tt})
+        SY.autodirect(out[-1])         # everything the narration says that can be shown without the writer (running, the time of day, a missing person, a held thing, water...) is shown
     return out

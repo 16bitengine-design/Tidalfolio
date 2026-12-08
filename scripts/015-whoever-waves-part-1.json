@@ -59,6 +59,18 @@
    },
    "things": [
     {
+     "type": "prop",
+     "id": "sync0_pond",
+     "item": "pond",
+     "x": 300.0,
+     "y": 1215.0,
+     "scale": 1.15,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
      "type": "human",
      "id": "carrier",
      "scale": 0.92,
@@ -1290,7 +1302,18 @@
       ]
      },
      "y": 1240.0,
-     "x": 130.0
+     "x": {
+      "kf": [
+       [
+        "@Everyone",
+        130.0
+       ],
+       [
+        "@end-1.0",
+        470.0
+       ]
+      ]
+     }
     },
     {
      "type": "human",
