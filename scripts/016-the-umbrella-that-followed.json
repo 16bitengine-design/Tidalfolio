@@ -78,7 +78,18 @@
       -8
      ],
      "mood": "shocked",
-     "action": "stand",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@opened",
+        "reach"
+       ]
+      ]
+     },
      "seed": 34,
      "carry": "none",
      "bounce": {
@@ -1533,7 +1544,7 @@
   },
   {
    "narration": "He stood there, shaking. Neither spoke a word.",
-   "world": "toon_dusk_street",
+   "world": "toon_dusk_park",
    "camera": {
     "x": 300,
     "y": 1100,

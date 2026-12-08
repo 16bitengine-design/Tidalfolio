@@ -387,6 +387,62 @@ def _direct_objects(sc, si, changes):
             changes.append(f"scene {si + 1}: the {h.get('role')} now holds the {label} the narration names")
 
 
+GESTURE = {  # what a person's body does when the narration says they ... (names are the engine's own actions)
+    "reach": "opened shut grabbed took taken pulled pushed picked snatched reached knocked folded",
+    "offer": "handed gave passed threw",
+    "place": "put placed dropped poured sprinkled closed painted wrote mended swept stirred baked decorated",
+    "hold": "held carried lifted read",
+    "wrap": "hugged wrapped tied",
+    "point": "pointed",
+    "wave": "waved rang whistled blew",
+    "hop": "jumped climbed",
+    "wipe": "cried",
+    "laugh": "laughed",
+    "cower": "knelt bowed",
+}
+_VERB_GESTURE = {v: g for g, vs in GESTURE.items() for v in vs.split()}
+
+
+def _direct_gestures(sc, si, changes):
+    """nobody stands idle while the narration has them doing something: the doer's body does it, from that word on"""
+    nar = sc.get("narration", "")
+    text = _blank_quotes(nar)
+    done = set()
+    for m in DOING.finditer(text):
+        g = _VERB_GESTURE.get(m.group(0).lower())
+        h = _subject(sc, text, m.start())
+        if not g or h is None or id(h) in done or not isinstance(h.get("action"), str) or h.get("action") != "stand" or _moving(h):
+            continue
+        if NEGATED.search(text[max(0, m.start() - 22):m.start()]):
+            continue
+        h["action"] = {"step": [[0, "stand"], ["@" + _uniq(nar, m.start()), g]]}
+        done.add(id(h))
+        changes.append(f"scene {si + 1}: the {h.get('role')} now '{g}' where the narration says '{m.group(0)}' (nobody stands idle)")
+
+
+OUTDOOR = ("street", "park", "shop")
+
+
+def _direct_variety(scenes, changes, props=None):
+    """three scenes in a row in the same place and sky blur together: where the narration names no place, the third moves to another outdoor setting
+    (street, park, shop), as long as everything the narration names is still drawn there"""
+    import copy
+    for i in range(2, len(scenes)):
+        a, b, c = scenes[i - 2], scenes[i - 1], scenes[i]
+        key = lambda sc: (_scene_parts(sc)[0], _scene_parts(sc)[1])
+        if not (key(a) == key(b) == key(c)) or _scene_parts(c)[1] not in OUTDOOR or any(rx.search(_blank_quotes(c.get("narration", ""))) for rx, _ in PLACES):
+            continue
+        world, stage = _scene_parts(c)
+        for new in [x for x in OUTDOOR if x != stage]:
+            trial = copy.deepcopy(c)
+            trial["world"] = f"toon_{world}_{new}"
+            from . import audit as AU                          # the whole audit, so nothing the narration names stops being drawn (a park paints flowers, a street does not)
+            if AU.audit_script({"engine": "puppet", "props": props, "scenes": [trial]}) == []:
+                c["world"] = trial["world"]
+                changes.append(f"scene {i + 1}: moved to the {new} so three scenes in a row do not look the same")
+                break
+
+
 def _direct_place(sc, si, changes):
     pl = _wrong_place(sc)
     if not pl:
@@ -414,6 +470,8 @@ def autodirect(script):
         _direct_people(sc, si, changes)
         _direct_motion(sc, si, changes)
         _direct_objects(sc, si, changes)
+        _direct_gestures(sc, si, changes)
+    _direct_variety([sc for sc in script.get("scenes", []) if isinstance(sc.get("things"), list)], changes, script.get("props"))
     return changes
 
 
@@ -443,6 +501,38 @@ def check_script(script):
         pl = _wrong_place(sc)
         if pl:
             bad.append(f"{where}: the narration names the {pl[0]} but the scene is painted as a {stage}. Use stage {' or '.join(pl[1])}.")
+    return bad
+
+
+# ------------------------------------------------------------------------------------------ BEAT RULES (writer feedback)
+# one beat = one clear visible action: no idle beat, no beat that crams several actions, no long run of identical settings
+DOING = re.compile(r"\b(opened|closed|shut|grabbed|took|taken|held|handed|gave|pulled|pushed|threw|dropped|knocked|picked|carried|put|wrote|read|poured|waved|pointed|hugged|"
+                   r"jumped|climbed|lifted|snatched|tied|wrapped|stirred|baked|decorated|lit|rang|blew|whistled|shouted|laughed|cried|bowed|knelt|stamped|"
+                   r"set|placed|reached|passed|sprinkled|mended|folded|swept|painted)\b", re.I)
+MAX_BEAT_WORDS = 34
+
+
+def _idle(sc):
+    hs = _humans(sc)
+    return bool(hs) and all(isinstance(h.get("action"), str) and h.get("action") == "stand" and not _moving(h) and h.get("carry") in (None, "none") for h in hs) \
+        and not any(t.get("type") == "prop" and not str(t.get("id", "")).startswith(("bg", "sync")) for t in sc.get("things", []))
+
+
+def check_beats(script):
+    """craft problems the story writer must fix (not part of the render gate): idle beats, crammed beats, scenes that blur together"""
+    bad = []
+    if script.get("engine") != "puppet":
+        return bad
+    scenes = [sc for sc in script.get("scenes", []) if isinstance(sc.get("things"), list)]
+    for si, sc in enumerate(scenes, 1):
+        text = _blank_quotes(sc.get("narration", ""))
+        m = DOING.search(text)
+        if m and _idle(sc):
+            bad.append(f"scene {si}: the narration says '{m.group(0)}' but nobody on screen does anything (everyone just stands). Give the person who does it a gesture, a carried item or a prop that changes.")
+        if len(re.findall(r"[A-Za-z0-9']+", sc.get("narration", ""))) > MAX_BEAT_WORDS:
+            bad.append(f"scene {si}: this beat has more than {MAX_BEAT_WORDS} words. Split it: one clear action or visual change per beat.")
+        if si >= 3 and len({(c.get("world"), _scene_parts(c)[1]) for c in scenes[si - 3:si]}) == 1:
+            bad.append(f"scene {si}: three scenes in a row share the same setting and sky. Change the place, the light or a key prop when the story moves on.")
     return bad
 
 

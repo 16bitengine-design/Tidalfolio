@@ -475,7 +475,7 @@
   },
   {
    "narration": "The girl waved with both arms. The shopkeeper waved politely, three seconds too long, then looked away.",
-   "world": "toon_day_street",
+   "world": "toon_day_park",
    "camera": {
     "x": {
      "lin": [
@@ -1225,7 +1225,7 @@
   },
   {
    "narration": "Everyone stopped waving, and the street went quiet.",
-   "world": "toon_dusk_street",
+   "world": "toon_dusk_park",
    "camera": {
     "x": 300,
     "y": 1100,

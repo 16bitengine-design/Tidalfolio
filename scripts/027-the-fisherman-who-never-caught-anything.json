@@ -1293,7 +1293,7 @@
   },
   {
    "narration": "By afternoon the boy had caught three fish, and shouted so loudly that a girl came running to look.",
-   "world": "toon_day_park",
+   "world": "toon_day_street",
    "camera": {
     "x": {
      "lin": [
@@ -2002,7 +2002,7 @@
   },
   {
    "narration": "Soon every child in the village came to learn, and the old man taught them all for free.",
-   "world": "toon_sunset_park",
+   "world": "toon_sunset_street",
    "camera": {
     "x": {
      "lin": [
@@ -2542,7 +2542,7 @@
   },
   {
    "narration": "But they have never felt so full, and the village no longer shakes its head.",
-   "world": "toon_sunset_street",
+   "world": "toon_sunset_park",
    "camera": {
     "x": 300,
     "y": 1100,

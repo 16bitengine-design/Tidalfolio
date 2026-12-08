@@ -837,7 +837,7 @@
   },
   {
    "narration": "Fourteen? Fifteen? He stood frozen, whispering numbers like a man trying to remember a dream.",
-   "world": "toon_day_street",
+   "world": "toon_day_park",
    "camera": {
     "x": 300,
     "y": 1100,
@@ -1740,7 +1740,7 @@
   },
   {
    "narration": "He sat. He breathed. He counted absolutely nothing.",
-   "world": "toon_sunset_park",
+   "world": "toon_sunset_street",
    "camera": {
     "x": 300,
     "y": 1100,
