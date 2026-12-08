@@ -481,7 +481,7 @@ def check_storyboard(sb):
     if not bad:                      # the picture must show what the narrator says: whatever the auto-director could not fix goes back to the writer
         try:
             for scr in compile_storyboard(sb):
-                bad += [f"{scr.get('title', '')}: {p}" for p in SY.check_script(scr)]
+                bad += [f"{scr.get('title', '')}: {p}" for p in SY.check_script(scr) + SY.check_beats(scr)]
         except Exception as e:       # never let the extra check break a story that is otherwise valid
             print(f"(sync check skipped: {e})")
     return bad

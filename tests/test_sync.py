@@ -12,7 +12,7 @@ from puppet import audit, sync as SY   # noqa: E402
 
 
 def _human(role, gender="male", age="adult", x=300.0, who="a"):
-    return {"type": "human", "id": who, "role": role, "gender": gender, "age": age, "x": x, "y": 1240.0, "face": 1, "carry": "none"}
+    return {"type": "human", "id": who, "role": role, "gender": gender, "age": age, "x": x, "y": 1240.0, "face": 1, "carry": "none", "action": "stand"}
 
 
 def _script(narr, humans, world="toon_day_street"):
@@ -64,6 +64,22 @@ def test_a_held_thing_is_given_to_the_right_person_and_a_negated_one_is_not():
     assert [t["carry"] for t in s["scenes"][0]["things"] if t["id"] == "b"][0] != "none"
     n = _script("He had never caught a fish.", [_human("fisherman", who="f")], "toon_day_park")
     assert not any("fish" in p for p in SY.check_script(n))
+
+
+def test_beat_rules_catch_an_idle_beat_a_crammed_beat_and_a_blur():
+    idle = _script("She opened the door and took the letter.", [_human("mother", "female", who="m")])
+    assert any("nobody on screen does anything" in p for p in SY.check_beats(idle))
+    long_beat = _script(" ".join(["word"] * 40) + ".", [_human("boy", who="b")])
+    assert any("more than" in p for p in SY.check_beats(long_beat))
+    blur = {"engine": "puppet", "scenes": [{"narration": "A day.", "world": "toon_day_street", "things": [_human("boy", who="b")]} for _ in range(3)]}
+    assert any("same setting" in p for p in SY.check_beats(blur))
+    ok = _script("She opened the door.", [dict(_human("mother", "female", who="m"), action="reach")])
+    assert SY.check_beats(ok) == []
+
+
+def test_the_writer_prompt_carries_the_beat_rules():
+    from puppet import storywriter as W
+    assert "BEATS (the picture must show every line)" in W._system_prompt_text(8, 14, 1)
 
 
 def test_the_render_gate_runs_the_sync_check():

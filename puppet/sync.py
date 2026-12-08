@@ -446,6 +446,38 @@ def check_script(script):
     return bad
 
 
+# ------------------------------------------------------------------------------------------ BEAT RULES (writer feedback)
+# one beat = one clear visible action: no idle beat, no beat that crams several actions, no long run of identical settings
+DOING = re.compile(r"\b(opened|closed|shut|grabbed|took|taken|held|handed|gave|pulled|pushed|threw|dropped|knocked|picked|carried|put|wrote|read|poured|waved|pointed|hugged|"
+                   r"jumped|climbed|lifted|snatched|tied|wrapped|stirred|baked|decorated|lit|rang|blew|whistled|shouted|laughed|cried|bowed|knelt|stamped|"
+                   r"set|placed|reached|passed|sprinkled|mended|folded|swept|painted)\b", re.I)
+MAX_BEAT_WORDS = 34
+
+
+def _idle(sc):
+    hs = _humans(sc)
+    return bool(hs) and all(isinstance(h.get("action"), str) and h.get("action") == "stand" and not _moving(h) and h.get("carry") in (None, "none") for h in hs) \
+        and not any(t.get("type") == "prop" and not str(t.get("id", "")).startswith(("bg", "sync")) for t in sc.get("things", []))
+
+
+def check_beats(script):
+    """craft problems the story writer must fix (not part of the render gate): idle beats, crammed beats, scenes that blur together"""
+    bad = []
+    if script.get("engine") != "puppet":
+        return bad
+    scenes = [sc for sc in script.get("scenes", []) if isinstance(sc.get("things"), list)]
+    for si, sc in enumerate(scenes, 1):
+        text = _blank_quotes(sc.get("narration", ""))
+        m = DOING.search(text)
+        if m and _idle(sc):
+            bad.append(f"scene {si}: the narration says '{m.group(0)}' but nobody on screen does anything (everyone just stands). Give the person who does it a gesture, a carried item or a prop that changes.")
+        if len(re.findall(r"[A-Za-z0-9']+", sc.get("narration", ""))) > MAX_BEAT_WORDS:
+            bad.append(f"scene {si}: this beat has more than {MAX_BEAT_WORDS} words. Split it: one clear action or visual change per beat.")
+        if si >= 3 and len({(c.get("world"), _scene_parts(c)[1]) for c in scenes[si - 3:si]}) == 1:
+            bad.append(f"scene {si}: three scenes in a row share the same setting and sky. Change the place, the light or a key prop when the story moves on.")
+    return bad
+
+
 def main(argv):
     fix = "--fix" in argv
     files = [a for a in argv if a != "--fix"] or sorted(str(p) for p in Path("scripts").glob("*.json"))
