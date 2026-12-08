@@ -1,0 +1,426 @@
+{
+ "title": "The Fence That Walked",
+ "lesson": "A grudge that has nowhere left to go can finally be put down.",
+ "cause": "believed",
+ "uncommon_word": {
+  "word": "boundary",
+  "meaning": "the line where one thing ends and another begins"
+ },
+ "tone": "stubborn comedy that ends gently",
+ "tone_arc": [
+  "playful, tense, playful, tender, joyful"
+ ],
+ "planted_detail": "Each neighbour moves the fence one inch at night and swears it was always there.",
+ "twist": "The fence runs out of land at a pond, and a dog walks straight through the gap that was always open.",
+ "outline": [
+  "Two neighbours keep moving a shared fence until it hits a pond and a dog shows them it never mattered."
+ ],
+ "youtube": {
+  "description": "Two neighbours, one fence, and a grudge. Every night the fence moves an inch, until it walks across the whole street and meets a pond it cannot cross. A funny story about the oldest argument on the block.",
+  "tags": [
+   "short story",
+   "funny stories",
+   "everyday life",
+   "animated story",
+   "storytelling",
+   "heartwarming",
+   "cartoon story",
+   "neighbours",
+   "fence"
+  ],
+  "pinned_comment": "What is the pettiest argument you ever had with a neighbour?"
+ },
+ "tiktok": {
+  "caption": "Two neighbours moved the same fence for years.",
+  "hashtags": [
+   "#storytime",
+   "#funnystories",
+   "#neighbours",
+   "#animatedstory",
+   "#tidalfolio"
+  ]
+ },
+ "cast": {
+  "gardener": {
+   "role": "gardener",
+   "gender": "male",
+   "age": "elder",
+   "skin": "light",
+   "hair": "grey",
+   "extras": [
+    "beard"
+   ]
+  },
+  "neighbour": {
+   "role": "neighbour",
+   "gender": "female",
+   "age": "elder",
+   "skin": "tan",
+   "hair": "white",
+   "extras": [
+    "glasses"
+   ]
+  }
+ },
+ "parts": [
+  {
+   "thumbnail_scene": 6,
+   "thumbnail_hook": "THE FENCE",
+   "scenes": [
+    {
+     "narration": "The gardener moved the fence one inch into his neighbour's yard, and then went to bed feeling very pleased with himself.",
+     "world": "night",
+     "stage": "home",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "gardener",
+       "at": "ground_left",
+       "mood": "smug",
+       "action": "hips"
+      }
+     ],
+     "popups": [
+      {
+       "text": "ONE INCH!",
+       "kind": "burst",
+       "at": "one inch",
+       "near": "gardener"
+      }
+     ],
+     "props": [
+      {
+       "item": "bg_fence",
+       "at": "ground_right",
+       "size": 1.0
+      }
+     ],
+     "camera": "push_in"
+    },
+    {
+     "narration": "The next night his neighbour crept out in her slippers, and moved it back. Then she added one more inch for luck.",
+     "world": "night",
+     "stage": "park",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "neighbour",
+       "at": "ground_right",
+       "mood": "smug",
+       "action": "point"
+      }
+     ],
+     "popups": [
+      {
+       "text": "TWO INCHES!",
+       "kind": "burst",
+       "at": "one more inch",
+       "near": "neighbour"
+      }
+     ],
+     "props": [
+      {
+       "item": "bg_fence",
+       "at": "ground_left",
+       "size": 1.0
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "For years the fence marched across garden beds and vegetable patches. Neither of them ever admitted a thing.",
+     "world": "day",
+     "stage": "street",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "gardener",
+       "at": "ground_left",
+       "mood": "angry",
+       "action": "point"
+      },
+      {
+       "who": "neighbour",
+       "at": "ground_right",
+       "mood": "angry",
+       "action": "hips"
+      }
+     ],
+     "popups": [
+      {
+       "text": "IT WAS HERE!",
+       "kind": "bubble",
+       "at": "Neither of them",
+       "near": "gardener"
+      }
+     ],
+     "props": [
+      {
+       "item": "bg_fence",
+       "at": "ground_mid",
+       "size": 1.0
+      }
+     ],
+     "camera": "pan_right"
+    },
+    {
+     "narration": "It crossed the lawn. It crossed the garden path. One morning it even leaned out into the road, and a postman had to go around.",
+     "world": "day",
+     "stage": "street",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "gardener",
+       "at": "ground_left",
+       "mood": "shocked",
+       "action": "flap"
+      },
+      {
+       "who": "neighbour",
+       "at": "ground_right",
+       "mood": "smug",
+       "action": "shrug"
+      }
+     ],
+     "props": [
+      {
+       "item": "bg_fence",
+       "at": "ground_mid",
+       "size": 1.2
+      }
+     ],
+     "camera": "pull_back"
+    },
+    {
+     "narration": "They stopped speaking altogether. Each pretended the other one was a rumour, and watered flowers with a very straight back.",
+     "world": "dusk",
+     "stage": "park",
+     "tone": "sad",
+     "actors": [
+      {
+       "who": "gardener",
+       "at": "ground_left",
+       "mood": "sad",
+       "action": "stand"
+      },
+      {
+       "who": "neighbour",
+       "at": "ground_right",
+       "mood": "sad",
+       "action": "hugself"
+      }
+     ],
+     "props": [
+      {
+       "item": "bg_fence",
+       "at": "ground_mid",
+       "size": 1.0
+      }
+     ],
+     "camera": "pan_left"
+    },
+    {
+     "narration": "Then one night the fence stopped. In front of it lay a pond, deep and wide. Neither of them could move it further.",
+     "world": "night",
+     "stage": "park",
+     "tone": "tense",
+     "actors": [
+      {
+       "who": "gardener",
+       "at": "ground_left",
+       "mood": "shocked",
+       "action": "think"
+      },
+      {
+       "who": "neighbour",
+       "at": "ground_right",
+       "mood": "shocked",
+       "action": "reach"
+      }
+     ],
+     "popups": [
+      {
+       "text": "A POND?!",
+       "kind": "burst",
+       "at": "lay a pond",
+       "near": "gardener"
+      }
+     ],
+     "props": [
+      {
+       "item": "bg_fence",
+       "at": "ground_mid",
+       "size": 1.0
+      },
+      {
+       "item": "pond",
+       "at": "ground_mid",
+       "size": 1.1
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "At dawn they stood on opposite banks, glaring across the water, each holding one end of the same old fence.",
+     "world": "dawn",
+     "stage": "park",
+     "tone": "tense",
+     "actors": [
+      {
+       "who": "gardener",
+       "at": "ground_left",
+       "mood": "angry",
+       "action": "point"
+      },
+      {
+       "who": "neighbour",
+       "at": "ground_right",
+       "mood": "angry",
+       "action": "point"
+      }
+     ],
+     "props": [
+      {
+       "item": "bg_fence",
+       "at": "ground_right",
+       "size": 1.0
+      },
+      {
+       "item": "pond",
+       "at": "ground_mid",
+       "size": 1.1
+      }
+     ],
+     "silence_before": "At dawn they stood",
+     "camera": "push_in"
+    },
+    {
+     "narration": "Then a dog trotted out of the bushes. It walked straight through the gap in the fence, wagging its tail the whole way.",
+     "world": "dawn",
+     "stage": "park",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "gardener",
+       "at": "ground_left",
+       "mood": "shocked",
+       "action": "stand"
+      },
+      {
+       "who": "neighbour",
+       "at": "ground_right",
+       "mood": "shocked",
+       "action": "stand"
+      }
+     ],
+     "popups": [
+      {
+       "text": "A DOG!",
+       "kind": "bubble",
+       "at": "trotted out",
+       "near": "gardener"
+      }
+     ],
+     "props": [
+      {
+       "item": "bg_fence",
+       "at": "ground_left",
+       "size": 1.0
+      },
+      {
+       "item": "bg_dog",
+       "at": "ground_mid",
+       "size": 0.9
+      }
+     ],
+     "camera": "push_in"
+    },
+    {
+     "narration": "The neighbour laughed first, and it was a terrible laugh, rusty from years of disuse. The gardener laughed back.",
+     "world": "sunset",
+     "stage": "park",
+     "tone": "tender",
+     "actors": [
+      {
+       "who": "gardener",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "laugh"
+      },
+      {
+       "who": "neighbour",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "laugh"
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "They pulled the fence out of the ground together, and planted a small bench right on the old boundary.",
+     "world": "sunset",
+     "stage": "park",
+     "tone": "joyful",
+     "actors": [
+      {
+       "who": "gardener",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "cheer"
+      },
+      {
+       "who": "neighbour",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "hop"
+      }
+     ],
+     "popups": [
+      {
+       "text": "A BENCH!",
+       "kind": "burst",
+       "at": "small bench",
+       "near": "neighbour"
+      }
+     ],
+     "props": [
+      {
+       "item": "bg_fence",
+       "at": "ground_mid",
+       "size": 1.0
+      }
+     ],
+     "camera": "pan_right"
+    },
+    {
+     "narration": "Each night after that, someone moved the bench one inch. Neither of them ever said who.",
+     "world": "night",
+     "stage": "park",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "gardener",
+       "at": "ground_left",
+       "mood": "smug",
+       "action": "stand"
+      },
+      {
+       "who": "neighbour",
+       "at": "ground_right",
+       "mood": "smug",
+       "action": "hips"
+      }
+     ],
+     "props": [
+      {
+       "item": "pond",
+       "at": "ground_mid",
+       "size": 1.1
+      }
+     ],
+     "camera": "pull_back"
+    }
+   ]
+  }
+ ]
+}

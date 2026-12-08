@@ -1,0 +1,316 @@
+{
+ "title": "The Slowest Collector",
+ "lesson": "Some debts are only an excuse for a stranger to say something kind.",
+ "cause": "believed",
+ "uncommon_word": {
+  "word": "inexorable",
+  "meaning": "impossible to stop or change"
+ },
+ "tone": "comic dread that turns gentle",
+ "tone_arc": [
+  "tense, playful, sad, tender, joyful"
+ ],
+ "planted_detail": "The clerk only ever walks, never runs, and is always exactly one day closer.",
+ "twist": "After thirty years of running, the merchant learns the debt was a single coin.",
+ "outline": [
+  "A merchant flees a clerk who walks after him for thirty years, only to learn he overpaid a coin."
+ ],
+ "youtube": {
+  "description": "A rich merchant feels a hand on his shoulder, and a clerk with a ledger starts walking after him. For thirty years the merchant runs. A funny, gentle story about what we run from.",
+  "tags": [
+   "short story",
+   "funny stories",
+   "everyday life",
+   "animated story",
+   "storytelling",
+   "heartwarming",
+   "cartoon story",
+   "merchant",
+   "debt"
+  ],
+  "pinned_comment": "What have you been running from for years that turned out to be small?"
+ },
+ "tiktok": {
+  "caption": "He ran for 30 years from a man who only walked.",
+  "hashtags": [
+   "#storytime",
+   "#funnystories",
+   "#twist",
+   "#animatedstory",
+   "#tidalfolio"
+  ]
+ },
+ "cast": {
+  "merchant": {
+   "role": "shopkeeper",
+   "gender": "male",
+   "age": "adult",
+   "skin": "tan",
+   "hair": "black",
+   "extras": [
+    "mustache"
+   ]
+  },
+  "clerk": {
+   "role": "office worker",
+   "gender": "male",
+   "age": "adult",
+   "skin": "light",
+   "hair": "brown",
+   "extras": [
+    "glasses"
+   ]
+  }
+ },
+ "parts": [
+  {
+   "thumbnail_scene": 7,
+   "thumbnail_hook": "30 YEARS RUNNING",
+   "scenes": [
+    {
+     "narration": "The merchant felt a hand on his shoulder, but nobody was there. Far down the road, a clerk was walking toward him.",
+     "world": "day",
+     "stage": "street",
+     "tone": "tense",
+     "actors": [
+      {
+       "who": "merchant",
+       "at": "ground_left",
+       "mood": "scared",
+       "action": "tremble"
+      },
+      {
+       "who": "clerk",
+       "at": "ground_right",
+       "mood": "neutral",
+       "action": "stand"
+      }
+     ],
+     "popups": [
+      {
+       "text": "WHO IS THAT?",
+       "kind": "bubble",
+       "at": "a clerk was walking",
+       "near": "merchant"
+      }
+     ],
+     "camera": "push_in"
+    },
+    {
+     "narration": "The clerk carried a thick notebook under one arm. He never ran. He walked at exactly the speed of a Tuesday.",
+     "world": "day",
+     "stage": "street",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "clerk",
+       "at": "ground_left",
+       "mood": "neutral",
+       "action": "stand",
+       "carry": "notebook"
+      },
+      {
+       "who": "merchant",
+       "at": "ground_right",
+       "mood": "scared",
+       "action": "point"
+      }
+     ],
+     "popups": [
+      {
+       "text": "A NOTEBOOK?",
+       "kind": "bubble",
+       "at": "thick notebook",
+       "near": "merchant"
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "So the merchant ran. He crossed rivers, and deserts, and a whole stormy sea, and each morning the clerk was a little closer.",
+     "world": "storm",
+     "stage": "park",
+     "tone": "tense",
+     "actors": [
+      {
+       "who": "merchant",
+       "at": "ground_left",
+       "mood": "scared",
+       "action": "flap"
+      }
+     ],
+     "popups": [
+      {
+       "text": "HE IS CLOSER!",
+       "kind": "burst",
+       "at": "a little closer",
+       "near": "merchant"
+      }
+     ],
+     "camera": "pan_right"
+    },
+    {
+     "narration": "He sold his shop, then his house. Then he sold his name, and took a new one, and grew a beard.",
+     "world": "dusk",
+     "stage": "shop",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "merchant",
+       "at": "ground_left",
+       "mood": "sad",
+       "action": "shrug"
+      },
+      {
+       "who": "clerk",
+       "at": "ground_right",
+       "mood": "neutral",
+       "action": "stand"
+      }
+     ],
+     "camera": "pull_back"
+    },
+    {
+     "narration": "Still the clerk came on. Slow, steady, inexorable. Thirty years passed, and the merchant's hair turned snow white.",
+     "world": "dusk",
+     "stage": "street",
+     "tone": "sad",
+     "actors": [
+      {
+       "who": "merchant",
+       "at": "ground_left",
+       "mood": "sad",
+       "action": "hugself"
+      },
+      {
+       "who": "clerk",
+       "at": "ground_right",
+       "mood": "neutral",
+       "action": "stand"
+      }
+     ],
+     "camera": "pan_left"
+    },
+    {
+     "narration": "At last, in a quiet park at sunset, the merchant's legs gave out. He sat down on a bench and waited.",
+     "world": "sunset",
+     "stage": "park",
+     "tone": "sad",
+     "actors": [
+      {
+       "who": "merchant",
+       "at": "ground_left",
+       "mood": "sleepy",
+       "action": "stand"
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "The clerk arrived, bowed politely, and opened his notebook. \"Sir,\" he said, \"thirty years ago you overpaid a market stall by one coin.\"",
+     "world": "sunset",
+     "stage": "park",
+     "tone": "tense",
+     "actors": [
+      {
+       "who": "clerk",
+       "at": "ground_right",
+       "mood": "neutral",
+       "action": "talk",
+       "carry": "notebook"
+      },
+      {
+       "who": "merchant",
+       "at": "ground_left",
+       "mood": "shocked",
+       "action": "stand"
+      }
+     ],
+     "popups": [
+      {
+       "text": "ONE COIN?",
+       "kind": "burst",
+       "at": "overpaid a market stall",
+       "near": "clerk"
+      }
+     ],
+     "silence_before": "thirty years ago",
+     "camera": "push_in"
+    },
+    {
+     "narration": "He placed it gently in the merchant's palm. The merchant stared at it, and then he began to laugh.",
+     "world": "sunset",
+     "stage": "park",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "clerk",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "offer"
+      },
+      {
+       "who": "merchant",
+       "at": "ground_left",
+       "mood": "shocked",
+       "action": "laugh"
+      }
+     ],
+     "popups": [
+      {
+       "text": "THAT IS ALL?",
+       "kind": "bubble",
+       "at": "began to laugh",
+       "near": "merchant"
+      }
+     ],
+     "camera": "push_in"
+    },
+    {
+     "narration": "He laughed until the sun went down. Then he spent the coin on a loaf of bread, and shared half with the clerk.",
+     "world": "night",
+     "stage": "shop",
+     "tone": "joyful",
+     "actors": [
+      {
+       "who": "merchant",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "cheer",
+       "carry": "baguette"
+      },
+      {
+       "who": "clerk",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "clasp"
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "The clerk closed his notebook, and walked home beside him at the same slow speed, with nothing left to chase.",
+     "world": "night",
+     "stage": "street",
+     "tone": "tender",
+     "actors": [
+      {
+       "who": "merchant",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "wave"
+      },
+      {
+       "who": "clerk",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "wave",
+       "carry": "notebook"
+      }
+     ],
+     "camera": "pan_right"
+    }
+   ]
+  }
+ ]
+}

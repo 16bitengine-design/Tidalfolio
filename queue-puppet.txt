@@ -38,3 +38,9 @@
 025-the-whistle-at-dusk.json
 026-the-boss-who-said-yes.json
 027-the-fisherman-who-never-caught-anything.json
+028-the-worst-cook-in-town.json
+029-the-morning-nobody-could-lie.json
+030-the-town-that-paid-for-lies.json
+031-the-toll-of-one-story.json
+032-the-fence-that-walked.json
+033-the-slowest-collector.json

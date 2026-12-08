@@ -1,0 +1,345 @@
+{
+ "title": "The Morning Nobody Could Lie",
+ "lesson": "People who say the true thing out loud often get kinder answers than they feared.",
+ "cause": "believed",
+ "uncommon_word": {
+  "word": "candor",
+  "meaning": "honesty in what you say"
+ },
+ "tone": "warm comedy",
+ "tone_arc": [
+  "playful, shocked, tense, joyful, tender"
+ ],
+ "planted_detail": "The baker admits his bread is from yesterday, and the customer buys two.",
+ "twist": "The honest truths people dreaded were exactly what everyone wanted to hear.",
+ "outline": [
+  "A whole town wakes up unable to lie, and the truth turns out to be kind."
+ ],
+ "youtube": {
+  "description": "One morning every person in town woke up unable to lie. A baker, a mayor and a shopkeeper find out what honesty really costs. A funny, warm story about one very strange day.",
+  "tags": [
+   "short story",
+   "funny stories",
+   "everyday life",
+   "animated story",
+   "storytelling",
+   "heartwarming",
+   "cartoon story",
+   "baker",
+   "town"
+  ],
+  "pinned_comment": "What is the one true thing you wish you could say out loud?"
+ },
+ "tiktok": {
+  "caption": "One morning, nobody in town could lie.",
+  "hashtags": [
+   "#storytime",
+   "#funnystories",
+   "#honesty",
+   "#animatedstory",
+   "#tidalfolio"
+  ]
+ },
+ "cast": {
+  "baker": {
+   "role": "baker",
+   "gender": "male",
+   "age": "adult",
+   "skin": "light",
+   "hair": "brown",
+   "extras": [
+    "mustache"
+   ]
+  },
+  "mayor": {
+   "role": "boss",
+   "gender": "female",
+   "age": "adult",
+   "skin": "tan",
+   "hair": "black",
+   "extras": [
+    "glasses"
+   ]
+  },
+  "shopkeeper": {
+   "role": "shopkeeper",
+   "gender": "male",
+   "age": "elder",
+   "skin": "dark",
+   "hair": "white"
+  }
+ },
+ "parts": [
+  {
+   "thumbnail_scene": 2,
+   "thumbnail_hook": "NO LIES TODAY",
+   "scenes": [
+    {
+     "narration": "The baker opened his shop and told the first customer, \"This bread is from yesterday.\" He clapped a hand over his mouth.",
+     "world": "dawn",
+     "stage": "shop",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "baker",
+       "at": "ground_left",
+       "mood": "shocked",
+       "action": "facepalm"
+      },
+      {
+       "who": "shopkeeper",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "stand"
+      }
+     ],
+     "popups": [
+      {
+       "text": "OH NO!",
+       "kind": "burst",
+       "at": "from yesterday",
+       "near": "baker"
+      }
+     ],
+     "camera": "push_in"
+    },
+    {
+     "narration": "The customer thanked him, and bought two. The baker stared at him, because nothing like that had ever happened.",
+     "world": "dawn",
+     "stage": "shop",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "baker",
+       "at": "ground_left",
+       "mood": "shocked",
+       "action": "stand"
+      },
+      {
+       "who": "shopkeeper",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "cheer",
+       "carry": "baguette"
+      }
+     ],
+     "popups": [
+      {
+       "text": "TWO?!",
+       "kind": "bubble",
+       "at": "bought two",
+       "near": "baker"
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "At noon the mayor stood on the steps to make her speech. \"I have nothing new to say,\" she said, \"and I am nervous.\"",
+     "world": "day",
+     "stage": "street",
+     "tone": "tense",
+     "actors": [
+      {
+       "who": "mayor",
+       "at": "ground_mid",
+       "mood": "scared",
+       "action": "tremble"
+      }
+     ],
+     "popups": [
+      {
+       "text": "I AM NERVOUS",
+       "kind": "bubble",
+       "at": "I am nervous",
+       "near": "mayor"
+      }
+     ],
+     "props": [
+      {
+       "item": "steps",
+       "at": "ground_mid",
+       "size": 1.0
+      }
+     ],
+     "camera": "pan_right"
+    },
+    {
+     "narration": "The crowd cheered so loudly that the pigeons flew off the square. Nobody had ever liked a speech so much.",
+     "world": "day",
+     "stage": "street",
+     "tone": "joyful",
+     "actors": [
+      {
+       "who": "mayor",
+       "at": "ground_left",
+       "mood": "shocked",
+       "action": "hop"
+      }
+     ],
+     "popups": [
+      {
+       "text": "HURRAH!",
+       "kind": "burst",
+       "at": "The crowd cheered",
+       "near": "mayor"
+      }
+     ],
+     "props": [
+      {
+       "item": "crowd",
+       "at": "ground_right",
+       "size": 1.0
+      },
+      {
+       "item": "pigeon_fly",
+       "at": "ground_mid",
+       "size": 0.8
+      }
+     ],
+     "camera": "pull_back"
+    },
+    {
+     "narration": "Across the square, the old shopkeeper told his rival, \"Your shop is better than mine.\" The rival went bright red.",
+     "world": "day",
+     "stage": "shop",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "shopkeeper",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "point"
+      },
+      {
+       "who": "baker",
+       "at": "ground_right",
+       "mood": "shocked",
+       "action": "hugself"
+      }
+     ],
+     "camera": "pan_left"
+    },
+    {
+     "narration": "By afternoon, the rival had sent him half his customers, and the old man had sent back half his sighs.",
+     "world": "day",
+     "stage": "street",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "shopkeeper",
+       "at": "ground_mid",
+       "mood": "happy",
+       "action": "shrug"
+      },
+      {
+       "who": "baker",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "wave"
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "In the evening, there was a quiet moment on the park bench. \"I did not sleep,\" the baker told the mayor. \"My hands are shaking.\"",
+     "world": "dusk",
+     "stage": "park",
+     "tone": "tender",
+     "actors": [
+      {
+       "who": "baker",
+       "at": "ground_left",
+       "mood": "sad",
+       "action": "clasp"
+      },
+      {
+       "who": "mayor",
+       "at": "ground_right",
+       "mood": "sad",
+       "action": "think"
+      }
+     ],
+     "popups": [
+      {
+       "text": "MY HANDS...",
+       "kind": "bubble",
+       "at": "My hands are shaking",
+       "near": "baker"
+      }
+     ],
+     "camera": "push_in"
+    },
+    {
+     "narration": "\"I practiced that speech for a month,\" she said, \"and I forgot every word.\" He laughed so hard he nearly fell off the bench.",
+     "world": "dusk",
+     "stage": "park",
+     "tone": "tender",
+     "actors": [
+      {
+       "who": "baker",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "laugh"
+      },
+      {
+       "who": "mayor",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "talk"
+      }
+     ],
+     "camera": "push_in"
+    },
+    {
+     "narration": "By sunset the whole town ached from smiling. Each person walked home with a heavy heart that somehow felt lighter.",
+     "world": "sunset",
+     "stage": "street",
+     "tone": "joyful",
+     "actors": [
+      {
+       "who": "baker",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "wave"
+      },
+      {
+       "who": "mayor",
+       "at": "ground_mid",
+       "mood": "happy",
+       "action": "cheer"
+      },
+      {
+       "who": "shopkeeper",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "hop"
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "Nobody lied that morning. Nobody had to, because the whole town had spent the day full of candor and warm bread.",
+     "world": "sunset",
+     "stage": "shop",
+     "tone": "tender",
+     "actors": [
+      {
+       "who": "baker",
+       "at": "ground_mid",
+       "mood": "happy",
+       "action": "offer",
+       "carry": "baguette"
+      },
+      {
+       "who": "shopkeeper",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "clasp"
+      }
+     ],
+     "camera": "pan_right"
+    }
+   ]
+  }
+ ]
+}

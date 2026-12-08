@@ -1,0 +1,402 @@
+{
+ "title": "The Worst Cook in Town",
+ "lesson": "Being too good at something can quietly make everyone around you stop trying.",
+ "cause": "believed",
+ "uncommon_word": {
+  "word": "impeccable",
+  "meaning": "perfect, without a single fault"
+ },
+ "tone": "dry comedy that turns warm",
+ "tone_arc": [
+  "playful, tense, tender, joyful, tender"
+ ],
+ "planted_detail": "Her neighbour sighs happily every time she burns a loaf.",
+ "twist": "The town stopped cooking because her food was too good to compete with.",
+ "outline": [
+  "A baker tries and fails to cook badly enough to win a contest for the worst cook."
+ ],
+ "youtube": {
+  "description": "In this town the worst cook wins a restaurant. One baker tries everything to cook badly, and keeps failing. A funny story about a contest nobody planned to lose.",
+  "tags": [
+   "short story",
+   "funny stories",
+   "everyday life",
+   "animated story",
+   "storytelling",
+   "heartwarming",
+   "cartoon story",
+   "baker",
+   "cooking"
+  ],
+  "pinned_comment": "What is the one thing you are secretly too good at?"
+ },
+ "tiktok": {
+  "caption": "She tried SO hard to cook badly.",
+  "hashtags": [
+   "#storytime",
+   "#funnystories",
+   "#baker",
+   "#animatedstory",
+   "#tidalfolio"
+  ]
+ },
+ "cast": {
+  "baker": {
+   "role": "baker",
+   "gender": "female",
+   "age": "adult",
+   "skin": "tan",
+   "hair": "black"
+  },
+  "judge": {
+   "role": "judge",
+   "gender": "male",
+   "age": "elder",
+   "skin": "light",
+   "hair": "grey",
+   "extras": [
+    "glasses"
+   ]
+  },
+  "neighbour": {
+   "role": "neighbour",
+   "gender": "male",
+   "age": "adult",
+   "skin": "brown",
+   "hair": "black"
+  }
+ },
+ "parts": [
+  {
+   "thumbnail_scene": 6,
+   "thumbnail_hook": "WORST COOK WINS?",
+   "scenes": [
+    {
+     "narration": "The worst cook wins a restaurant. The baker wants it badly, though nothing she makes has ever come out wrong.",
+     "world": "day",
+     "stage": "street",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "baker",
+       "at": "ground_mid",
+       "mood": "angry",
+       "action": "point"
+      },
+      {
+       "who": "neighbour",
+       "at": "ground_left",
+       "mood": "sad",
+       "action": "shrug"
+      }
+     ],
+     "popups": [
+      {
+       "text": "WORST WINS!",
+       "kind": "burst",
+       "at": "wins a restaurant",
+       "near": "baker"
+      }
+     ],
+     "camera": "push_in"
+    },
+    {
+     "narration": "She burned the loaves on purpose. The crust turned dark and smoky, and her neighbour closed his eyes and sighed.",
+     "world": "day",
+     "stage": "kitchen",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "baker",
+       "at": "ground_left",
+       "mood": "smug",
+       "action": "hips"
+      },
+      {
+       "who": "neighbour",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "clasp"
+      }
+     ],
+     "popups": [
+      {
+       "text": "SO SMOKY!",
+       "kind": "bubble",
+       "at": "dark and smoky",
+       "near": "neighbour"
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "She swapped the sugar for salt. The cake came out sweet and salty at once, and the judge quietly asked for the recipe.",
+     "world": "day",
+     "stage": "shop",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "baker",
+       "at": "ground_left",
+       "mood": "shocked",
+       "action": "offer",
+       "carry": "cake"
+      },
+      {
+       "who": "judge",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "talk"
+      }
+     ],
+     "popups": [
+      {
+       "text": "THE RECIPE?",
+       "kind": "bubble",
+       "at": "asked for the recipe",
+       "near": "judge"
+      }
+     ],
+     "camera": "pan_right"
+    },
+    {
+     "narration": "She dropped the soup. It landed in a bowl without spilling a drop, and the neighbour began to clap.",
+     "world": "day",
+     "stage": "kitchen",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "baker",
+       "at": "ground_mid",
+       "mood": "shocked",
+       "action": "flap"
+      },
+      {
+       "who": "neighbour",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "cheer"
+      }
+     ],
+     "popups": [
+      {
+       "text": "NOT A DROP!",
+       "kind": "burst",
+       "at": "without spilling a drop",
+       "near": "baker"
+      }
+     ],
+     "props": [
+      {
+       "item": "soup",
+       "at": "ground_left",
+       "size": 0.8
+      }
+     ],
+     "camera": "pull_back"
+    },
+    {
+     "narration": "So she locked her best cake in a cupboard for a week. The whole street smelled it anyway.",
+     "world": "dusk",
+     "stage": "kitchen",
+     "tone": "tense",
+     "actors": [
+      {
+       "who": "baker",
+       "at": "ground_mid",
+       "mood": "scared",
+       "action": "place",
+       "carry": "cake"
+      }
+     ],
+     "popups": [
+      {
+       "text": "IT SMELLS!",
+       "kind": "bubble",
+       "at": "smelled it anyway",
+       "near": "baker"
+      }
+     ],
+     "camera": "pan_left"
+    },
+    {
+     "narration": "Word spread. By the last day a long line of hungry people stood outside her kitchen, waiting for whatever she had hidden.",
+     "world": "dusk",
+     "stage": "street",
+     "tone": "tense",
+     "actors": [
+      {
+       "who": "baker",
+       "at": "ground_left",
+       "mood": "scared",
+       "action": "cower"
+      },
+      {
+       "who": "neighbour",
+       "at": "ground_right",
+       "mood": "shocked",
+       "action": "point"
+      }
+     ],
+     "popups": [
+      {
+       "text": "A LINE?!",
+       "kind": "burst",
+       "at": "a long line",
+       "near": "baker"
+      }
+     ],
+     "props": [
+      {
+       "item": "crowd",
+       "at": "ground_mid",
+       "size": 1.0
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "The judge came last, in a tired grey coat, and ate a little of her soup.",
+     "world": "sunset",
+     "stage": "shop",
+     "tone": "tense",
+     "actors": [
+      {
+       "who": "judge",
+       "at": "ground_mid",
+       "mood": "neutral",
+       "action": "think"
+      },
+      {
+       "who": "baker",
+       "at": "ground_left",
+       "mood": "scared",
+       "action": "clasp"
+      }
+     ],
+     "props": [
+      {
+       "item": "soup",
+       "at": "ground_right",
+       "size": 0.8
+      }
+     ],
+     "silence_before": "ate a little",
+     "camera": "push_in"
+    },
+    {
+     "narration": "He set it down and said nothing for a long time. Then he wiped his eyes with a napkin.",
+     "world": "sunset",
+     "stage": "shop",
+     "tone": "tender",
+     "actors": [
+      {
+       "who": "judge",
+       "at": "ground_mid",
+       "mood": "sad",
+       "action": "wipe"
+      },
+      {
+       "who": "baker",
+       "at": "ground_left",
+       "mood": "shocked",
+       "action": "hugself"
+      }
+     ],
+     "camera": "push_in"
+    },
+    {
+     "narration": "\"Nobody cooks in this town any more,\" he said. \"They only wait for you.\" Her neighbour had not made his own dinner in a month.",
+     "world": "sunset",
+     "stage": "shop",
+     "tone": "tender",
+     "actors": [
+      {
+       "who": "judge",
+       "at": "ground_mid",
+       "mood": "sad",
+       "action": "talk"
+      },
+      {
+       "who": "neighbour",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "shrug"
+      },
+      {
+       "who": "baker",
+       "at": "ground_left",
+       "mood": "shocked",
+       "action": "stand"
+      }
+     ],
+     "popups": [
+      {
+       "text": "A WHOLE MONTH?",
+       "kind": "bubble",
+       "at": "in a month",
+       "near": "neighbour"
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "So the town gave the restaurant to the baker, for being so impeccable that nobody else dared to cook.",
+     "world": "sunset",
+     "stage": "street",
+     "tone": "joyful",
+     "actors": [
+      {
+       "who": "baker",
+       "at": "ground_mid",
+       "mood": "happy",
+       "action": "cheer"
+      },
+      {
+       "who": "judge",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "laugh"
+      },
+      {
+       "who": "neighbour",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "hop"
+      }
+     ],
+     "popups": [
+      {
+       "text": "SHE WINS!",
+       "kind": "burst",
+       "at": "gave the restaurant",
+       "near": "baker"
+      }
+     ],
+     "camera": "pan_right"
+    },
+    {
+     "narration": "That evening she stood at her own stove and burned one loaf, slowly, just to hear her neighbour sigh.",
+     "world": "sunset",
+     "stage": "kitchen",
+     "tone": "tender",
+     "actors": [
+      {
+       "who": "baker",
+       "at": "ground_left",
+       "mood": "smug",
+       "action": "think"
+      },
+      {
+       "who": "neighbour",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "clasp"
+      }
+     ],
+     "camera": "pull_back"
+    }
+   ]
+  }
+ ]
+}

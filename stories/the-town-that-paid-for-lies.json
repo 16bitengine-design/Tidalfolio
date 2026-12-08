@@ -1,0 +1,373 @@
+{
+ "title": "The Town That Paid for Lies",
+ "lesson": "One honest person is worth more to a town than a thousand paid compliments.",
+ "cause": "believed",
+ "uncommon_word": {
+  "word": "scrupulous",
+  "meaning": "careful to do what is right"
+ },
+ "tone": "deadpan comedy that turns emotional",
+ "tone_arc": [
+  "playful, tense, eerie, joyful, tender"
+ ],
+ "planted_detail": "Every honest answer costs the shopkeeper one coin and he pays it without a word.",
+ "twist": "The stranger is the mayor, and the whole town lines up for the one person who will not lie.",
+ "outline": [
+  "A shopkeeper who cannot lie goes broke in a town that pays for lies, until the mayor tests him."
+ ],
+ "youtube": {
+  "description": "In this town a lie pays ten coins and the truth costs one. A shopkeeper who cannot tell a lie is nearly broke, until a stranger walks in with one strange question.",
+  "tags": [
+   "short story",
+   "funny stories",
+   "everyday life",
+   "animated story",
+   "storytelling",
+   "heartwarming",
+   "cartoon story",
+   "shopkeeper",
+   "honesty"
+  ],
+  "pinned_comment": "Who is the one person you always believe?"
+ },
+ "tiktok": {
+  "caption": "Lies pay ten coins. He could not tell one.",
+  "hashtags": [
+   "#storytime",
+   "#funnystories",
+   "#honesty",
+   "#animatedstory",
+   "#tidalfolio"
+  ]
+ },
+ "cast": {
+  "shopkeeper": {
+   "role": "shopkeeper",
+   "gender": "male",
+   "age": "adult",
+   "skin": "brown",
+   "hair": "black",
+   "extras": [
+    "mustache"
+   ]
+  },
+  "neighbour": {
+   "role": "neighbour",
+   "gender": "female",
+   "age": "adult",
+   "skin": "light",
+   "hair": "blonde"
+  },
+  "stranger": {
+   "role": "stranger",
+   "gender": "male",
+   "age": "elder",
+   "skin": "fair",
+   "hair": "grey"
+  }
+ },
+ "parts": [
+  {
+   "thumbnail_scene": 5,
+   "thumbnail_hook": "WHO CAN YOU TRUST?",
+   "scenes": [
+    {
+     "narration": "In this town a lie pays ten coins. The truth costs one, and the shopkeeper had never told a lie.",
+     "world": "day",
+     "stage": "shop",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "shopkeeper",
+       "at": "ground_mid",
+       "mood": "sad",
+       "action": "shrug"
+      },
+      {
+       "who": "neighbour",
+       "at": "ground_left",
+       "mood": "smug",
+       "action": "point"
+      }
+     ],
+     "popups": [
+      {
+       "text": "TRUTH COSTS ONE",
+       "kind": "burst",
+       "at": "The truth costs one",
+       "near": "neighbour"
+      }
+     ],
+     "camera": "push_in"
+    },
+    {
+     "narration": "His pockets were nearly empty. His neighbour tried to teach him. \"Say the bread is fresh,\" she said.",
+     "world": "day",
+     "stage": "street",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "neighbour",
+       "at": "ground_left",
+       "mood": "angry",
+       "action": "talk"
+      },
+      {
+       "who": "shopkeeper",
+       "at": "ground_right",
+       "mood": "sad",
+       "action": "hold",
+       "carry": "baguette"
+      }
+     ],
+     "popups": [
+      {
+       "text": "SAY IT!",
+       "kind": "bubble",
+       "at": "Say the bread",
+       "near": "neighbour"
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "\"It is from yesterday,\" he said. \"Then say it is the best in town.\" \"The baker down the road makes better,\" he told her.",
+     "world": "day",
+     "stage": "shop",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "shopkeeper",
+       "at": "ground_right",
+       "mood": "neutral",
+       "action": "shrug"
+      },
+      {
+       "who": "neighbour",
+       "at": "ground_left",
+       "mood": "shocked",
+       "action": "facepalm"
+      }
+     ],
+     "popups": [
+      {
+       "text": "OH NO.",
+       "kind": "bubble",
+       "at": "makes better",
+       "near": "neighbour"
+      }
+     ],
+     "camera": "pan_right"
+    },
+    {
+     "narration": "Every honest answer cost him a coin, and he paid it every time, even when nobody was watching.",
+     "world": "dusk",
+     "stage": "street",
+     "tone": "tender",
+     "actors": [
+      {
+       "who": "shopkeeper",
+       "at": "ground_mid",
+       "mood": "sad",
+       "action": "place"
+      }
+     ],
+     "camera": "pull_back"
+    },
+    {
+     "narration": "One grey morning a stranger in a long coat walked in. \"Is there one lie in this town I can trust?\" he asked.",
+     "world": "storm",
+     "stage": "shop",
+     "tone": "eerie",
+     "actors": [
+      {
+       "who": "stranger",
+       "at": "ground_left",
+       "mood": "neutral",
+       "action": "point"
+      },
+      {
+       "who": "shopkeeper",
+       "at": "ground_right",
+       "mood": "scared",
+       "action": "cower"
+      }
+     ],
+     "popups": [
+      {
+       "text": "A LIE?",
+       "kind": "bubble",
+       "at": "one lie in this town",
+       "near": "stranger"
+      }
+     ],
+     "camera": "pan_left"
+    },
+    {
+     "narration": "The shopkeeper thought for a long time. Then he said, \"No.\"",
+     "world": "storm",
+     "stage": "shop",
+     "tone": "tense",
+     "actors": [
+      {
+       "who": "shopkeeper",
+       "at": "ground_right",
+       "mood": "scared",
+       "action": "think"
+      },
+      {
+       "who": "stranger",
+       "at": "ground_left",
+       "mood": "neutral",
+       "action": "stand"
+      }
+     ],
+     "silence_before": "Then he said",
+     "camera": "hold"
+    },
+    {
+     "narration": "The stranger smiled. It was the first honest answer anyone had given him in thirty years.",
+     "world": "storm",
+     "stage": "shop",
+     "tone": "tender",
+     "actors": [
+      {
+       "who": "stranger",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "laugh"
+      },
+      {
+       "who": "shopkeeper",
+       "at": "ground_right",
+       "mood": "shocked",
+       "action": "stand"
+      }
+     ],
+     "popups": [
+      {
+       "text": "HONEST!",
+       "kind": "burst",
+       "at": "first honest answer",
+       "near": "stranger"
+      }
+     ],
+     "camera": "push_in"
+    },
+    {
+     "narration": "He opened his coat, and underneath hung the mayor's sash. The neighbour gasped out loud.",
+     "world": "storm",
+     "stage": "street",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "stranger",
+       "at": "ground_mid",
+       "mood": "smug",
+       "action": "hips"
+      },
+      {
+       "who": "shopkeeper",
+       "at": "ground_left",
+       "mood": "shocked",
+       "action": "flap"
+      },
+      {
+       "who": "neighbour",
+       "at": "ground_right",
+       "mood": "shocked",
+       "action": "facepalm"
+      }
+     ],
+     "popups": [
+      {
+       "text": "THE MAYOR?!",
+       "kind": "burst",
+       "at": "the mayor's sash",
+       "near": "neighbour"
+      }
+     ],
+     "camera": "push_in"
+    },
+    {
+     "narration": "By evening the whole town stood in line at his counter. People who were paid to lie wanted one person they could believe.",
+     "world": "sunset",
+     "stage": "shop",
+     "tone": "joyful",
+     "actors": [
+      {
+       "who": "shopkeeper",
+       "at": "ground_mid",
+       "mood": "happy",
+       "action": "cheer"
+      },
+      {
+       "who": "neighbour",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "hop"
+      }
+     ],
+     "popups": [
+      {
+       "text": "A LINE!",
+       "kind": "burst",
+       "at": "stood in line",
+       "near": "neighbour"
+      }
+     ],
+     "props": [
+      {
+       "item": "crowd",
+       "at": "ground_right",
+       "size": 1.0
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "His shop became the busiest in town, and the most scrupulous place for miles around.",
+     "world": "sunset",
+     "stage": "street",
+     "tone": "joyful",
+     "actors": [
+      {
+       "who": "shopkeeper",
+       "at": "ground_mid",
+       "mood": "happy",
+       "action": "wave"
+      },
+      {
+       "who": "stranger",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "clasp"
+      }
+     ],
+     "camera": "pan_right"
+    },
+    {
+     "narration": "Each night he still paid one coin for the truth. And each night the neighbour dropped in two beside it.",
+     "world": "night",
+     "stage": "shop",
+     "tone": "tender",
+     "actors": [
+      {
+       "who": "shopkeeper",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "place"
+      },
+      {
+       "who": "neighbour",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "offer"
+      }
+     ],
+     "camera": "pull_back"
+    }
+   ]
+  }
+ ]
+}
