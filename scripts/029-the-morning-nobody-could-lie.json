@@ -1,0 +1,3217 @@
+{
+ "engine": "puppet",
+ "look": "vector",
+ "cast_species": [
+  "human"
+ ],
+ "cast_roles": [
+  "baker",
+  "boss",
+  "shopkeeper"
+ ],
+ "cast_lead": {
+  "role": "baker",
+  "gender": "male"
+ },
+ "slug": "029-the-morning-nobody-could-lie",
+ "title": "The Morning Nobody Could Lie",
+ "short_title": "The Morning Nobody Could Lie",
+ "series_part": {
+  "story": "The Morning Nobody Could Lie",
+  "part": 1,
+  "of": 1
+ },
+ "thumbnail_scene": 2,
+ "thumbnail_hook": "NO LIES TODAY",
+ "voice": {
+  "kokoro": "tidal"
+ },
+ "theme": "nursery",
+ "story": {
+  "lesson": "People who say the true thing out loud often get kinder answers than they feared.",
+  "cause": "believed"
+ },
+ "uncommon_word": {
+  "word": "candor",
+  "meaning": "honesty in what you say"
+ },
+ "props": {},
+ "scenes": [
+  {
+   "narration": "The baker opened his shop and told the first customer, \"This bread is from yesterday.\" He clapped a hand over his mouth.",
+   "world": "toon_dawn_shop",
+   "camera": {
+    "x": 300,
+    "y": 1100,
+    "z": {
+     "kf": [
+      [
+       0,
+       1.5
+      ],
+      [
+       "@end",
+       1.7999999999999998
+      ]
+     ]
+    }
+   },
+   "things": [
+    {
+     "type": "prop",
+     "id": "bgs0_0",
+     "item": "bg_flowers",
+     "x": 590.0,
+     "y": 1195.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs0_1",
+     "item": "bg_bush",
+     "x": 40.0,
+     "y": 1195.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "human",
+     "id": "bg0_0",
+     "scale": 0.52,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "grandfather",
+     "gender": "male",
+     "age": "elder",
+     "skin": "fair",
+     "hair": "black",
+     "extras": [],
+     "eye": "open",
+     "brow": [
+      0,
+      0
+     ],
+     "mood": "neutral",
+     "action": "stand",
+     "seed": 5,
+     "carry": "none",
+     "bounce": {
+      "sin": {
+       "amp": 1.5,
+       "rate": 2.5,
+       "phase": 1.0
+      }
+     },
+     "t_offset": 1.85,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        1.8,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        3.3000000000000003,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1170.0,
+     "x": {
+      "kf": [
+       [
+        0,
+        300.0
+       ],
+       [
+        "@end",
+        190.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "human",
+     "id": "baker",
+     "scale": 1.0,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "baker",
+     "gender": "male",
+     "age": "adult",
+     "skin": "light",
+     "hair": "brown",
+     "extras": [
+      "mustache"
+     ],
+     "eye": "wide",
+     "brow": [
+      -8,
+      -8
+     ],
+     "mood": "shocked",
+     "action": "facepalm",
+     "seed": 9,
+     "bounce": {
+      "sin": {
+       "amp": 3,
+       "rate": 26,
+       "phase": 2.0
+      }
+     },
+     "t_offset": 3.33,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        4.6,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        5.5,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 130.0
+    },
+    {
+     "type": "human",
+     "id": "shopkeeper",
+     "scale": 1.0,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "shopkeeper",
+     "gender": "male",
+     "age": "elder",
+     "skin": "dark",
+     "hair": "white",
+     "extras": [],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "stand",
+     "seed": 2,
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 0.0
+      }
+     },
+     "t_offset": 0.74,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        3.2,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        4.7,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 470.0
+    }
+   ],
+   "popups": [
+    {
+     "text": "OH NO!",
+     "at": "@from yesterday",
+     "dur": 2.2,
+     "x": 170,
+     "y": 690,
+     "size": 64,
+     "shape": "burst",
+     "shake": 6
+    }
+   ],
+   "music": {
+    "pad": 0.55,
+    "prog": [
+     [
+      48,
+      55,
+      60,
+      64
+     ],
+     [
+      53,
+      57,
+      60,
+      65
+     ],
+     [
+      55,
+      59,
+      62,
+      67
+     ],
+     [
+      48,
+      55,
+      60,
+      64
+     ]
+    ],
+    "pluck": {
+     "step": 0.45,
+     "notes": [
+      0,
+      2,
+      1,
+      3,
+      2,
+      4,
+      3,
+      1
+     ],
+     "vol": 0.85,
+     "scale": [
+      72,
+      74,
+      76,
+      79,
+      81,
+      84,
+      86
+     ],
+     "len": 0.9
+    }
+   },
+   "tone": "playful"
+  },
+  {
+   "narration": "The customer thanked him, and bought two. The baker stared at him, because nothing like that had ever happened.",
+   "world": "toon_dawn_shop",
+   "camera": {
+    "x": 300,
+    "y": 1100,
+    "z": {
+     "kf": [
+      [
+       0,
+       1.5
+      ],
+      [
+       "@end",
+       1.5675
+      ]
+     ]
+    }
+   },
+   "things": [
+    {
+     "type": "prop",
+     "id": "bgs1_0",
+     "item": "bg_flowers",
+     "x": 40.0,
+     "y": 1195.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs1_1",
+     "item": "bg_bush",
+     "x": 590.0,
+     "y": 1195.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "human",
+     "id": "bg1_0",
+     "scale": 0.52,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "mother",
+     "gender": "male",
+     "age": "adult",
+     "skin": "dark",
+     "hair": "black",
+     "extras": [],
+     "eye": "open",
+     "brow": [
+      0,
+      0
+     ],
+     "mood": "neutral",
+     "action": "stand",
+     "seed": 10,
+     "carry": "none",
+     "bounce": {
+      "sin": {
+       "amp": 1.5,
+       "rate": 2.5,
+       "phase": 1.5
+      }
+     },
+     "t_offset": 3.7,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        1.8,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        3.0,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1170.0,
+     "x": {
+      "kf": [
+       [
+        0,
+        300.0
+       ],
+       [
+        "@end",
+        190.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "prop",
+     "id": "bgthing1",
+     "item": "bg_dog",
+     "face": -1,
+     "show": [
+      -0.1
+     ],
+     "scale": 0.62,
+     "y": 1190.0,
+     "bob": [
+      3,
+      7.0
+     ],
+     "x": {
+      "kf": [
+       [
+        0,
+        560.0
+       ],
+       [
+        "@end",
+        370.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "human",
+     "id": "baker",
+     "scale": 1.0,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "baker",
+     "gender": "male",
+     "age": "adult",
+     "skin": "light",
+     "hair": "brown",
+     "extras": [
+      "mustache"
+     ],
+     "eye": "wide",
+     "brow": [
+      -8,
+      -8
+     ],
+     "mood": "shocked",
+     "action": "stand",
+     "seed": 9,
+     "bounce": {
+      "sin": {
+       "amp": 3,
+       "rate": 26,
+       "phase": 2.0
+      }
+     },
+     "t_offset": 3.33,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        4.6,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        5.5,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 130.0
+    },
+    {
+     "type": "human",
+     "id": "shopkeeper",
+     "scale": 1.0,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "shopkeeper",
+     "gender": "male",
+     "age": "elder",
+     "skin": "dark",
+     "hair": "white",
+     "extras": [],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "cheer",
+     "seed": 2,
+     "carry": "baguette",
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 0.0
+      }
+     },
+     "t_offset": 0.74,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        3.2,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        4.7,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 470.0
+    }
+   ],
+   "popups": [
+    {
+     "text": "TWO?!",
+     "at": "@bought two",
+     "dur": 2.2,
+     "x": 130,
+     "y": 690,
+     "size": 52,
+     "shape": "bubble"
+    }
+   ],
+   "music": {
+    "pad": 0.55,
+    "prog": [
+     [
+      48,
+      55,
+      60,
+      64
+     ],
+     [
+      53,
+      57,
+      60,
+      65
+     ],
+     [
+      55,
+      59,
+      62,
+      67
+     ],
+     [
+      48,
+      55,
+      60,
+      64
+     ]
+    ],
+    "pluck": {
+     "step": 0.45,
+     "notes": [
+      0,
+      2,
+      1,
+      3,
+      2,
+      4,
+      3,
+      1
+     ],
+     "vol": 0.85,
+     "scale": [
+      72,
+      74,
+      76,
+      79,
+      81,
+      84,
+      86
+     ],
+     "len": 0.9
+    }
+   },
+   "tone": "playful"
+  },
+  {
+   "narration": "At noon the mayor stood on the steps to make her speech. \"I have nothing new to say,\" she said, \"and I am nervous.\"",
+   "world": "toon_day_street",
+   "camera": {
+    "x": {
+     "lin": [
+      [
+       0,
+       250
+      ],
+      [
+       "@end",
+       350
+      ]
+     ]
+    },
+    "y": 1100,
+    "z": 1.5
+   },
+   "things": [
+    {
+     "type": "prop",
+     "id": "bgs2_0",
+     "item": "bg_lamp",
+     "x": 560.0,
+     "y": 1150.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs2_1",
+     "item": "bg_pine_dark",
+     "x": 30.0,
+     "y": 1168.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs2_2",
+     "item": "bg_bush",
+     "x": 330.0,
+     "y": 1195.0,
+     "scale": 0.6375,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "human",
+     "id": "bg2_0",
+     "scale": 0.52,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "neighbour",
+     "gender": "male",
+     "age": "adult",
+     "skin": "brown",
+     "hair": "black",
+     "extras": [],
+     "eye": "open",
+     "brow": [
+      0,
+      0
+     ],
+     "mood": "neutral",
+     "action": "stand",
+     "seed": 47,
+     "carry": "none",
+     "bounce": {
+      "sin": {
+       "amp": 1.5,
+       "rate": 2.5,
+       "phase": 1.0
+      }
+     },
+     "t_offset": 4.81,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        3.2,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        4.7,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1170.0,
+     "x": {
+      "kf": [
+       [
+        0,
+        20.0
+       ],
+       [
+        "@end",
+        130.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "human",
+     "id": "bg2_1",
+     "scale": 0.52,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "office worker",
+     "gender": "female",
+     "age": "adult",
+     "skin": "light",
+     "hair": "brown",
+     "extras": [],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "stand",
+     "seed": 47,
+     "carry": "none",
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 1.0
+      }
+     },
+     "t_offset": 4.81,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        3.2,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        4.7,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1170.0,
+     "x": 600.0
+    },
+    {
+     "type": "prop",
+     "id": "bgthing2",
+     "item": "bg_bird",
+     "face": 1,
+     "show": [
+      -0.1
+     ],
+     "scale": 1.15,
+     "y": 1240.0,
+     "float": 700.0,
+     "bob": [
+      7,
+      10.0
+     ],
+     "x": {
+      "kf": [
+       [
+        0,
+        -80.0
+       ],
+       [
+        "@end",
+        700.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "prop",
+     "id": "prop0",
+     "item": "steps",
+     "x": 300.0,
+     "y": 1240.0,
+     "scale": 1.0,
+     "face": 1
+    },
+    {
+     "type": "human",
+     "id": "mayor",
+     "scale": 1.0,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "boss",
+     "gender": "female",
+     "age": "adult",
+     "skin": "tan",
+     "hair": "black",
+     "extras": [
+      "glasses"
+     ],
+     "eye": "wide",
+     "brow": [
+      -4,
+      -4
+     ],
+     "mood": "scared",
+     "action": "tremble",
+     "seed": 10,
+     "bounce": {
+      "sin": {
+       "amp": 3,
+       "rate": 30,
+       "phase": 2.0
+      }
+     },
+     "t_offset": 3.7,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        1.8,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        3.0,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 300.0
+    }
+   ],
+   "popups": [
+    {
+     "text": "I AM NERVOUS",
+     "at": "@I am nervous",
+     "dur": 2.2,
+     "x": 300,
+     "y": 760,
+     "size": 52,
+     "shape": "bubble"
+    }
+   ],
+   "music": {
+    "pad": 0.75,
+    "prog": [
+     [
+      38,
+      45,
+      50,
+      53
+     ],
+     [
+      38,
+      45,
+      50,
+      52
+     ],
+     [
+      37,
+      44,
+      49,
+      52
+     ],
+     [
+      38,
+      45,
+      50,
+      53
+     ]
+    ],
+    "drone": {
+     "from": 0.5,
+     "peak": 0.34
+    },
+    "pluck": {
+     "step": 0.42,
+     "notes": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      2
+     ],
+     "vol": 0.8,
+     "scale": [
+      45,
+      46,
+      48,
+      51,
+      52
+     ],
+     "len": 0.7
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The crowd cheered so loudly that the pigeons flew off the square. Nobody had ever liked a speech so much.",
+   "world": "toon_day_street",
+   "camera": {
+    "x": 300,
+    "y": 1100,
+    "z": {
+     "kf": [
+      [
+       0,
+       1.7399999999999998
+      ],
+      [
+       "@end",
+       1.44
+      ]
+     ]
+    }
+   },
+   "things": [
+    {
+     "type": "prop",
+     "id": "bgs3_0",
+     "item": "bg_lamp",
+     "x": 330.0,
+     "y": 1150.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs3_1",
+     "item": "bg_tree",
+     "x": 560.0,
+     "y": 1168.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs3_2",
+     "item": "bg_flowers",
+     "x": 120.0,
+     "y": 1195.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "prop0",
+     "item": "crowd",
+     "x": 470.0,
+     "y": 1240.0,
+     "scale": 1.0,
+     "face": 1
+    },
+    {
+     "type": "prop",
+     "id": "prop1",
+     "item": "pigeon_fly",
+     "x": 300.0,
+     "y": 1240.0,
+     "scale": 0.8,
+     "face": 1
+    },
+    {
+     "type": "human",
+     "id": "mayor",
+     "scale": 1.0,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "boss",
+     "gender": "female",
+     "age": "adult",
+     "skin": "tan",
+     "hair": "black",
+     "extras": [
+      "glasses"
+     ],
+     "eye": "wide",
+     "brow": [
+      -8,
+      -8
+     ],
+     "mood": "shocked",
+     "action": "hop",
+     "seed": 10,
+     "bounce": {
+      "sin": {
+       "amp": 3,
+       "rate": 26,
+       "phase": 2.0
+      }
+     },
+     "t_offset": 3.7,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        1.8,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        3.0,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": {
+      "base": 1240.0,
+      "sin": {
+       "amp": -50,
+       "rate": 9,
+       "fn": "sin"
+      }
+     },
+     "x": 130.0
+    }
+   ],
+   "popups": [
+    {
+     "text": "HURRAH!",
+     "at": "@The crowd cheered",
+     "dur": 2.2,
+     "x": 170,
+     "y": 760,
+     "size": 64,
+     "shape": "burst",
+     "shake": 6
+    }
+   ],
+   "music": {
+    "pad": 0.85,
+    "prog": [
+     [
+      48,
+      55,
+      60,
+      64
+     ],
+     [
+      45,
+      52,
+      57,
+      60
+     ],
+     [
+      53,
+      57,
+      60,
+      65
+     ],
+     [
+      55,
+      59,
+      62,
+      67
+     ]
+    ],
+    "pluck": {
+     "step": 0.5,
+     "notes": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      5,
+      4
+     ],
+     "vol": 1.0,
+     "scale": [
+      72,
+      74,
+      76,
+      79,
+      81,
+      84,
+      88
+     ],
+     "len": 1.2
+    }
+   },
+   "tone": "joyful"
+  },
+  {
+   "narration": "Across the square, the old shopkeeper told his rival, \"Your shop is better than mine.\" The rival went bright red.",
+   "world": "toon_day_shop",
+   "camera": {
+    "x": {
+     "lin": [
+      [
+       0,
+       350
+      ],
+      [
+       "@end",
+       250
+      ]
+     ]
+    },
+    "y": 1100,
+    "z": 1.5
+   },
+   "things": [
+    {
+     "type": "prop",
+     "id": "bgs4_0",
+     "item": "bg_flowers",
+     "x": 590.0,
+     "y": 1195.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs4_1",
+     "item": "bg_bush",
+     "x": 40.0,
+     "y": 1195.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "human",
+     "id": "bg4_0",
+     "scale": 0.52,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "office worker",
+     "gender": "male",
+     "age": "adult",
+     "skin": "fair",
+     "hair": "black",
+     "extras": [],
+     "eye": "open",
+     "brow": [
+      0,
+      0
+     ],
+     "mood": "neutral",
+     "action": "stand",
+     "seed": 35,
+     "carry": "none",
+     "bounce": {
+      "sin": {
+       "amp": 1.5,
+       "rate": 2.5,
+       "phase": 1.0
+      }
+     },
+     "t_offset": 0.37,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        1.8,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        3.3000000000000003,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1170.0,
+     "x": {
+      "kf": [
+       [
+        0,
+        300.0
+       ],
+       [
+        "@end",
+        190.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "human",
+     "id": "shopkeeper",
+     "scale": 1.0,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "shopkeeper",
+     "gender": "male",
+     "age": "elder",
+     "skin": "dark",
+     "hair": "white",
+     "extras": [],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "point",
+     "seed": 2,
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 0.0
+      }
+     },
+     "t_offset": 0.74,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        3.2,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        4.7,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": {
+      "kf": [
+       [
+        0.6,
+        130.0
+       ],
+       [
+        "@end-1.0",
+        470.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "human",
+     "id": "baker",
+     "scale": 1.0,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "baker",
+     "gender": "male",
+     "age": "adult",
+     "skin": "light",
+     "hair": "brown",
+     "extras": [
+      "mustache"
+     ],
+     "eye": "wide",
+     "brow": [
+      -8,
+      -8
+     ],
+     "mood": "shocked",
+     "action": "hugself",
+     "seed": 9,
+     "bounce": {
+      "sin": {
+       "amp": 3,
+       "rate": 26,
+       "phase": 2.0
+      }
+     },
+     "t_offset": 3.33,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        4.6,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        5.5,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 470.0
+    }
+   ],
+   "popups": [],
+   "music": {
+    "pad": 0.55,
+    "prog": [
+     [
+      48,
+      55,
+      60,
+      64
+     ],
+     [
+      53,
+      57,
+      60,
+      65
+     ],
+     [
+      55,
+      59,
+      62,
+      67
+     ],
+     [
+      48,
+      55,
+      60,
+      64
+     ]
+    ],
+    "pluck": {
+     "step": 0.45,
+     "notes": [
+      0,
+      2,
+      1,
+      3,
+      2,
+      4,
+      3,
+      1
+     ],
+     "vol": 0.85,
+     "scale": [
+      72,
+      74,
+      76,
+      79,
+      81,
+      84,
+      86
+     ],
+     "len": 0.9
+    }
+   },
+   "tone": "playful"
+  },
+  {
+   "narration": "By afternoon, the rival had sent him half his customers, and the old man had sent back half his sighs.",
+   "world": "toon_day_street",
+   "camera": {
+    "x": 300,
+    "y": 1100,
+    "z": {
+     "kf": [
+      [
+       0,
+       1.5
+      ],
+      [
+       "@end",
+       1.5675
+      ]
+     ]
+    }
+   },
+   "things": [
+    {
+     "type": "prop",
+     "id": "bgs5_0",
+     "item": "bg_lamp",
+     "x": 70.0,
+     "y": 1150.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs5_1",
+     "item": "bg_tree_gold",
+     "x": 590.0,
+     "y": 1168.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs5_2",
+     "item": "bg_bush",
+     "x": 330.0,
+     "y": 1195.0,
+     "scale": 0.6375,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "human",
+     "id": "bg5_0",
+     "scale": 0.52,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "mail carrier",
+     "gender": "male",
+     "age": "adult",
+     "skin": "light",
+     "hair": "black",
+     "extras": [],
+     "eye": "open",
+     "brow": [
+      0,
+      0
+     ],
+     "mood": "neutral",
+     "action": "stand",
+     "seed": 46,
+     "carry": "none",
+     "bounce": {
+      "sin": {
+       "amp": 1.5,
+       "rate": 2.5,
+       "phase": 1.0
+      }
+     },
+     "t_offset": 4.4399999999999995,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        2.5,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        3.6999999999999997,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1170.0,
+     "x": {
+      "kf": [
+       [
+        0,
+        110.0
+       ],
+       [
+        "@end",
+        220.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "prop",
+     "id": "bgthing5",
+     "item": "bg_car_blue",
+     "face": -1,
+     "show": [
+      -0.1
+     ],
+     "scale": 0.62,
+     "y": 1140.0,
+     "x": {
+      "kf": [
+       [
+        0,
+        920.0
+       ],
+       [
+        "@end",
+        -260.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "human",
+     "id": "shopkeeper",
+     "scale": 1.0,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "shopkeeper",
+     "gender": "male",
+     "age": "elder",
+     "skin": "dark",
+     "hair": "white",
+     "extras": [],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "shrug",
+     "seed": 2,
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 0.0
+      }
+     },
+     "t_offset": 0.74,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        3.2,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        4.7,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 300.0
+    },
+    {
+     "type": "human",
+     "id": "baker",
+     "scale": 1.0,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "baker",
+     "gender": "male",
+     "age": "adult",
+     "skin": "light",
+     "hair": "brown",
+     "extras": [
+      "mustache"
+     ],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "wave",
+     "seed": 9,
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 2.0
+      }
+     },
+     "t_offset": 3.33,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        4.6,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        5.5,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 470.0
+    }
+   ],
+   "popups": [],
+   "music": {
+    "pad": 0.55,
+    "prog": [
+     [
+      48,
+      55,
+      60,
+      64
+     ],
+     [
+      53,
+      57,
+      60,
+      65
+     ],
+     [
+      55,
+      59,
+      62,
+      67
+     ],
+     [
+      48,
+      55,
+      60,
+      64
+     ]
+    ],
+    "pluck": {
+     "step": 0.45,
+     "notes": [
+      0,
+      2,
+      1,
+      3,
+      2,
+      4,
+      3,
+      1
+     ],
+     "vol": 0.85,
+     "scale": [
+      72,
+      74,
+      76,
+      79,
+      81,
+      84,
+      86
+     ],
+     "len": 0.9
+    }
+   },
+   "tone": "playful"
+  },
+  {
+   "narration": "In the evening, there was a quiet moment on the park bench. \"I did not sleep,\" the baker told the mayor. \"My hands are shaking.\"",
+   "world": "toon_dusk_park",
+   "camera": {
+    "x": 300,
+    "y": 1100,
+    "z": {
+     "kf": [
+      [
+       0,
+       1.5
+      ],
+      [
+       "@end",
+       1.7999999999999998
+      ]
+     ]
+    }
+   },
+   "things": [
+    {
+     "type": "prop",
+     "id": "bgs6_0",
+     "item": "bg_tree_gold",
+     "x": 40.0,
+     "y": 1150.0,
+     "scale": 0.8075,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs6_1",
+     "item": "bg_bush",
+     "x": 200.0,
+     "y": 1195.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs6_2",
+     "item": "bg_tree",
+     "x": 600.0,
+     "y": 1186.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs6_3",
+     "item": "bg_flowers",
+     "x": 470.0,
+     "y": 1195.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs6_4",
+     "item": "bg_fence",
+     "x": 340.0,
+     "y": 1195.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "human",
+     "id": "bg6_0",
+     "scale": 0.52,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "student",
+     "gender": "male",
+     "age": "child",
+     "skin": "fair",
+     "hair": "black",
+     "extras": [],
+     "eye": "open",
+     "brow": [
+      0,
+      0
+     ],
+     "mood": "neutral",
+     "action": "stand",
+     "seed": 13,
+     "carry": "none",
+     "bounce": {
+      "sin": {
+       "amp": 1.5,
+       "rate": 2.5,
+       "phase": 3.0
+      }
+     },
+     "t_offset": 4.81,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        3.8999999999999995,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        5.1,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1170.0,
+     "x": {
+      "kf": [
+       [
+        0,
+        300.0
+       ],
+       [
+        "@end",
+        190.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "prop",
+     "id": "bgthing6",
+     "item": "bg_dog",
+     "face": 1,
+     "show": [
+      -0.1
+     ],
+     "scale": 0.62,
+     "y": 1190.0,
+     "bob": [
+      3,
+      7.0
+     ],
+     "x": {
+      "kf": [
+       [
+        0,
+        40.0
+       ],
+       [
+        "@end",
+        230.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "human",
+     "id": "baker",
+     "scale": 1.0,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "baker",
+     "gender": "male",
+     "age": "adult",
+     "skin": "light",
+     "hair": "brown",
+     "extras": [
+      "mustache"
+     ],
+     "eye": "open",
+     "brow": [
+      10,
+      -6
+     ],
+     "mood": "sad",
+     "action": "clasp",
+     "seed": 9,
+     "tear": {
+      "kf": [
+       [
+        0,
+        0
+       ],
+       [
+        2.0,
+        0.55
+       ]
+      ]
+     },
+     "bounce": {
+      "sin": {
+       "amp": 1.5,
+       "rate": 2.5,
+       "phase": 2.0
+      }
+     },
+     "t_offset": 3.33,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        4.6,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        5.5,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 130.0
+    },
+    {
+     "type": "human",
+     "id": "mayor",
+     "scale": 1.0,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "boss",
+     "gender": "female",
+     "age": "adult",
+     "skin": "tan",
+     "hair": "black",
+     "extras": [
+      "glasses"
+     ],
+     "eye": "open",
+     "brow": [
+      10,
+      -6
+     ],
+     "mood": "sad",
+     "action": "think",
+     "seed": 10,
+     "tear": {
+      "kf": [
+       [
+        0,
+        0
+       ],
+       [
+        2.0,
+        0.55
+       ]
+      ]
+     },
+     "bounce": {
+      "sin": {
+       "amp": 1.5,
+       "rate": 2.5,
+       "phase": 2.0
+      }
+     },
+     "t_offset": 3.7,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        1.8,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        3.0,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 470.0
+    }
+   ],
+   "popups": [
+    {
+     "text": "MY HANDS...",
+     "at": "@My hands are shaking",
+     "dur": 2.2,
+     "x": 130,
+     "y": 690,
+     "size": 52,
+     "shape": "bubble"
+    }
+   ],
+   "music": {
+    "pad": 0.55,
+    "prog": [
+     [
+      48,
+      55,
+      60,
+      64
+     ],
+     [
+      45,
+      52,
+      57,
+      64
+     ],
+     [
+      53,
+      57,
+      60,
+      65
+     ],
+     [
+      48,
+      55,
+      60,
+      67
+     ]
+    ],
+    "pluck": {
+     "step": 1.9,
+     "notes": [
+      0,
+      2,
+      4,
+      3,
+      1,
+      2
+     ],
+     "vol": 0.6,
+     "scale": [
+      67,
+      69,
+      72,
+      74,
+      76,
+      79,
+      81
+     ],
+     "len": 3.0
+    }
+   },
+   "tone": "tender"
+  },
+  {
+   "narration": "\"I practiced that speech for a month,\" she said, \"and I forgot every word.\" He laughed so hard he nearly fell off the bench.",
+   "world": "toon_dusk_park",
+   "camera": {
+    "x": 300,
+    "y": 1100,
+    "z": {
+     "kf": [
+      [
+       0,
+       1.5
+      ],
+      [
+       "@end",
+       1.7999999999999998
+      ]
+     ]
+    }
+   },
+   "things": [
+    {
+     "type": "prop",
+     "id": "bgs7_0",
+     "item": "bg_pine_dark",
+     "x": 40.0,
+     "y": 1150.0,
+     "scale": 0.8075,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs7_1",
+     "item": "bg_bush",
+     "x": 200.0,
+     "y": 1195.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs7_2",
+     "item": "bg_pine",
+     "x": 600.0,
+     "y": 1186.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs7_3",
+     "item": "bg_flowers",
+     "x": 470.0,
+     "y": 1195.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs7_4",
+     "item": "bg_fence",
+     "x": 340.0,
+     "y": 1195.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "human",
+     "id": "bg7_0",
+     "scale": 0.52,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "neighbour",
+     "gender": "male",
+     "age": "adult",
+     "skin": "dark",
+     "hair": "black",
+     "extras": [],
+     "eye": "open",
+     "brow": [
+      0,
+      0
+     ],
+     "mood": "neutral",
+     "action": "stand",
+     "seed": 6,
+     "carry": "none",
+     "bounce": {
+      "sin": {
+       "amp": 1.5,
+       "rate": 2.5,
+       "phase": 2.0
+      }
+     },
+     "t_offset": 2.2199999999999998,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        2.5,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        3.4,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1170.0,
+     "x": {
+      "kf": [
+       [
+        0,
+        300.0
+       ],
+       [
+        "@end",
+        190.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "prop",
+     "id": "bgthing7",
+     "item": "bg_bird",
+     "face": -1,
+     "show": [
+      -0.1
+     ],
+     "scale": 1.15,
+     "y": 1240.0,
+     "float": 630.0,
+     "bob": [
+      7,
+      10.0
+     ],
+     "x": {
+      "kf": [
+       [
+        0,
+        700.0
+       ],
+       [
+        "@end",
+        -80.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "human",
+     "id": "baker",
+     "scale": 1.0,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "baker",
+     "gender": "male",
+     "age": "adult",
+     "skin": "light",
+     "hair": "brown",
+     "extras": [
+      "mustache"
+     ],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "laugh",
+     "seed": 9,
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 2.0
+      }
+     },
+     "t_offset": 3.33,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        4.6,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        5.5,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 130.0
+    },
+    {
+     "type": "human",
+     "id": "mayor",
+     "scale": 1.0,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "boss",
+     "gender": "female",
+     "age": "adult",
+     "skin": "tan",
+     "hair": "black",
+     "extras": [
+      "glasses"
+     ],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "talk",
+     "seed": 10,
+     "talk": {
+      "sin": {
+       "base": 0.5,
+       "amp": 0.5,
+       "rate": 10,
+       "gate": [
+        [
+         "@I",
+         "@she"
+        ],
+        [
+         "@and",
+         "@He"
+        ]
+       ]
+      }
+     },
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 2.0
+      }
+     },
+     "t_offset": 3.7,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        1.8,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        3.0,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 470.0
+    }
+   ],
+   "popups": [],
+   "music": {
+    "pad": 0.55,
+    "prog": [
+     [
+      48,
+      55,
+      60,
+      64
+     ],
+     [
+      45,
+      52,
+      57,
+      64
+     ],
+     [
+      53,
+      57,
+      60,
+      65
+     ],
+     [
+      48,
+      55,
+      60,
+      67
+     ]
+    ],
+    "pluck": {
+     "step": 1.9,
+     "notes": [
+      0,
+      2,
+      4,
+      3,
+      1,
+      2
+     ],
+     "vol": 0.6,
+     "scale": [
+      67,
+      69,
+      72,
+      74,
+      76,
+      79,
+      81
+     ],
+     "len": 3.0
+    }
+   },
+   "tone": "tender"
+  },
+  {
+   "narration": "By sunset the whole town ached from smiling. Each person walked home with a heavy heart that somehow felt lighter.",
+   "world": "toon_sunset_street",
+   "camera": {
+    "x": {
+     "lin": [
+      [
+       0,
+       250
+      ],
+      [
+       "@end",
+       350
+      ]
+     ]
+    },
+    "y": 1100,
+    "z": 1.5
+   },
+   "things": [
+    {
+     "type": "prop",
+     "id": "bgs8_0",
+     "item": "bg_lamp",
+     "x": 560.0,
+     "y": 1150.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs8_1",
+     "item": "bg_pine",
+     "x": 30.0,
+     "y": 1168.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs8_2",
+     "item": "bg_bush",
+     "x": 330.0,
+     "y": 1195.0,
+     "scale": 0.6375,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgthing8",
+     "item": "bg_bird",
+     "face": 1,
+     "show": [
+      -0.1
+     ],
+     "scale": 1.15,
+     "y": 1240.0,
+     "float": 700.0,
+     "bob": [
+      7,
+      10.0
+     ],
+     "x": {
+      "kf": [
+       [
+        0,
+        -80.0
+       ],
+       [
+        "@end",
+        700.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "human",
+     "id": "baker",
+     "scale": 0.92,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "baker",
+     "gender": "male",
+     "age": "adult",
+     "skin": "light",
+     "hair": "brown",
+     "extras": [
+      "mustache"
+     ],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "wave",
+     "seed": 9,
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 2.0
+      }
+     },
+     "t_offset": 3.33,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        4.6,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        5.5,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": {
+      "kf": [
+       [
+        "@Each",
+        130.0
+       ],
+       [
+        "@end-1.0",
+        470.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "human",
+     "id": "mayor",
+     "scale": 0.92,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "boss",
+     "gender": "female",
+     "age": "adult",
+     "skin": "tan",
+     "hair": "black",
+     "extras": [
+      "glasses"
+     ],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "cheer",
+     "seed": 10,
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 2.0
+      }
+     },
+     "t_offset": 3.7,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        1.8,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        3.0,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 300.0
+    },
+    {
+     "type": "human",
+     "id": "shopkeeper",
+     "scale": 0.92,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "shopkeeper",
+     "gender": "male",
+     "age": "elder",
+     "skin": "dark",
+     "hair": "white",
+     "extras": [],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "hop",
+     "seed": 2,
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 0.0
+      }
+     },
+     "t_offset": 0.74,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        3.2,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        4.7,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": {
+      "base": 1240.0,
+      "sin": {
+       "amp": -50,
+       "rate": 9,
+       "fn": "sin"
+      }
+     },
+     "x": 470.0
+    }
+   ],
+   "popups": [],
+   "music": {
+    "pad": 0.85,
+    "prog": [
+     [
+      48,
+      55,
+      60,
+      64
+     ],
+     [
+      45,
+      52,
+      57,
+      60
+     ],
+     [
+      53,
+      57,
+      60,
+      65
+     ],
+     [
+      55,
+      59,
+      62,
+      67
+     ]
+    ],
+    "pluck": {
+     "step": 0.5,
+     "notes": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      5,
+      4
+     ],
+     "vol": 1.0,
+     "scale": [
+      72,
+      74,
+      76,
+      79,
+      81,
+      84,
+      88
+     ],
+     "len": 1.2
+    }
+   },
+   "tone": "joyful"
+  },
+  {
+   "narration": "Nobody lied that morning. Nobody had to, because the whole town had spent the day full of candor and warm bread.",
+   "world": "toon_dawn_shop",
+   "camera": {
+    "x": {
+     "lin": [
+      [
+       0,
+       250
+      ],
+      [
+       "@end",
+       350
+      ]
+     ]
+    },
+    "y": 1100,
+    "z": 1.5
+   },
+   "things": [
+    {
+     "type": "prop",
+     "id": "bgs9_0",
+     "item": "bg_flowers",
+     "x": 40.0,
+     "y": 1195.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs9_1",
+     "item": "bg_bush",
+     "x": 590.0,
+     "y": 1195.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "human",
+     "id": "baker",
+     "scale": 1.0,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "baker",
+     "gender": "male",
+     "age": "adult",
+     "skin": "light",
+     "hair": "brown",
+     "extras": [
+      "mustache"
+     ],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "offer",
+     "seed": 9,
+     "carry": "baguette",
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 2.0
+      }
+     },
+     "t_offset": 3.33,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        4.6,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        5.5,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 300.0
+    },
+    {
+     "type": "human",
+     "id": "shopkeeper",
+     "scale": 1.0,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "shopkeeper",
+     "gender": "male",
+     "age": "elder",
+     "skin": "dark",
+     "hair": "white",
+     "extras": [],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "clasp",
+     "seed": 2,
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 0.0
+      }
+     },
+     "t_offset": 0.74,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        3.2,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        4.7,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 470.0
+    }
+   ],
+   "popups": [],
+   "music": {
+    "pad": 0.55,
+    "prog": [
+     [
+      48,
+      55,
+      60,
+      64
+     ],
+     [
+      45,
+      52,
+      57,
+      64
+     ],
+     [
+      53,
+      57,
+      60,
+      65
+     ],
+     [
+      48,
+      55,
+      60,
+      67
+     ]
+    ],
+    "pluck": {
+     "step": 1.9,
+     "notes": [
+      0,
+      2,
+      4,
+      3,
+      1,
+      2
+     ],
+     "vol": 0.6,
+     "scale": [
+      67,
+      69,
+      72,
+      74,
+      76,
+      79,
+      81
+     ],
+     "len": 3.0
+    }
+   },
+   "tone": "tender",
+   "end_card": true
+  }
+ ],
+ "youtube": {
+  "description": "One morning every person in town woke up unable to lie. A baker, a mayor and a shopkeeper find out what honesty really costs. A funny, warm story about one very strange day.",
+  "tags": [
+   "short story",
+   "funny stories",
+   "everyday life",
+   "animated story",
+   "storytelling",
+   "heartwarming",
+   "cartoon story",
+   "baker",
+   "town"
+  ],
+  "pinned_comment": "What is the one true thing you wish you could say out loud?",
+  "title": "The Morning Nobody Could Lie"
+ },
+ "tiktok": {
+  "caption": "One morning, nobody in town could lie.",
+  "hashtags": [
+   "#storytime",
+   "#funnystories",
+   "#honesty",
+   "#animatedstory",
+   "#tidalfolio"
+  ]
+ }
+}
