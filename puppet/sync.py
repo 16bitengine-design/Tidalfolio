@@ -456,6 +456,71 @@ def _direct_place(sc, si, changes):
 
 
 # ------------------------------------------------------------------------------------------ the two entry points
+# ------------------------------------------------------------------------------------------ CLOTHES
+# a hat, a coat or slippers the narration puts on someone must be on them, in every scene that person is in (a man does not change hats between cuts)
+CLOTHES = (("hat", re.compile(r"\b(?:hats?|bonnet)\b", re.I)), ("cap", re.compile(r"\bcaps?\b", re.I)),
+           ("coat", re.compile(r"\b(?:coats?|overcoat|raincoat|jacket|cloak)\b", re.I)), ("slippers", re.compile(r"\bslippers?\b", re.I)))
+WORN_CUE = re.compile(r"\b(?:wore|wearing|wears|put on|pulled on|slipped on|buttoned|zipped|tipped|tugged|adjusted|in (?:a|an|his|her|the|their)|his|her|their)\b", re.I)
+NOT_WORN = re.compile(r"\b(?:took off|taking off|take off|hung|hanging|dropped|lost|forgot|left|without|no|never|threw|handed|held|carrying|carried|grabbed|found|bought|sold|pile of)\b", re.I)
+
+
+def _identity(h):
+    return (h.get("role"), h.get("gender"), h.get("age"), h.get("skin"), h.get("hair"))
+
+
+def _wears(h, what):
+    """does this person already have it on (their job's outfit, a design, or an extra added by autodirect)"""
+    ex = h.get("extras") or []
+    if what in ex or (what == "hat" and "cap" in ex) or (what == "cap" and "hat" in ex):
+        return True
+    spec = PE.ROLES.get(h.get("role"), {})
+    hat = spec.get("hat")
+    if what == "hat" and hat:
+        return True
+    if what == "cap" and hat in ("cap", "flatcap"):
+        return True
+    if what == "coat" and spec.get("coat"):
+        return True
+    des = h.get("design") or {}
+    if what in ("hat", "cap") and des.get("hat") not in (None, "", "none"):
+        return True
+    if what == "coat" and (des.get("top_style") in ("coat", "robe") or "cape" in (des.get("accessories") or [])):
+        return True
+    return False
+
+
+def _clothes_wanted(sc):
+    """[(person, what)] the narration puts on someone who is on screen and does not wear it"""
+    text = _blank_quotes(sc.get("narration", ""))
+    out = []
+    for what, rx in CLOTHES:
+        for m in rx.finditer(text):
+            before = text[_sentence_start(text, m.start()):m.start()]
+            tail = before[-40:]
+            if not WORN_CUE.search(tail) or NOT_WORN.search(tail):
+                continue
+            h = _subject(sc, text, m.start())
+            if h is not None and not _wears(h, what) and (h, what) not in out:
+                out.append((h, what))
+    return out
+
+
+def _direct_clothes(script, changes):
+    need = {}
+    for si, sc in enumerate(script.get("scenes", [])):
+        if isinstance(sc.get("things"), list):
+            for h, what in _clothes_wanted(sc):
+                need.setdefault(_identity(h), {}).setdefault(what, si)
+    for si, sc in enumerate(script.get("scenes", [])):
+        for h in _humans(sc) if isinstance(sc.get("things"), list) else []:
+            for what, first in need.get(_identity(h), {}).items():
+                ex = h.setdefault("extras", [])
+                if what not in ex:
+                    ex.append(what)
+                    if si == first:
+                        changes.append(f"scene {si + 1}: the {h.get('role')} now wears the {what} the narration gives them (in every scene they are in)")
+
+
 def autodirect(script):
     """fix, in place, what can be fixed without a writer: motion, time of day, a missing person. Returns the list of changes made."""
     changes = []
@@ -471,6 +536,7 @@ def autodirect(script):
         _direct_motion(sc, si, changes)
         _direct_objects(sc, si, changes)
         _direct_gestures(sc, si, changes)
+    _direct_clothes(script, changes)
     _direct_variety([sc for sc in script.get("scenes", []) if isinstance(sc.get("things"), list)], changes, script.get("props"))
     return changes
 
@@ -498,6 +564,8 @@ def check_script(script):
         world, stage = _scene_parts(sc)
         if w and world not in w[1]:
             bad.append(f"{where}: the narration says it is {w[0]} but the sky is {world}. Set the scene's world to {w[0]}.")
+        for h, what in _clothes_wanted(sc):
+            bad.append(f"{where}: the narration puts a {what} on the {h.get('role')} but they are not wearing one. Add \"{what}\" to that cast member's extras.")
         pl = _wrong_place(sc)
         if pl:
             bad.append(f"{where}: the narration names the {pl[0]} but the scene is painted as a {stage}. Use stage {' or '.join(pl[1])}.")

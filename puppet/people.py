@@ -85,9 +85,26 @@ def _arc(cx, cy, rx, ry, a0, a1, n=12):
     return [(cx + rx * math.cos(math.radians(a0 + (a1 - a0) * i / n)), cy + ry * math.sin(math.radians(a0 + (a1 - a0) * i / n))) for i in range(n + 1)]
 
 
+def _worn(spec, extras):
+    """hat, cap, coat and slippers can be put on anyone (the narration says a man wears a hat: he does). A copy, so ROLES never changes."""
+    ex = set(extras or ())
+    if not ex & {"hat", "cap", "coat", "slippers"}:
+        return spec
+    spec = dict(spec)
+    if "hat" in ex and not spec.get("hat"):
+        spec["hat"] = "sun"
+    if "cap" in ex and not spec.get("hat"):
+        spec["hat"], spec["capcol"] = "cap", (60, 100, 170)
+    if "coat" in ex and not spec.get("coat"):
+        spec["coat"], spec["long_coat"] = (150, 96, 74), True
+    if "slippers" in ex:
+        spec["shoe"] = (236, 140, 170)
+    return spec
+
+
 def person(d, x, y, s=1.0, f=1, t=0.0, role="stranger", gender="male", age="adult", skin="fair", hair="brown", extras=(), talk=0.0,
            eye="open", brow=(0, 0), tear=0.0, look=(0, 0), action="stand", mood="neutral", bounce=0.0, carry=None, seed=0, walk=0.0, gait=0.0):
-    spec = ROLES.get(role, ROLES["stranger"])
+    spec = _worn(ROLES.get(role, ROLES["stranger"]), extras)
     kid, elder, fem = age == "child", age == "elder", gender == "female"
     s = s * (0.72 if kid else (0.97 if elder else 1.0))
     HS = 1.22 if kid else 1.0                      # kids: bigger head, shorter body
@@ -122,7 +139,7 @@ def person(d, x, y, s=1.0, f=1, t=0.0, role="stranger", gender="male", age="adul
     sw = math.sin(t * 2.2 + seed)
     # ---------------- legs and shoes
     hip_y = -140 if not kid else -128
-    shoe = (46, 40, 48) if role not in ("doctor", "nurse") else (250, 250, 250)
+    shoe = spec.get("shoe") or ((46, 40, 48) if role not in ("doctor", "nurse") else (250, 250, 250))
     dress = fem and spec.get("dress") and not kid or (kid and fem)
     leg_col = skin_c if dress else bottom
     for sx in (-1, 1):
@@ -139,7 +156,7 @@ def person(d, x, y, s=1.0, f=1, t=0.0, role="stranger", gender="male", age="adul
     if dress:
         poly([(-tw + 4, -150), (tw - 4, -150), (tw + 30, -66), (-tw - 30, -66)], torso_col if not spec.get("cardigan") else top, 3.8, 20)
         poly([(-tw - 30, -66), (tw + 30, -66), (tw + 26, -52), (-tw - 26, -52)], shade(torso_col, -0.22), 3.4, 21)
-    if spec.get("coat") and role in ("doctor", "scientist", "judge", "firefighter", "stranger"):
+    if spec.get("coat") and (role in ("doctor", "scientist", "judge", "firefighter", "stranger") or spec.get("long_coat")):
         # long coat skirts hang below the waist
         poly([(-tw, -150), (tw, -150), (tw + 10, -54), (-tw - 10, -54)], spec["coat"], 3.8, 22)
     B(0, -214, tw, 78 if not kid else 66, torso_col, 4.0, 0.0, 23)
@@ -432,7 +449,7 @@ def _side(d, x, y, s, f, t, spec, role, kid, elder, fem, skin_c, hair_c, hair, e
         c = shade(leg_col, shade_)
         limb(hip, kn, c, None, 26, 10 + k * 4)
         limb(kn, ft, c, None, 24, 11 + k * 4)
-        B(ft[0] + 16, ft[1] + 2, 34, 13, (46, 40, 48) if role not in ("doctor", "nurse") else (250, 250, 250), 3.4, 0.0, 16 + k, lit_=False)
+        B(ft[0] + 16, ft[1] + 2, 34, 13, spec.get("shoe") or ((46, 40, 48) if role not in ("doctor", "nurse") else (250, 250, 250)), 3.4, 0.0, 16 + k, lit_=False)
     # far arm (behind the body)
     sh = (0, -268 if not kid else -240)
     arms = []

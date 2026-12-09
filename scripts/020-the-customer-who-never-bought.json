@@ -239,7 +239,10 @@
      "age": "elder",
      "skin": "brown",
      "hair": "black",
-     "extras": [],
+     "extras": [
+      "coat",
+      "slippers"
+     ],
      "eye": "open",
      "brow": [
       0,
@@ -905,7 +908,10 @@
      "age": "elder",
      "skin": "brown",
      "hair": "black",
-     "extras": [],
+     "extras": [
+      "coat",
+      "slippers"
+     ],
      "eye": "open",
      "brow": [
       0,
@@ -1221,7 +1227,10 @@
      "age": "elder",
      "skin": "brown",
      "hair": "black",
-     "extras": [],
+     "extras": [
+      "coat",
+      "slippers"
+     ],
      "eye": "wide",
      "brow": [
       -4,
@@ -1515,7 +1524,10 @@
      "age": "elder",
      "skin": "brown",
      "hair": "black",
-     "extras": [],
+     "extras": [
+      "coat",
+      "slippers"
+     ],
      "eye": "open",
      "brow": [
       10,
@@ -1697,7 +1709,10 @@
      "age": "elder",
      "skin": "brown",
      "hair": "black",
-     "extras": [],
+     "extras": [
+      "coat",
+      "slippers"
+     ],
      "eye": "open",
      "brow": [
       10,
@@ -2391,7 +2406,10 @@
      "age": "elder",
      "skin": "brown",
      "hair": "black",
-     "extras": [],
+     "extras": [
+      "coat",
+      "slippers"
+     ],
      "eye": "open",
      "brow": [
       10,
@@ -2955,7 +2973,10 @@
      "age": "elder",
      "skin": "brown",
      "hair": "black",
-     "extras": [],
+     "extras": [
+      "coat",
+      "slippers"
+     ],
      "eye": "wide",
      "brow": [
       -8,
@@ -3172,7 +3193,10 @@
      "age": "elder",
      "skin": "brown",
      "hair": "black",
-     "extras": [],
+     "extras": [
+      "coat",
+      "slippers"
+     ],
      "eye": "happy",
      "brow": [
       -6,
@@ -3415,7 +3439,10 @@
      "age": "elder",
      "skin": "brown",
      "hair": "black",
-     "extras": [],
+     "extras": [
+      "coat",
+      "slippers"
+     ],
      "eye": "happy",
      "brow": [
       -6,
@@ -3747,7 +3774,10 @@
      "age": "elder",
      "skin": "brown",
      "hair": "black",
-     "extras": [],
+     "extras": [
+      "coat",
+      "slippers"
+     ],
      "eye": "happy",
      "brow": [
       -6,
