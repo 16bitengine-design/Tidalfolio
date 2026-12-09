@@ -96,78 +96,6 @@
     },
     {
      "type": "human",
-     "id": "farmer",
-     "scale": 1.0,
-     "face": 1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "farmer",
-     "gender": "male",
-     "age": "adult",
-     "skin": "light",
-     "hair": "brown",
-     "extras": [],
-     "eye": "open",
-     "brow": [
-      10,
-      -6
-     ],
-     "mood": "sad",
-     "action": "hugself",
-     "seed": 39,
-     "carry": "none",
-     "tear": {
-      "kf": [
-       [
-        0,
-        0
-       ],
-       [
-        2.0,
-        0.55
-       ]
-      ]
-     },
-     "bounce": {
-      "sin": {
-       "amp": 1.5,
-       "rate": 2.5,
-       "phase": 1.5
-      }
-     },
-     "t_offset": 1.85,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        4.6,
-        [
-         -0.5,
-         0.25
-        ]
-       ],
-       [
-        5.5,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": 1240.0,
-     "x": 130.0
-    },
-    {
-     "type": "human",
      "id": "grandmother",
      "scale": 1.0,
      "face": -1,
@@ -589,7 +517,17 @@
      "x": 300.0
     }
    ],
-   "popups": [],
+   "popups": [
+    {
+     "text": "THE CHEF",
+     "at": "@chef",
+     "dur": 2.0,
+     "size": 38,
+     "x": 300,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
    "music": {
     "pad": 0.55,
     "prog": [
@@ -712,66 +650,6 @@
     },
     {
      "type": "human",
-     "id": "farmer",
-     "scale": 1.0,
-     "face": 1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "farmer",
-     "gender": "male",
-     "age": "adult",
-     "skin": "light",
-     "hair": "brown",
-     "extras": [],
-     "eye": "wide",
-     "brow": [
-      -8,
-      -8
-     ],
-     "mood": "shocked",
-     "action": "shrug",
-     "seed": 39,
-     "carry": "none",
-     "bounce": {
-      "sin": {
-       "amp": 3,
-       "rate": 26,
-       "phase": 1.5
-      }
-     },
-     "t_offset": 1.85,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        4.6,
-        [
-         -0.5,
-         0.25
-        ]
-       ],
-       [
-        5.5,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": 1240.0,
-     "x": 130.0
-    },
-    {
-     "type": "human",
      "id": "chef",
      "scale": 1.0,
      "face": -1,
@@ -853,7 +731,7 @@
      "scale": 0.92,
      "face": -1,
      "show": [
-      -0.1,
+      "@a neighbor.",
       null
      ],
      "role": "neighbour",
@@ -907,7 +785,17 @@
      "x": 470.0
     }
    ],
-   "popups": [],
+   "popups": [
+    {
+     "text": "THE NEIGHBOR",
+     "at": "@neighbor.",
+     "dur": 2.0,
+     "size": 38,
+     "x": 470,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
    "music": {
     "pad": 0.55,
     "prog": [
@@ -1058,7 +946,7 @@
      "scale": 0.92,
      "face": -1,
      "show": [
-      -0.1,
+      "@A farmer",
       null
      ],
      "role": "farmer",
@@ -1118,7 +1006,7 @@
      "scale": 0.92,
      "face": -1,
      "show": [
-      -0.1,
+      "@A boy",
       null
      ],
      "role": "boy",
@@ -1173,7 +1061,17 @@
      "x": 470.0
     }
    ],
-   "popups": [],
+   "popups": [
+    {
+     "text": "THE FARMER",
+     "at": "@farmer",
+     "dur": 2.0,
+     "size": 38,
+     "x": 300,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
    "music": {
     "pad": 0.85,
     "prog": [
@@ -1435,6 +1333,19 @@
    "things": [
     {
      "type": "prop",
+     "id": "sync6_queue",
+     "item": "queue",
+     "x": 400.0,
+     "y": 1240.0,
+     "scale": 0.8,
+     "face": 1,
+     "show": [
+      "@stood",
+      null
+     ]
+    },
+    {
+     "type": "prop",
      "id": "bgs6_0",
      "item": "bg_lamp",
      "x": 330.0,
@@ -1548,66 +1459,6 @@
      },
      "y": 1240.0,
      "x": 130.0
-    },
-    {
-     "type": "human",
-     "id": "chef",
-     "scale": 0.92,
-     "face": 1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "chef",
-     "gender": "female",
-     "age": "adult",
-     "skin": "fair",
-     "hair": "brown",
-     "extras": [],
-     "eye": "happy",
-     "brow": [
-      -6,
-      -4
-     ],
-     "mood": "happy",
-     "action": "offer",
-     "seed": 14,
-     "carry": "none",
-     "bounce": {
-      "sin": {
-       "amp": 4,
-       "rate": 5,
-       "phase": 0.0
-      }
-     },
-     "t_offset": 5.18,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        4.6,
-        [
-         0.1,
-         0.85
-        ]
-       ],
-       [
-        6.1,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": 1240.0,
-     "x": 300.0
     },
     {
      "type": "human",
@@ -2509,126 +2360,6 @@
     },
     {
      "type": "human",
-     "id": "grandmother",
-     "scale": 1.0,
-     "face": 1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "grandmother",
-     "gender": "female",
-     "age": "elder",
-     "skin": "brown",
-     "hair": "black",
-     "extras": [],
-     "eye": "happy",
-     "brow": [
-      -6,
-      -4
-     ],
-     "mood": "happy",
-     "action": "cheer",
-     "seed": 11,
-     "carry": "none",
-     "bounce": {
-      "sin": {
-       "amp": 4,
-       "rate": 5,
-       "phase": 2.5
-      }
-     },
-     "t_offset": 4.07,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        2.5,
-        [
-         -0.5,
-         0.25
-        ]
-       ],
-       [
-        4.0,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": 1240.0,
-     "x": 130.0
-    },
-    {
-     "type": "human",
-     "id": "farmer",
-     "scale": 1.0,
-     "face": -1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "farmer",
-     "gender": "male",
-     "age": "adult",
-     "skin": "light",
-     "hair": "brown",
-     "extras": [],
-     "eye": "happy",
-     "brow": [
-      -6,
-      -4
-     ],
-     "mood": "happy",
-     "action": "wave",
-     "seed": 39,
-     "carry": "none",
-     "bounce": {
-      "sin": {
-       "amp": 4,
-       "rate": 5,
-       "phase": 1.5
-      }
-     },
-     "t_offset": 1.85,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        4.6,
-        [
-         -0.5,
-         0.25
-        ]
-       ],
-       [
-        5.5,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": 1240.0,
-     "x": 470.0
-    },
-    {
-     "type": "human",
      "id": "sync11_neighbour",
      "scale": 0.92,
      "face": 1,
@@ -2687,7 +2418,17 @@
      "x": 300.0
     }
    ],
-   "popups": [],
+   "popups": [
+    {
+     "text": "THE NEIGHBOR",
+     "at": "@neighbor",
+     "dur": 2.0,
+     "size": 38,
+     "x": 300,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
    "music": {
     "pad": 0.85,
     "prog": [
@@ -2968,71 +2709,11 @@
     },
     {
      "type": "human",
-     "id": "grandmother",
-     "scale": 1.0,
-     "face": -1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "grandmother",
-     "gender": "female",
-     "age": "elder",
-     "skin": "brown",
-     "hair": "black",
-     "extras": [],
-     "eye": "happy",
-     "brow": [
-      -6,
-      -4
-     ],
-     "mood": "happy",
-     "action": "cheer",
-     "seed": 11,
-     "carry": "none",
-     "bounce": {
-      "sin": {
-       "amp": 4,
-       "rate": 5,
-       "phase": 2.5
-      }
-     },
-     "t_offset": 4.07,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        2.5,
-        [
-         -0.5,
-         0.25
-        ]
-       ],
-       [
-        4.0,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": 1240.0,
-     "x": 470.0
-    },
-    {
-     "type": "human",
      "id": "sync12_neighbour",
      "scale": 0.92,
      "face": 1,
      "show": [
-      -0.1,
+      "@neighbor",
       null
      ],
      "role": "neighbour",
@@ -3086,7 +2767,17 @@
      "x": 300.0
     }
    ],
-   "popups": [],
+   "popups": [
+    {
+     "text": "THE NEIGHBOR",
+     "at": "@neighbor",
+     "dur": 2.0,
+     "size": 38,
+     "x": 300,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
    "music": {
     "pad": 0.85,
     "prog": [

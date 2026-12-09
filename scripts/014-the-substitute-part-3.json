@@ -61,7 +61,7 @@
      "scale": 1.0,
      "face": 1,
      "show": [
-      -0.1,
+      "@teacher",
       null
      ],
      "role": "teacher",
@@ -202,6 +202,15 @@
      "size": 64,
      "shape": "burst",
      "shake": 6
+    },
+    {
+     "text": "THE TEACHER",
+     "at": "@teacher",
+     "dur": 2.0,
+     "size": 38,
+     "x": 130,
+     "y": 1330,
+     "shape": "bubble"
     }
    ],
    "music": {
@@ -281,124 +290,6 @@
     }
    },
    "things": [
-    {
-     "type": "human",
-     "id": "boy",
-     "scale": 0.92,
-     "face": 1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "boy",
-     "gender": "male",
-     "age": "child",
-     "skin": "tan",
-     "hair": "black",
-     "extras": [],
-     "eye": "wide",
-     "brow": [
-      -4,
-      -4
-     ],
-     "mood": "scared",
-     "action": "cower",
-     "seed": 38,
-     "bounce": {
-      "sin": {
-       "amp": 3,
-       "rate": 30,
-       "phase": 0.0
-      }
-     },
-     "t_offset": 1.48,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        3.8999999999999995,
-        [
-         0.1,
-         0.85
-        ]
-       ],
-       [
-        5.3999999999999995,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": 1240.0,
-     "x": 130.0
-    },
-    {
-     "type": "human",
-     "id": "girl",
-     "scale": 0.92,
-     "face": 1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "girl",
-     "gender": "female",
-     "age": "child",
-     "skin": "light",
-     "hair": "brown",
-     "extras": [],
-     "eye": "wide",
-     "brow": [
-      -4,
-      -4
-     ],
-     "mood": "scared",
-     "action": "clasp",
-     "seed": 36,
-     "bounce": {
-      "sin": {
-       "amp": 3,
-       "rate": 30,
-       "phase": 1.5
-      }
-     },
-     "t_offset": 0.74,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        2.5,
-        [
-         0.1,
-         0.85
-        ]
-       ],
-       [
-        3.4,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": 1240.0,
-     "x": 300.0
-    },
     {
      "type": "human",
      "id": "teacher",
@@ -608,7 +499,17 @@
      "x": 300.0
     }
    ],
-   "popups": [],
+   "popups": [
+    {
+     "text": "THE GIRL",
+     "at": "@girl",
+     "dur": 2.0,
+     "size": 38,
+     "x": 300,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
    "music": {
     "pad": 0.75,
     "prog": [
@@ -817,7 +718,17 @@
      "x": 470.0
     }
    ],
-   "popups": [],
+   "popups": [
+    {
+     "text": "THE BOY",
+     "at": "@boy",
+     "dur": 2.0,
+     "size": 38,
+     "x": 470,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
    "music": {
     "pad": 0.55,
     "prog": [
@@ -1375,65 +1286,6 @@
      },
      "y": 1240.0,
      "x": 130.0
-    },
-    {
-     "type": "human",
-     "id": "girl",
-     "scale": 1.0,
-     "face": -1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "girl",
-     "gender": "female",
-     "age": "child",
-     "skin": "light",
-     "hair": "brown",
-     "extras": [],
-     "eye": "happy",
-     "brow": [
-      -6,
-      -4
-     ],
-     "mood": "happy",
-     "action": "clasp",
-     "seed": 36,
-     "bounce": {
-      "sin": {
-       "amp": 4,
-       "rate": 5,
-       "phase": 1.5
-      }
-     },
-     "t_offset": 0.74,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        2.5,
-        [
-         0.1,
-         0.85
-        ]
-       ],
-       [
-        3.4,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": 1240.0,
-     "x": 470.0
     }
    ],
    "popups": [],
@@ -1570,65 +1422,6 @@
      },
      "y": 1240.0,
      "x": 300.0
-    },
-    {
-     "type": "human",
-     "id": "girl",
-     "scale": 0.92,
-     "face": 1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "girl",
-     "gender": "female",
-     "age": "child",
-     "skin": "light",
-     "hair": "brown",
-     "extras": [],
-     "eye": "happy",
-     "brow": [
-      -6,
-      -4
-     ],
-     "mood": "happy",
-     "action": "clasp",
-     "seed": 36,
-     "bounce": {
-      "sin": {
-       "amp": 4,
-       "rate": 5,
-       "phase": 1.5
-      }
-     },
-     "t_offset": 0.74,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        2.5,
-        [
-         0.1,
-         0.85
-        ]
-       ],
-       [
-        3.4,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": 1240.0,
-     "x": 130.0
     },
     {
      "type": "human",

@@ -410,5 +410,32 @@ SYNC_PROPS = {
         {"k": "line", "x0": 14, "y0": -158, "x1": 20, "y1": -190, "w": 5, "c": "#ffffff", "a": 150},
     ],
 }
+
+SYNC_PROPS.update({
+    # three burnt loaves on a baking tray, grey smoke curling up (set piece, about 260 wide)
+    "burnt_loaves": [
+        {"k": "rrect", "x0": -130, "y0": -16, "x1": 130, "y1": 0, "r": 6, "c": "#8d93a6"},
+        {"k": "oval", "x": -76, "y": -40, "rx": 52, "ry": 24, "c": "#3b2418"},
+        {"k": "oval", "x": 0, "y": -42, "rx": 52, "ry": 24, "c": "#2e1b12"},
+        {"k": "oval", "x": 76, "y": -40, "rx": 52, "ry": 24, "c": "#3b2418"},
+        {"k": "line", "x0": -96, "y0": -52, "x1": -84, "y1": -30, "w": 5, "c": "#140a06"},
+        {"k": "line", "x0": -78, "y0": -54, "x1": -66, "y1": -32, "w": 5, "c": "#140a06"},
+        {"k": "line", "x0": -20, "y0": -54, "x1": -8, "y1": -32, "w": 5, "c": "#140a06"},
+        {"k": "line", "x0": 56, "y0": -52, "x1": 68, "y1": -30, "w": 5, "c": "#140a06"},
+        {"k": "oval", "x": -70, "y": -96, "rx": 22, "ry": 20, "c": "#9a9aa6", "a": 190},
+        {"k": "oval", "x": -56, "y": -134, "rx": 28, "ry": 24, "c": "#b4b4c0", "a": 170},
+        {"k": "oval", "x": -78, "y": -176, "rx": 30, "ry": 26, "c": "#c8c8d2", "a": 140},
+        {"k": "oval", "x": 10, "y": -100, "rx": 24, "ry": 22, "c": "#9a9aa6", "a": 190},
+        {"k": "oval", "x": 26, "y": -142, "rx": 30, "ry": 26, "c": "#b4b4c0", "a": 160},
+        {"k": "oval", "x": 80, "y": -98, "rx": 20, "ry": 18, "c": "#9a9aa6", "a": 180},
+        {"k": "oval", "x": 92, "y": -134, "rx": 26, "ry": 22, "c": "#b4b4c0", "a": 150},
+    ],
+    # a line of five people waiting, shoulder to shoulder, each a different size and colour, facing the front (set piece, about 460 wide)
+    "queue": [s for i, (x, h, c, hc) in enumerate([(-190, 300, "#e2706a", "#3b2a22"), (-95, 330, "#5fa8d8", "#d9b45a"), (0, 310, "#f2b84a", "#2a2230"),
+                                                      (95, 335, "#7cc48e", "#7a4a2a"), (190, 305, "#b887d8", "#c9c9d2")])
+              for s in ({"k": "rrect", "x0": x - 42, "y0": -h + 80, "x1": x + 42, "y1": 0, "r": 26, "c": c},
+                        {"k": "oval", "x": x, "y": -h + 44, "rx": 36, "ry": 38, "c": "#f2c9a0" if i % 2 else "#c8946c"},
+                        {"k": "line", "x0": x - 14, "y0": -h + 40, "x1": x + 14, "y1": -h + 40, "w": 9, "c": "#2a2230"})],
+})
 RAW.update(SYNC_PROPS)
 NAMES = tuple(RAW)

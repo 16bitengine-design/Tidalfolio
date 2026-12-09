@@ -141,6 +141,15 @@
      "size": 64,
      "shape": "burst",
      "shake": 6
+    },
+    {
+     "text": "THE BAKER",
+     "at": "@baker",
+     "dur": 2.0,
+     "size": 38,
+     "x": 300,
+     "y": 1330,
+     "shape": "bubble"
     }
    ],
    "music": {
@@ -566,66 +575,6 @@
     },
     {
      "type": "human",
-     "id": "boy",
-     "scale": 1.0,
-     "face": -1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "boy",
-     "gender": "male",
-     "age": "child",
-     "skin": "brown",
-     "hair": "black",
-     "extras": [],
-     "eye": "happy",
-     "brow": [
-      -6,
-      -4
-     ],
-     "mood": "happy",
-     "action": "shrug",
-     "seed": 38,
-     "carry": "none",
-     "bounce": {
-      "sin": {
-       "amp": 4,
-       "rate": 5,
-       "phase": 0.0
-      }
-     },
-     "t_offset": 1.48,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        3.8999999999999995,
-        [
-         0.1,
-         0.85
-        ]
-       ],
-       [
-        5.3999999999999995,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": 1240.0,
-     "x": 470.0
-    },
-    {
-     "type": "human",
      "id": "sync2_neighbour",
      "scale": 0.92,
      "face": 1,
@@ -684,7 +633,17 @@
      "x": 300.0
     }
    ],
-   "popups": [],
+   "popups": [
+    {
+     "text": "THE NEIGHBOR",
+     "at": "@neighbors",
+     "dur": 2.0,
+     "size": 38,
+     "x": 300,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
    "music": {
     "pad": 0.55,
     "prog": [
@@ -1022,7 +981,17 @@
      }
     }
    ],
-   "popups": [],
+   "popups": [
+    {
+     "text": "THE BOY",
+     "at": "@boy",
+     "dur": 2.0,
+     "size": 38,
+     "x": 300,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
    "music": {
     "pad": 0.55,
     "prog": [

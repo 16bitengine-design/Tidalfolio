@@ -130,6 +130,15 @@
      "size": 64,
      "shape": "burst",
      "shake": 6
+    },
+    {
+     "text": "THE FISHERMAN",
+     "at": "@fisherman",
+     "dur": 2.0,
+     "size": 38,
+     "x": 300,
+     "y": 1330,
+     "shape": "bubble"
     }
    ],
    "music": {
@@ -446,7 +455,7 @@
      "scale": 1.0,
      "face": 1,
      "show": [
-      -0.1,
+      "@seller",
       null
      ],
      "role": "shopkeeper",
@@ -512,7 +521,17 @@
      }
     }
    ],
-   "popups": [],
+   "popups": [
+    {
+     "text": "THE SELLER",
+     "at": "@seller",
+     "dur": 2.0,
+     "size": 38,
+     "x": 130,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
    "music": {
     "pad": 0.55,
     "prog": [
@@ -881,7 +900,17 @@
      "x": 470.0
     }
    ],
-   "popups": [],
+   "popups": [
+    {
+     "text": "THE BOY",
+     "at": "@boy",
+     "dur": 2.0,
+     "size": 38,
+     "x": 130,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
    "music": {
     "pad": 0.55,
     "prog": [
@@ -1407,7 +1436,7 @@
      "scale": 1.0,
      "face": -1,
      "show": [
-      -0.1,
+      "@a girl",
       null
      ],
      "role": "girl",
@@ -1473,7 +1502,17 @@
      }
     }
    ],
-   "popups": [],
+   "popups": [
+    {
+     "text": "THE GIRL",
+     "at": "@girl",
+     "dur": 2.0,
+     "size": 38,
+     "x": 480,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
    "music": {
     "pad": 0.85,
     "prog": [
@@ -2303,6 +2342,18 @@
     "z": 1.5
    },
    "things": [
+    {
+     "type": "prop",
+     "id": "sync12_queue",
+     "item": "queue",
+     "x": 400.0,
+     "y": 1240.0,
+     "scale": 0.8,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
     {
      "type": "human",
      "id": "boy",

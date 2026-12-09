@@ -384,6 +384,15 @@
      "size": 64,
      "shape": "burst",
      "shake": 6
+    },
+    {
+     "text": "THE BOY",
+     "at": "@boy's",
+     "dur": 2.0,
+     "size": 38,
+     "x": 300,
+     "y": 1330,
+     "shape": "bubble"
     }
    ],
    "music": {
@@ -1739,7 +1748,17 @@
      "x": 300.0
     }
    ],
-   "popups": [],
+   "popups": [
+    {
+     "text": "THE OLD WOMAN",
+     "at": "@old",
+     "dur": 2.0,
+     "size": 38,
+     "x": 300,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
    "music": {
     "pad": 0.55,
     "prog": [

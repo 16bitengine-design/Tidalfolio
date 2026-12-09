@@ -245,77 +245,6 @@
      },
      "y": 1240.0,
      "x": 300.0
-    },
-    {
-     "type": "human",
-     "id": "neighbour",
-     "scale": 1.0,
-     "face": 1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "neighbour",
-     "gender": "male",
-     "age": "adult",
-     "skin": "brown",
-     "hair": "black",
-     "extras": [],
-     "eye": "open",
-     "brow": [
-      10,
-      -6
-     ],
-     "mood": "sad",
-     "action": "shrug",
-     "seed": 17,
-     "tear": {
-      "kf": [
-       [
-        0,
-        0
-       ],
-       [
-        2.0,
-        0.55
-       ]
-      ]
-     },
-     "bounce": {
-      "sin": {
-       "amp": 1.5,
-       "rate": 2.5,
-       "phase": 2.5
-      }
-     },
-     "t_offset": 0.0,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        3.2,
-        [
-         -0.5,
-         0.25
-        ]
-       ],
-       [
-        4.7,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": 1240.0,
-     "x": 130.0
     }
    ],
    "popups": [
@@ -328,6 +257,15 @@
      "size": 64,
      "shape": "burst",
      "shake": 6
+    },
+    {
+     "text": "THE BAKER",
+     "at": "@baker",
+     "dur": 2.0,
+     "size": 38,
+     "x": 300,
+     "y": 1330,
+     "shape": "bubble"
     }
    ],
    "music": {
@@ -406,6 +344,18 @@
    },
    "things": [
     {
+     "type": "prop",
+     "id": "sync1_burnt_loaves",
+     "item": "burnt_loaves",
+     "x": 300.0,
+     "y": 1240.0,
+     "scale": 1.0,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
      "type": "human",
      "id": "baker",
      "scale": 1.0,
@@ -463,18 +413,7 @@
      },
      "y": 1240.0,
      "x": 130.0,
-     "carry": {
-      "step": [
-       [
-        0,
-        null
-       ],
-       [
-        "@She",
-        "baguette"
-       ]
-      ]
-     }
+     "carry": "none"
     },
     {
      "type": "human",
@@ -482,7 +421,7 @@
      "scale": 1.0,
      "face": -1,
      "show": [
-      -0.1,
+      "@her",
       null
      ],
      "role": "neighbour",
@@ -544,6 +483,15 @@
      "x": 470,
      "y": 760,
      "size": 52,
+     "shape": "bubble"
+    },
+    {
+     "text": "THE NEIGHBOUR",
+     "at": "@neighbour",
+     "dur": 2.0,
+     "size": 38,
+     "x": 470,
+     "y": 1330,
      "shape": "bubble"
     }
    ],
@@ -794,7 +742,7 @@
      "scale": 1.0,
      "face": -1,
      "show": [
-      -0.1,
+      "@the judge",
       null
      ],
      "role": "judge",
@@ -867,6 +815,15 @@
      "x": 470,
      "y": 760,
      "size": 52,
+     "shape": "bubble"
+    },
+    {
+     "text": "THE JUDGE",
+     "at": "@judge",
+     "dur": 2.0,
+     "size": 38,
+     "x": 470,
+     "y": 1330,
      "shape": "bubble"
     }
    ],
@@ -1019,7 +976,7 @@
      "scale": 1.0,
      "face": -1,
      "show": [
-      -0.1,
+      "@the neighbour",
       null
      ],
      "role": "neighbour",
@@ -1322,12 +1279,16 @@
    "things": [
     {
      "type": "prop",
-     "id": "prop0",
-     "item": "crowd",
-     "x": 300.0,
+     "id": "sync5_queue",
+     "item": "queue",
+     "x": 400.0,
      "y": 1240.0,
-     "scale": 1.0,
-     "face": 1
+     "scale": 0.8,
+     "face": 1,
+     "show": [
+      "@a long",
+      null
+     ]
     },
     {
      "type": "human",
@@ -1387,65 +1348,6 @@
      },
      "y": 1240.0,
      "x": 130.0
-    },
-    {
-     "type": "human",
-     "id": "neighbour",
-     "scale": 1.0,
-     "face": -1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "neighbour",
-     "gender": "male",
-     "age": "adult",
-     "skin": "brown",
-     "hair": "black",
-     "extras": [],
-     "eye": "wide",
-     "brow": [
-      -8,
-      -8
-     ],
-     "mood": "shocked",
-     "action": "point",
-     "seed": 17,
-     "bounce": {
-      "sin": {
-       "amp": 3,
-       "rate": 26,
-       "phase": 2.5
-      }
-     },
-     "t_offset": 0.0,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        3.2,
-        [
-         -0.5,
-         0.25
-        ]
-       ],
-       [
-        4.7,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": 1240.0,
-     "x": 470.0
     }
    ],
    "popups": [
@@ -2295,7 +2197,7 @@
      "scale": 0.92,
      "face": -1,
      "show": [
-      -0.1,
+      "@Her",
       null
      ],
      "role": "neighbour",

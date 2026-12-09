@@ -261,7 +261,9 @@ NOUNS = {
     "hammer": _n(r"hammer", ("hammer",)),
     "brush": _n(r"brush|brushes|paintbrush", ("brush",)),
     "cane": _n(r"cane|walking stick", ("cane",)),
-    "baguette": _n(r"baguette|baguettes|loaf|loaves", ("baguette",)),
+    "baguette": _n(r"baguette|baguettes|loaf|loaves", ("baguette", "burnt_loaves")),
+    "burnt loaves": _n(r"(?:burn(?:ed|t)|charred|scorched|blackened)\s+(?:(?:the|her|his|a|some)\s+)?(?:loaf|loaves|bread|toast)", ("burnt_loaves",)),
+    "queue": _n(r"queue|(?:long |\w+ )?line of (?:\w+ ){0,3}(?:people|customers|villagers|neighbours|children|strangers)|stood in line|lined up", ("queue",)),
     "towel": _n(r"towel|towels", ("towel",)),
 }
 NOT_FISH_LINE = re.compile(r"\bline\s+of\s+(children|people|kids|villagers|students|neighbou?rs|customers|guests)\b", re.I)
@@ -335,7 +337,7 @@ def _wrong_place(sc):
 ITEM_NOUNS = {"letter": "letter", "book": "book", "cake": "cake", "cup": "cup", "bag": "bag", "fish": "fish", "tray": "tray", "phone": "phone",
               "camera": "camera", "hammer": "hammer", "brush": "brush", "cane": "cane", "baguette": "baguette", "towel": "towel", "fishing rod": "fishing_rod"}
 SET_PIECES = {"water": ("pond", 1.15, 300.0, 1215.0), "window": ("window", 1.0, None, 1240.0), "steps": ("steps", 1.0, None, 1240.0), "desk": ("desk", 1.0, None, 1240.0),
-              "pot": ("pot", 1.0, None, 1240.0)}
+              "pot": ("pot", 1.0, None, 1240.0), "burnt loaves": ("burnt_loaves", 1.0, None, 1240.0), "queue": ("queue", 0.8, None, 1240.0)}
 PERSON_NOUN = re.compile(r"\b(fish|fishing|bread|cake)\s+(seller|stall|market|shop|vendor)\b", re.I)
 
 
@@ -365,8 +367,16 @@ def _direct_objects(sc, si, changes):
             item, scale, x, y = SET_PIECES[label]
             if x is None:
                 x = max(HSLOTS.values(), key=lambda v: min([abs(v - _x0(h)) for h in hs] or [999]))
+                if item == "queue":                                          # the line stands on the side away from the people, so none of it is hidden
+                    x = 400.0 if min([_x0(h) for h in hs] or [300]) < 300 else 200.0
             sc["things"].insert(0, {"type": "prop", "id": f"sync{si}_{item}", "item": item, "x": float(x), "y": float(y), "scale": scale, "face": 1, "show": [-0.1]})
             changes.append(f"scene {si + 1}: drew the {item} the narration names")
+            if item == "burnt_loaves":                                       # the loaves are the burnt ones on the tray, not a plain stick in a hand
+                for h in hs:
+                    if h.get("carry") == "baguette" or (isinstance(h.get("carry"), dict) and any(st[1] == "baguette" for st in h["carry"].get("step", []))):
+                        h["carry"] = "none"
+            if item == "queue":                                              # a real line of people replaces the tiny backdrop figures
+                sc["things"] = [t for t in sc["things"] if not (t.get("type") == "prop" and t.get("item") in ("crowd", "marching_crowd"))]
         elif label in ITEM_NOUNS and hs:
             subj = _subject(sc, text, m.start())
             cands = [h for h in ([subj] if subj else []) + hs if h is not None and (h.get("carry") in (None, "none"))]
@@ -472,6 +482,57 @@ def _direct_timing(sc, si, changes):
                         th["action"] = {"step": [[0, "stand"], ["@" + _uniq(nar, m.start()), a]]}
                         changes.append(f"scene {si + 1}: the {th.get('role')} now '{a}' on the word '{m.group(0)}'")
                         break
+
+# ------------------------------------------------------------------------------------------ WHO IS ON SCREEN, AND WHEN
+# a person is on screen when the narrator names them: they come in on that word (unless they were already there in the cut before), a person the
+# narrator does not mention in a scene is not left standing in it, and the first time a person is named a small label says who they are
+def _direct_cast(script, changes):
+    prev, seen = set(), set()
+    for si, sc in enumerate(script.get("scenes", [])):
+        if not isinstance(sc.get("things"), list):
+            continue
+        nar = sc.get("narration", "")
+        text = _blank_quotes(nar)
+        first, word = {}, {}
+        for m in _ROLE_RE.finditer(text):                             # 'her neighbour sighed' names the neighbour too
+            role = ROLE_WORDS[m.group(1).lower()]
+            for h in _humans(sc):
+                if _is_role(h, role) and id(h) not in first:
+                    first[id(h)] = m.start()
+                    word[id(h)] = m.group(1).lower()
+        male = bool(PRONOUN_M.search(text))
+        female = bool(PRONOUN_F.search(text))
+        for h in list(_humans(sc)):
+            if id(h) in first or h.get("id") in prev or len(_humans(sc)) < 2 or _moving(h) or h.get("run") \
+                    or h.get("carry") not in (None, "none") or h.get("go"):
+                continue                                              # named, already there, or doing the scene's work (moving, holding)
+            if (h.get("gender") == "male" and male) or (h.get("gender") == "female" and female):
+                continue                                              # 'he' / 'she' may be them
+            sc["things"].remove(h)
+            changes.append(f"scene {si + 1}: the {h.get('role')} is not in this scene's narration, so they are not left standing in it")
+        there = [h for h in _humans(sc) if h.get("id") in prev or id(h) not in first or _mention_start(text, _ROLE_RE.match(text, first[id(h)])) < LATE]
+        for h in _humans(sc):
+            idx = first.get(id(h))
+            if idx is None:
+                continue
+            start = _mention_start(text, _ROLE_RE.match(text, idx))
+            sh = h.get("show")
+            if not there:                                              # never an empty stage: the first person named stands there from the start
+                there = [h]
+                start = 0
+            if h.get("id") not in prev and start >= LATE and (not sh or sh[0] == -0.1):
+                h["show"] = ["@" + _uniq(nar, start), None]
+                changes.append(f"scene {si + 1}: the {h.get('role')} comes in on the word that names them")
+            key = _identity(h)
+            label = ("THE " + word[id(h)]).upper()
+            if key not in seen and not any(p.get("text") == label for p in sc.get("popups", [])):
+                s_ = float(h.get("scale", 1.0) or 1.0)
+                above = 450 * s_ * (0.72 if h.get("age") == "child" else 1.0)
+                sc.setdefault("popups", []).append({"text": label, "at": "@" + _uniq(nar, idx), "dur": 2.0, "size": 38,
+                    "x": round(max(130.0, min(480.0, _x0(h)))), "y": round(float(h.get("y", 1240)) + 90), "shape": "bubble"})
+                changes.append(f"scene {si + 1}: a label '{label}' marks who the {h.get('role')} is the first time they are named")
+        prev = {h.get("id") for h in _humans(sc)}
+        seen |= {_identity(h) for h in _humans(sc)}
 
 
 OUTDOOR = ("street", "park", "shop")
@@ -591,6 +652,7 @@ def autodirect(script):
         _direct_objects(sc, si, changes)
         _direct_gestures(sc, si, changes)
         _direct_timing(sc, si, changes)
+    _direct_cast(script, changes)
     _direct_clothes(script, changes)
     _direct_variety([sc for sc in script.get("scenes", []) if isinstance(sc.get("things"), list)], changes, script.get("props"))
     return changes

@@ -224,65 +224,6 @@
      },
      "y": 1240.0,
      "x": 300.0
-    },
-    {
-     "type": "human",
-     "id": "neighbour",
-     "scale": 1.0,
-     "face": 1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "neighbour",
-     "gender": "female",
-     "age": "adult",
-     "skin": "light",
-     "hair": "blonde",
-     "extras": [],
-     "eye": "half",
-     "brow": [
-      4,
-      6
-     ],
-     "mood": "smug",
-     "action": "point",
-     "seed": 17,
-     "bounce": {
-      "sin": {
-       "amp": 1.5,
-       "rate": 2.5,
-       "phase": 2.5
-      }
-     },
-     "t_offset": 0.0,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        3.2,
-        [
-         -0.5,
-         0.25
-        ]
-       ],
-       [
-        4.7,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": 1240.0,
-     "x": 130.0
     }
    ],
    "popups": [
@@ -295,6 +236,15 @@
      "size": 64,
      "shape": "burst",
      "shake": 6
+    },
+    {
+     "text": "THE SHOPKEEPER",
+     "at": "@shopkeeper",
+     "dur": 2.0,
+     "size": 38,
+     "x": 300,
+     "y": 1330,
+     "shape": "bubble"
     }
    ],
    "music": {
@@ -414,7 +364,7 @@
      "scale": 1.0,
      "face": 1,
      "show": [
-      -0.1,
+      "@His neighbour",
       null
      ],
      "role": "neighbour",
@@ -563,6 +513,15 @@
      "x": 130,
      "y": 760,
      "size": 52,
+     "shape": "bubble"
+    },
+    {
+     "text": "THE NEIGHBOUR",
+     "at": "@neighbour",
+     "dur": 2.0,
+     "size": 38,
+     "x": 130,
+     "y": 1330,
      "shape": "bubble"
     }
    ],
@@ -1228,7 +1187,7 @@
      "scale": 1.0,
      "face": 1,
      "show": [
-      -0.1,
+      "@a",
       null
      ],
      "role": "stranger",
@@ -1362,6 +1321,15 @@
      "x": 130,
      "y": 760,
      "size": 52,
+     "shape": "bubble"
+    },
+    {
+     "text": "THE STRANGER",
+     "at": "@stranger",
+     "dur": 2.0,
+     "size": 38,
+     "x": 130,
+     "y": 1330,
      "shape": "bubble"
     }
    ],
@@ -2250,7 +2218,7 @@
      "scale": 0.92,
      "face": -1,
      "show": [
-      -0.1,
+      "@The",
       null
      ],
      "role": "neighbour",
@@ -2393,6 +2361,19 @@
    "things": [
     {
      "type": "prop",
+     "id": "sync8_queue",
+     "item": "queue",
+     "x": 400.0,
+     "y": 1240.0,
+     "scale": 0.8,
+     "face": 1,
+     "show": [
+      "@stood",
+      null
+     ]
+    },
+    {
+     "type": "prop",
      "id": "bgs8_0",
      "item": "bg_flowers",
      "x": 590.0,
@@ -2485,15 +2466,6 @@
        ]
       ]
      }
-    },
-    {
-     "type": "prop",
-     "id": "prop0",
-     "item": "crowd",
-     "x": 470.0,
-     "y": 1240.0,
-     "scale": 1.0,
-     "face": 1
     },
     {
      "type": "human",
@@ -3128,7 +3100,7 @@
      "scale": 1.0,
      "face": -1,
      "show": [
-      -0.1,
+      "@the neighbour",
       null
      ],
      "role": "neighbour",

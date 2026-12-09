@@ -300,6 +300,15 @@
      "size": 64,
      "shape": "burst",
      "shake": 6
+    },
+    {
+     "text": "THE OLD MAN",
+     "at": "@old",
+     "dur": 2.0,
+     "size": 38,
+     "x": 470,
+     "y": 1330,
+     "shape": "bubble"
     }
    ],
    "music": {
@@ -1134,7 +1143,7 @@
      "scale": 1.0,
      "face": 1,
      "show": [
-      -0.1,
+      "@the shopkeeper",
       null
      ],
      "role": "shopkeeper",
@@ -3958,7 +3967,7 @@
      "scale": 0.92,
      "face": 1,
      "show": [
-      -0.1,
+      "@student",
       null
      ],
      "role": "student",
@@ -4023,7 +4032,17 @@
      }
     }
    ],
-   "popups": [],
+   "popups": [
+    {
+     "text": "THE STUDENT",
+     "at": "@student",
+     "dur": 2.0,
+     "size": 38,
+     "x": 300,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
    "music": {
     "pad": 0.85,
     "prog": [

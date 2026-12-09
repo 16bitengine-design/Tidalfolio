@@ -139,6 +139,15 @@
      "size": 64,
      "shape": "burst",
      "shake": 6
+    },
+    {
+     "text": "THE MAIL CARRIER",
+     "at": "@mail",
+     "dur": 2.0,
+     "size": 38,
+     "x": 300,
+     "y": 1330,
+     "shape": "bubble"
     }
    ],
    "music": {
@@ -432,7 +441,7 @@
      "scale": 1.0,
      "face": -1,
      "show": [
-      -0.1,
+      "@the",
       null
      ],
      "role": "shopkeeper",
@@ -489,7 +498,17 @@
      "x": 300.0
     }
    ],
-   "popups": [],
+   "popups": [
+    {
+     "text": "THE SHOPKEEPER",
+     "at": "@shopkeeper,",
+     "dur": 2.0,
+     "size": 38,
+     "x": 300,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
    "music": {
     "pad": 0.6,
     "prog": [
@@ -634,7 +653,7 @@
      "scale": 1.0,
      "face": 1,
      "show": [
-      -0.1,
+      "@girl",
       null
      ],
      "role": "girl",
@@ -712,7 +731,17 @@
      }
     }
    ],
-   "popups": [],
+   "popups": [
+    {
+     "text": "THE GIRL",
+     "at": "@girl",
+     "dur": 2.0,
+     "size": 38,
+     "x": 130,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
    "music": {
     "pad": 0.75,
     "prog": [
@@ -1707,68 +1736,6 @@
      },
      "y": 1240.0,
      "x": 130.0
-    },
-    {
-     "type": "human",
-     "id": "shopkeeper",
-     "scale": 0.92,
-     "face": -1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "shopkeeper",
-     "gender": "male",
-     "age": "adult",
-     "skin": "brown",
-     "hair": "black",
-     "extras": [
-      "mustache"
-     ],
-     "eye": "happy",
-     "brow": [
-      -6,
-      -4
-     ],
-     "mood": "happy",
-     "action": "wave",
-     "seed": 2,
-     "carry": "none",
-     "bounce": {
-      "sin": {
-       "amp": 4,
-       "rate": 5,
-       "phase": 0.0
-      }
-     },
-     "t_offset": 0.74,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        3.2,
-        [
-         0.1,
-         0.85
-        ]
-       ],
-       [
-        4.7,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": 1240.0,
-     "x": 300.0
     },
     {
      "type": "human",

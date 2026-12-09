@@ -1203,3 +1203,49 @@ def captions(img, text, u, D, y=1600, size=60, lead=0.25, tail=0.35):
             xx += ww + space
             idx += 1
         yy += lh
+
+
+CAPTION_WORDS = 3                                   # about three words on screen at a time
+
+
+def caption_groups(words, size=CAPTION_WORDS):
+    """[(first_index, last_index)] runs of up to `size` words; a run ends at a sentence or clause mark, and a short tail joins the run before it"""
+    groups, start = [], 0
+    for i, w in enumerate(words):
+        if i - start + 1 >= size or w[-1:] in ".!?,;:" or i == len(words) - 1:
+            groups.append([start, i])
+            start = i + 1
+    if len(groups) > 1 and groups[-1][1] == groups[-1][0] and not words[groups[-1][0] - 1][-1:] in ".!?":   # a lone last word joins the run before
+        a = groups.pop()
+        groups[-1][1] = a[1]
+    return [tuple(g) for g in groups]
+
+
+def captions_by_speech(img, timed, u, D, y=1600, size=76):
+    """the narrator's words, a few at a time, each lit on the moment it is spoken"""
+    if not timed:
+        return
+    words = [w for w, _ in timed]
+    groups = caption_groups(words)
+    active = 0
+    for k, (w, t) in enumerate(timed):
+        if u >= t:
+            active = k
+    g = next((g for g in groups if g[0] <= active <= g[1]), groups[0])
+    d = ImageDraw.Draw(img)
+    run = words[g[0]:g[1] + 1]
+    while True:                                     # long words shrink the run to fit the screen
+        fnt = tfont(size)
+        space = d.textlength(" ", font=fnt)
+        widths = [d.textlength(w, font=fnt) for w in run]
+        if sum(widths) + space * (len(run) - 1) <= W - 120 or size <= 46:
+            break
+        size -= 4
+    xx = (W - (sum(widths) + space * (len(run) - 1))) / 2
+    for k, (w, ww) in enumerate(zip(run, widths)):
+        lit = g[0] + k == active and u >= timed[g[0] + k][1]
+        col = (255, 220, 120) if lit else (250, 244, 228)
+        if LOOK["toon"]:
+            col = (255, 214, 30) if lit else (255, 255, 255)
+        d.text((xx, y), w, font=fnt, fill=col, stroke_width=9 if LOOK["toon"] else 7, stroke_fill=(46, 20, 74) if LOOK.get("vector") else (30, 20, 18))
+        xx += ww + space

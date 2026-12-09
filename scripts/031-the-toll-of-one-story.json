@@ -1473,6 +1473,15 @@
      "y": 760,
      "size": 52,
      "shape": "bubble"
+    },
+    {
+     "text": "THE TOURIST",
+     "at": "@tourist",
+     "dur": 2.0,
+     "size": 38,
+     "x": 470,
+     "y": 1330,
+     "shape": "bubble"
     }
    ],
    "music": {
@@ -2037,7 +2046,7 @@
      "scale": 1.0,
      "face": -1,
      "show": [
-      -0.1,
+      "@farmer",
       null
      ],
      "role": "farmer",
@@ -2173,6 +2182,15 @@
      "x": 470,
      "y": 760,
      "size": 52,
+     "shape": "bubble"
+    },
+    {
+     "text": "THE FARMER",
+     "at": "@farmer",
+     "dur": 2.0,
+     "size": 38,
+     "x": 470,
+     "y": 1330,
      "shape": "bubble"
     }
    ],
