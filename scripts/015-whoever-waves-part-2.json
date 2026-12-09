@@ -682,7 +682,18 @@
      "mood": "neutral",
      "action": "offer",
      "seed": 12,
-     "carry": "letter",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@the",
+        "letter"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 1.5,

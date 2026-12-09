@@ -82,7 +82,18 @@
      "mood": "smug",
      "action": "point",
      "seed": 26,
-     "carry": "whistle",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@whistle",
+        "whistle"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 1.5,
@@ -1936,7 +1947,18 @@
      "mood": "happy",
      "action": "stand",
      "seed": 26,
-     "carry": "whistle",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@his",
+        "whistle"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 4,

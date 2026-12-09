@@ -401,6 +401,7 @@ GESTURE = {  # what a person's body does when the narration says they ... (names
     "cower": "knelt bowed",
 }
 _VERB_GESTURE = {v: g for g, vs in GESTURE.items() for v in vs.split()}
+VERB_RX = re.compile(r"\b(?:" + "|".join(sorted(_VERB_GESTURE, key=len, reverse=True)) + r")\b", re.I)
 
 
 def _direct_gestures(sc, si, changes):
@@ -418,6 +419,59 @@ def _direct_gestures(sc, si, changes):
         h["action"] = {"step": [[0, "stand"], ["@" + _uniq(nar, m.start()), g]]}
         done.add(id(h))
         changes.append(f"scene {si + 1}: the {h.get('role')} now '{g}' where the narration says '{m.group(0)}' (nobody stands idle)")
+
+# ------------------------------------------------------------------------------------------ TIMING
+# what the narrator names appears ON the word that names it, and a gesture happens on its verb (not from the start of the scene)
+LATE = 14                                              # a mention in the first few characters is visible from the first frame
+
+
+def _mention_start(text, m):
+    """where the phrase starts: back over one determiner ('the cake', 'his hat'), so the thing is there as the noun phrase begins"""
+    d = re.search(r"\b(?:a|an|the|his|her|their|some)\s+$", text[:m.start()], re.I)
+    return d.start() if d else m.start()
+
+
+def _item_mention(item, text):
+    rxs = [rx for (rx, shows, _st) in NOUNS.values() if item in shows]
+    rxs.append(re.compile(r"\b" + re.escape(str(item).replace("_", " ")) + r"s?\b", re.I))
+    best = None
+    for rx in rxs:
+        for m in rx.finditer(text):
+            if NEGATED.search(text[max(0, m.start() - 26):m.start()]):
+                continue
+            if best is None or m.start() < best.start():
+                best = m
+            break
+    return best
+
+
+def _direct_timing(sc, si, changes):
+    nar = sc.get("narration", "")
+    text = _blank_quotes(nar)
+    for th in sc.get("things", []):
+        if th.get("type") == "prop" and not str(th.get("id", "")).startswith("bg"):
+            sh = th.get("show")
+            if sh and sh[0] != -0.1:
+                continue
+            m = _item_mention(th.get("item"), text)
+            if m is not None and _mention_start(text, m) >= LATE:
+                th["show"] = ["@" + _uniq(nar, _mention_start(text, m)), None]
+                changes.append(f"scene {si + 1}: the {th.get('item')} now appears on the word that names it")
+        elif th.get("type") == "human" and not str(th.get("id", "")).startswith("bg"):
+            c = th.get("carry")
+            if isinstance(c, str) and c != "none":
+                m = _item_mention(c, text)
+                if m is not None and _mention_start(text, m) >= LATE:
+                    th["carry"] = {"step": [[0, None], ["@" + _uniq(nar, _mention_start(text, m)), c]]}
+                    changes.append(f"scene {si + 1}: the {th.get('role')} holds the {c} from the word that names it")
+            a = th.get("action")
+            if isinstance(a, str) and a != "stand" and not _moving(th):
+                for m in VERB_RX.finditer(text):
+                    if _VERB_GESTURE.get(m.group(0).lower()) == a and m.start() >= 20 and _subject(sc, text, m.start()) is th \
+                            and not NEGATED.search(text[max(0, m.start() - 22):m.start()]):
+                        th["action"] = {"step": [[0, "stand"], ["@" + _uniq(nar, m.start()), a]]}
+                        changes.append(f"scene {si + 1}: the {th.get('role')} now '{a}' on the word '{m.group(0)}'")
+                        break
 
 
 OUTDOOR = ("street", "park", "shop")
@@ -536,6 +590,7 @@ def autodirect(script):
         _direct_motion(sc, si, changes)
         _direct_objects(sc, si, changes)
         _direct_gestures(sc, si, changes)
+        _direct_timing(sc, si, changes)
     _direct_clothes(script, changes)
     _direct_variety([sc for sc in script.get("scenes", []) if isinstance(sc.get("things"), list)], changes, script.get("props"))
     return changes

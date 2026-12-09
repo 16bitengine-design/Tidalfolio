@@ -78,9 +78,31 @@
       -6
      ],
      "mood": "sad",
-     "action": "hold",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@read",
+        "hold"
+       ]
+      ]
+     },
      "seed": 2,
-     "carry": "letter",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@the",
+        "letter"
+       ]
+      ]
+     },
      "tear": {
       "kf": [
        [
@@ -830,7 +852,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "wipe",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@cried,",
+        "wipe"
+       ]
+      ]
+     },
      "seed": 2,
      "bounce": {
       "sin": {
@@ -1250,7 +1283,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "wave",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@waved back,",
+        "wave"
+       ]
+      ]
+     },
      "seed": 2,
      "bounce": {
       "sin": {

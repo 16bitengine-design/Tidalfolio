@@ -128,3 +128,6 @@ People are drawn on the line y = 1240; the background (wall base, kerb, horizon,
 
 ### Hats, coats and slippers
 If the narration puts a hat, cap, coat or slippers on someone ("tipped his hat", "in his slippers", "a long coat"), `puppet/sync.py` checks the person wears it and `autodirect` adds `hat`, `cap`, `coat` or `slippers` to their `extras`, in every scene they are in (nobody changes hats between cuts). A job's own outfit counts (a baker already has a chef hat, a judge a coat). Things taken off, held, lost or refused ("took off his hat", "hat in hand", "never wore slippers") are not demanded. Drawn in both looks (`people.py`, `vector_people.py`) through `_worn`.
+
+### On the word
+What the narrator names appears on the word that names it, and a gesture happens on its verb (`_direct_timing` in `puppet/sync.py`): a held thing is in the hand from "the cake", a set piece stands from "the pond", the baker waves on "waved". A mention in the first few characters of a scene is visible from the first frame. Running the director twice changes nothing.

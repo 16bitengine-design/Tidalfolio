@@ -1501,7 +1501,18 @@
      "mood": "happy",
      "action": "hold",
      "seed": 39,
-     "carry": "cup",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@a cup.",
+        "cup"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 4,
@@ -1621,7 +1632,18 @@
      "mood": "happy",
      "action": "hold",
      "seed": 11,
-     "carry": "cup",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@a cup.",
+        "cup"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 4,
@@ -2878,7 +2900,11 @@
      "x": 300.0,
      "y": 1240.0,
      "scale": 1.0,
-     "face": 1
+     "face": 1,
+     "show": [
+      "@soup",
+      null
+     ]
     },
     {
      "type": "human",

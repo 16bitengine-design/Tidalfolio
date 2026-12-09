@@ -498,7 +498,18 @@
      },
      "y": 1240.0,
      "x": 130.0,
-     "carry": "fish"
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@the fish",
+        "fish"
+       ]
+      ]
+     }
     }
    ],
    "popups": [],
@@ -1171,7 +1182,8 @@
      "scale": 1.15,
      "face": 1,
      "show": [
-      -0.1
+      "@the water",
+      null
      ]
     },
     {
@@ -1334,7 +1346,18 @@
      "mood": "happy",
      "action": "hop",
      "seed": 38,
-     "carry": "fish",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@fish,",
+        "fish"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 4,
@@ -1880,7 +1903,8 @@
      "scale": 1.15,
      "face": 1,
      "show": [
-      -0.1
+      "@the",
+      null
      ]
     },
     {

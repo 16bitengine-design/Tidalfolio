@@ -480,7 +480,18 @@
       ]
      },
      "seed": 20,
-     "carry": "notebook",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@notebook",
+        "notebook"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 1.5,
@@ -674,7 +685,8 @@
      "scale": 1.15,
      "face": 1,
      "show": [
-      -0.1
+      "@rivers,",
+      null
      ]
     },
     {
@@ -2281,7 +2293,18 @@
      "mood": "neutral",
      "action": "talk",
      "seed": 20,
-     "carry": "notebook",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@his",
+        "notebook"
+       ]
+      ]
+     },
      "talk": {
       "sin": {
        "base": 0.5,
@@ -2916,7 +2939,18 @@
      "mood": "happy",
      "action": "cheer",
      "seed": 9,
-     "carry": "baguette",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@a loaf",
+        "baguette"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 4,
@@ -3235,7 +3269,18 @@
      "mood": "happy",
      "action": "wave",
      "seed": 20,
-     "carry": "notebook",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@his",
+        "notebook"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 4,
