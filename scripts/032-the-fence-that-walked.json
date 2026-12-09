@@ -148,6 +148,15 @@
      "size": 64,
      "shape": "burst",
      "shake": 6
+    },
+    {
+     "text": "THE GARDENER",
+     "at": "@gardener",
+     "dur": 2.0,
+     "size": 38,
+     "x": 130,
+     "y": 1330,
+     "shape": "bubble"
     }
    ],
    "music": {
@@ -378,6 +387,15 @@
      "size": 64,
      "shape": "burst",
      "shake": 6
+    },
+    {
+     "text": "THE NEIGHBOUR",
+     "at": "@neighbour",
+     "dur": 2.0,
+     "size": 38,
+     "x": 470,
+     "y": 1330,
+     "shape": "bubble"
     }
    ],
    "music": {
@@ -1099,7 +1117,7 @@
      "scale": 0.92,
      "face": 1,
      "show": [
-      -0.1,
+      "@a postman",
       null
      ],
      "role": "mail carrier",
@@ -1153,7 +1171,17 @@
      "x": 300.0
     }
    ],
-   "popups": [],
+   "popups": [
+    {
+     "text": "THE POSTMAN",
+     "at": "@postman",
+     "dur": 2.0,
+     "size": 38,
+     "x": 300,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
    "music": {
     "pad": 0.55,
     "prog": [

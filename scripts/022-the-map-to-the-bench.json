@@ -200,6 +200,15 @@
      "size": 64,
      "shape": "burst",
      "shake": 6
+    },
+    {
+     "text": "THE GRANDFATHER",
+     "at": "@grandfather",
+     "dur": 2.0,
+     "size": 38,
+     "x": 130,
+     "y": 1330,
+     "shape": "bubble"
     }
    ],
    "music": {
@@ -2798,7 +2807,7 @@
      "scale": 1.0,
      "face": -1,
      "show": [
-      -0.1,
+      "@the grandfather",
       null
      ],
      "role": "grandfather",
@@ -3708,68 +3717,6 @@
        ]
       ]
      }
-    },
-    {
-     "type": "human",
-     "id": "grandfather",
-     "scale": 1.0,
-     "face": 1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "grandfather",
-     "gender": "male",
-     "age": "elder",
-     "skin": "fair",
-     "hair": "brown",
-     "extras": [
-      "mustache"
-     ],
-     "eye": "happy",
-     "brow": [
-      -6,
-      -4
-     ],
-     "mood": "happy",
-     "action": "clasp",
-     "seed": 37,
-     "carry": "none",
-     "bounce": {
-      "sin": {
-       "amp": 4,
-       "rate": 5,
-       "phase": 1.0
-      }
-     },
-     "t_offset": 1.1099999999999999,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        3.2,
-        [
-         -0.5,
-         0.25
-        ]
-       ],
-       [
-        4.4,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": 1240.0,
-     "x": 130.0
     },
     {
      "type": "human",

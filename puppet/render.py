@@ -8,6 +8,7 @@ Costs nothing: no image API, no paid narration. Needs ffmpeg, numpy, pillow, sou
 """
 import hashlib
 import json
+import re
 import os
 import shutil
 import subprocess
@@ -77,24 +78,38 @@ def plan_timing(scenes):
     return t
 
 
+def char_time(scenes, i, idx):
+    """when the narrator says the character at idx of scene i's narration (exact clause timing, syllable-weighted inside the clause)"""
+    sc = scenes[i]
+    text = sc["narration"]
+    pos = 0
+    for k_, ((st, du), snt) in enumerate(zip(sc["_marks"], tts.split_sents(text))):
+        s0 = text.find(snt, pos)
+        pos = s0 + len(snt)
+        if s0 <= idx < s0 + len(snt):
+            det = (sc.get("_detail") or [None] * 99)[k_]
+            if det:
+                return _lead(sc) + tts.word_time(snt, det, idx - s0)
+            return _lead(sc) + st + du * (idx - s0) / max(1, len(snt))
+    return _lead(sc)
+
+
 def narration_time(scenes):
     def nt(i, phrase):
         sc = scenes[i]
-        text = sc["narration"]
-        idx = text.find(phrase)
+        idx = sc["narration"].find(phrase)
         if idx < 0:
             raise SystemExit(f"Scene {i + 1}: the words {phrase!r} are not in its narration, so nothing can be timed to them.")
-        pos = 0
-        for k_, ((st, du), snt) in enumerate(zip(sc["_marks"], tts.split_sents(text))):
-            s0 = text.find(snt, pos)
-            pos = s0 + len(snt)
-            if s0 <= idx < s0 + len(snt):
-                det = (sc.get("_detail") or [None] * 99)[k_]
-                if det:                                    # exact clause timing, syllable-weighted inside the clause
-                    return _lead(sc) + tts.word_time(snt, det, idx - s0)
-                return _lead(sc) + st + du * (idx - s0) / max(1, len(snt))
-        return _lead(sc)
+        return char_time(scenes, i, idx)
     return nt
+
+
+def spoken_words(scenes, i):
+    """[(word, time the narrator says it)] for the captions, cached on the scene"""
+    sc = scenes[i]
+    if "_words" not in sc:
+        sc["_words"] = [(m.group(0), char_time(scenes, i, m.start())) for m in re.finditer(r"\S+", sc["narration"])]
+    return sc["_words"]
 
 
 # ------------------------------------------------------------------ frames
@@ -118,7 +133,7 @@ def frame(gt, with_text=True):
         from . import opening
         img = opening.overlay(img, gt, _JOB["ctx"].script)
     if with_text and u < _lead(sc) + sc["_au"] + 0.3:
-        E.captions(img, sc["narration"], u, _lead(sc) + sc["_au"], lead=_lead(sc), tail=0.0)
+        E.captions_by_speech(img, spoken_words(scenes, i), u, _lead(sc) + sc["_au"])
     img = img.resize((OUT_W, OUT_H), Image.LANCZOS)
     tail = _JOB.get("total", 1e9) - gt
     if tail < FADE_OUT:                             # soft fade to black on the very last moments

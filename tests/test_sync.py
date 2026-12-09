@@ -161,6 +161,40 @@ def test_an_item_and_a_gesture_come_on_the_word_that_names_them():
     assert json.dumps(s, sort_keys=True) == again                                    # running it twice changes nothing
 
 
+def test_a_person_comes_in_on_the_word_that_names_them_and_nobody_unnamed_is_left_standing():
+    baker, judge, boy = _human("baker", who="baker"), _human("judge", who="judge"), _human("boy", who="boy")
+    s = {"engine": "puppet", "scenes": [
+        {"narration": "The baker kneaded the dough all morning long.", "world": "toon_dawn_kitchen", "things": [baker, copy.deepcopy(boy)], "popups": []},
+        {"narration": "She waited for a long while. Then the judge came in and sat down.", "world": "toon_day_kitchen",
+         "things": [copy.deepcopy(baker), copy.deepcopy(judge)], "popups": []}]}
+    SY.autodirect(s)
+    first, second = s["scenes"]
+    assert [h["role"] for h in SY._humans(first)] == ["baker"]                      # the boy is never named: he is not left standing there
+    judge_now = next(h for h in SY._humans(second) if h["role"] == "judge")
+    nar = second["narration"]
+    assert judge_now["show"][0].startswith("@") and nar.find(judge_now["show"][0][1:]) == nar.find("the judge")   # he walks in on his word, not before it
+    assert any(p["text"] == "THE JUDGE" for p in second["popups"])                  # and a label says who he is the first time
+    before = json.dumps(s, sort_keys=True)
+    SY.autodirect(s)
+    assert json.dumps(s, sort_keys=True) == before
+
+
+def test_burnt_loaves_and_a_line_of_people_are_drawn_as_themselves():
+    s = _script("She burned the loaves on purpose. By noon a long line of hungry people waited outside.", [_human("baker")])
+    SY.autodirect(s)
+    items = {t.get("item") for t in s["scenes"][0]["things"] if t.get("type") == "prop"}
+    assert {"burnt_loaves", "queue"} <= items
+    assert SY.check_script(s) == []
+
+
+def test_captions_show_about_three_words_at_a_time():
+    from puppet import engine as E
+    words = "The worst cook wins a restaurant. The baker wants it badly, though nothing she makes comes out wrong.".split()
+    runs = [words[a:b + 1] for a, b in E.caption_groups(words)]
+    assert all(len(r) <= 4 for r in runs) and sum(len(r) == 3 for r in runs) >= 3 and sum(len(r) for r in runs) == len(words)
+    assert runs[1] == ["wins", "a", "restaurant."]                                 # a run ends at the end of a sentence
+
+
 if __name__ == "__main__":
     fns = [f for k, f in sorted(globals().items()) if k.startswith("test_")]
     for f in fns:

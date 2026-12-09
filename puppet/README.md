@@ -131,3 +131,10 @@ If the narration puts a hat, cap, coat or slippers on someone ("tipped his hat",
 
 ### On the word
 What the narrator names appears on the word that names it, and a gesture happens on its verb (`_direct_timing` in `puppet/sync.py`): a held thing is in the hand from "the cake", a set piece stands from "the pond", the baker waves on "waved". A mention in the first few characters of a scene is visible from the first frame. Running the director twice changes nothing.
+
+## On-screen truth (who, when, what)
+
+- **Captions** show about three words at a time (`engine.caption_groups`), timed to the spoken words, current word in yellow. Never a wall of text.
+- **Entrances**: `_direct_cast` brings each person in on the word that names them ("the judge"), removes people the narration never mentions, and never leaves an empty stage. First time a role appears it gets a small label ("THE NEIGHBOUR") so unnamed look-alikes are told apart.
+- **Burnt loaves** (`burnt_loaves`) and a **line of people** (`queue`) are real props, triggered by "burned the loaves" / "lined up / queue / line of people".
+- Run `python -m puppet.sync --fix scripts/NNN-*.json` on every new script; the audit gate refuses what it can't show.

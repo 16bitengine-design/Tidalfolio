@@ -141,127 +141,6 @@
      },
      "y": 1240.0,
      "x": 300.0
-    },
-    {
-     "type": "human",
-     "id": "grandfather",
-     "scale": 0.92,
-     "face": 1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "grandfather",
-     "gender": "male",
-     "age": "elder",
-     "skin": "light",
-     "hair": "white",
-     "extras": [
-      "mustache",
-      "hat"
-     ],
-     "eye": "half",
-     "brow": [
-      4,
-      6
-     ],
-     "mood": "smug",
-     "action": "wave",
-     "seed": 37,
-     "bounce": {
-      "sin": {
-       "amp": 1.5,
-       "rate": 2.5,
-       "phase": 1.0
-      }
-     },
-     "t_offset": 1.1099999999999999,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        3.2,
-        [
-         -0.5,
-         0.25
-        ]
-       ],
-       [
-        4.4,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": 1240.0,
-     "x": 130.0
-    },
-    {
-     "type": "human",
-     "id": "girl",
-     "scale": 0.92,
-     "face": -1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "girl",
-     "gender": "female",
-     "age": "child",
-     "skin": "tan",
-     "hair": "brown",
-     "extras": [],
-     "eye": "happy",
-     "brow": [
-      -6,
-      -4
-     ],
-     "mood": "happy",
-     "action": "wave",
-     "seed": 36,
-     "bounce": {
-      "sin": {
-       "amp": 4,
-       "rate": 5,
-       "phase": 1.5
-      }
-     },
-     "t_offset": 0.74,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        2.5,
-        [
-         0.1,
-         0.85
-        ]
-       ],
-       [
-        3.4,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": 1240.0,
-     "x": 470.0
     }
    ],
    "popups": [
@@ -274,6 +153,15 @@
      "size": 64,
      "shape": "burst",
      "shake": 6
+    },
+    {
+     "text": "THE MAIL CARRIER",
+     "at": "@mail",
+     "dur": 2.0,
+     "size": 38,
+     "x": 300,
+     "y": 1330,
+     "shape": "bubble"
     }
    ],
    "music": {
@@ -431,7 +319,17 @@
      "x": 300.0
     }
    ],
-   "popups": [],
+   "popups": [
+    {
+     "text": "THE GRANDFATHER",
+     "at": "@grandfather",
+     "dur": 2.0,
+     "size": 38,
+     "x": 300,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
    "music": {
     "pad": 0.55,
     "prog": [
@@ -572,7 +470,7 @@
      "scale": 1.0,
      "face": -1,
      "show": [
-      -0.1,
+      "@The shopkeeper",
       null
      ],
      "role": "shopkeeper",
@@ -639,7 +537,26 @@
      "x": 470.0
     }
    ],
-   "popups": [],
+   "popups": [
+    {
+     "text": "THE GIRL",
+     "at": "@girl",
+     "dur": 2.0,
+     "size": 38,
+     "x": 130,
+     "y": 1330,
+     "shape": "bubble"
+    },
+    {
+     "text": "THE SHOPKEEPER",
+     "at": "@shopkeeper",
+     "dur": 2.0,
+     "size": 38,
+     "x": 470,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
    "music": {
     "pad": 0.55,
     "prog": [
@@ -774,68 +691,6 @@
      },
      "y": 1240.0,
      "x": 300.0
-    },
-    {
-     "type": "human",
-     "id": "grandfather",
-     "scale": 1.0,
-     "face": 1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "grandfather",
-     "gender": "male",
-     "age": "elder",
-     "skin": "light",
-     "hair": "white",
-     "extras": [
-      "mustache",
-      "hat"
-     ],
-     "eye": "open",
-     "brow": [
-      -8,
-      10
-     ],
-     "mood": "angry",
-     "action": "point",
-     "seed": 37,
-     "bounce": {
-      "sin": {
-       "amp": 2.5,
-       "rate": 22,
-       "phase": 1.0
-      }
-     },
-     "t_offset": 1.1099999999999999,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        3.2,
-        [
-         -0.5,
-         0.25
-        ]
-       ],
-       [
-        4.4,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": 1240.0,
-     "x": 130.0
     }
    ],
    "popups": [],
@@ -1123,77 +978,6 @@
      },
      "y": 1240.0,
      "x": 300.0
-    },
-    {
-     "type": "human",
-     "id": "girl",
-     "scale": 1.0,
-     "face": -1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "girl",
-     "gender": "female",
-     "age": "child",
-     "skin": "tan",
-     "hair": "brown",
-     "extras": [],
-     "eye": "open",
-     "brow": [
-      10,
-      -6
-     ],
-     "mood": "sad",
-     "action": "clasp",
-     "seed": 36,
-     "tear": {
-      "kf": [
-       [
-        0,
-        0
-       ],
-       [
-        2.0,
-        0.55
-       ]
-      ]
-     },
-     "bounce": {
-      "sin": {
-       "amp": 1.5,
-       "rate": 2.5,
-       "phase": 1.5
-      }
-     },
-     "t_offset": 0.74,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        2.5,
-        [
-         0.1,
-         0.85
-        ]
-       ],
-       [
-        3.4,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": 1240.0,
-     "x": 470.0
     }
    ],
    "popups": [],
@@ -1341,126 +1125,6 @@
        ]
       ]
      }
-    },
-    {
-     "type": "human",
-     "id": "shopkeeper",
-     "scale": 0.92,
-     "face": 1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "shopkeeper",
-     "gender": "male",
-     "age": "adult",
-     "skin": "tan",
-     "hair": "black",
-     "extras": [
-      "glasses"
-     ],
-     "eye": "wide",
-     "brow": [
-      -4,
-      -4
-     ],
-     "mood": "scared",
-     "action": "stand",
-     "seed": 2,
-     "bounce": {
-      "sin": {
-       "amp": 3,
-       "rate": 30,
-       "phase": 0.0
-      }
-     },
-     "t_offset": 0.74,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        3.2,
-        [
-         0.1,
-         0.85
-        ]
-       ],
-       [
-        4.7,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": 1240.0,
-     "x": 300.0
-    },
-    {
-     "type": "human",
-     "id": "girl",
-     "scale": 0.92,
-     "face": -1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "girl",
-     "gender": "female",
-     "age": "child",
-     "skin": "tan",
-     "hair": "brown",
-     "extras": [],
-     "eye": "wide",
-     "brow": [
-      -8,
-      -8
-     ],
-     "mood": "shocked",
-     "action": "cower",
-     "seed": 36,
-     "bounce": {
-      "sin": {
-       "amp": 3,
-       "rate": 26,
-       "phase": 1.5
-      }
-     },
-     "t_offset": 0.74,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        2.5,
-        [
-         0.1,
-         0.85
-        ]
-       ],
-       [
-        3.4,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": 1240.0,
-     "x": 470.0
     }
    ],
    "popups": [

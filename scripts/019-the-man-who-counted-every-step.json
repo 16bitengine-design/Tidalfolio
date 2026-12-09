@@ -650,7 +650,7 @@
      "scale": 1.0,
      "face": 1,
      "show": [
-      -0.1,
+      "@girl",
       null
      ],
      "role": "girl",
@@ -790,7 +790,17 @@
      "n": 6
     }
    ],
-   "popups": [],
+   "popups": [
+    {
+     "text": "THE GIRL",
+     "at": "@girl",
+     "dur": 2.0,
+     "size": 38,
+     "x": 130,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
    "music": {
     "pad": 0.55,
     "prog": [
@@ -1223,7 +1233,7 @@
      "scale": 1.0,
      "face": -1,
      "show": [
-      -0.1,
+      "@the girl",
       null
      ],
      "role": "girl",

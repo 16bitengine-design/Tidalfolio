@@ -443,7 +443,17 @@
      }
     }
    ],
-   "popups": [],
+   "popups": [
+    {
+     "text": "THE DOCTOR",
+     "at": "@doctor",
+     "dur": 2.0,
+     "size": 38,
+     "x": 130,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
    "music": {
     "pad": 0.6,
     "prog": [
@@ -601,7 +611,17 @@
      }
     }
    ],
-   "popups": [],
+   "popups": [
+    {
+     "text": "THE TEACHER",
+     "at": "@teacher,",
+     "dur": 2.0,
+     "size": 38,
+     "x": 130,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
    "music": {
     "pad": 0.55,
     "prog": [
@@ -1253,68 +1273,6 @@
      },
      "y": 1240.0,
      "x": 130.0
-    },
-    {
-     "type": "human",
-     "id": "baker",
-     "scale": 0.92,
-     "face": 1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "baker",
-     "gender": "female",
-     "age": "adult",
-     "skin": "fair",
-     "hair": "brown",
-     "extras": [
-      "bun"
-     ],
-     "eye": "happy",
-     "brow": [
-      -6,
-      -4
-     ],
-     "mood": "happy",
-     "action": "wave",
-     "seed": 9,
-     "carry": "none",
-     "bounce": {
-      "sin": {
-       "amp": 4,
-       "rate": 5,
-       "phase": 2.0
-      }
-     },
-     "t_offset": 3.33,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        4.6,
-        [
-         -0.5,
-         0.25
-        ]
-       ],
-       [
-        5.5,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": 1240.0,
-     "x": 300.0
     },
     {
      "type": "human",

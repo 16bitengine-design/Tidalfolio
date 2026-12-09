@@ -162,6 +162,15 @@
      "size": 64,
      "shape": "burst",
      "shake": 6
+    },
+    {
+     "text": "THE SHOPKEEPER",
+     "at": "@shopkeeper",
+     "dur": 2.0,
+     "size": 38,
+     "x": 300,
+     "y": 1330,
+     "shape": "bubble"
     }
    ],
    "music": {
@@ -323,77 +332,6 @@
      },
      "y": 1240.0,
      "x": 130.0
-    },
-    {
-     "type": "human",
-     "id": "girl",
-     "scale": 1.0,
-     "face": -1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "girl",
-     "gender": "female",
-     "age": "child",
-     "skin": "tan",
-     "hair": "brown",
-     "extras": [],
-     "eye": "open",
-     "brow": [
-      10,
-      -6
-     ],
-     "mood": "sad",
-     "action": "clasp",
-     "seed": 36,
-     "tear": {
-      "kf": [
-       [
-        0,
-        0
-       ],
-       [
-        2.0,
-        0.55
-       ]
-      ]
-     },
-     "bounce": {
-      "sin": {
-       "amp": 1.5,
-       "rate": 2.5,
-       "phase": 1.5
-      }
-     },
-     "t_offset": 0.74,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        2.5,
-        [
-         0.1,
-         0.85
-        ]
-       ],
-       [
-        3.4,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": 1240.0,
-     "x": 470.0
     }
    ],
    "popups": [],
@@ -1116,75 +1054,19 @@
      },
      "y": 1240.0,
      "x": 300.0
-    },
-    {
-     "type": "human",
-     "id": "girl",
-     "scale": 0.92,
-     "face": -1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "girl",
-     "gender": "female",
-     "age": "child",
-     "skin": "tan",
-     "hair": "brown",
-     "extras": [],
-     "eye": "happy",
-     "brow": [
-      -6,
-      -4
-     ],
-     "mood": "happy",
-     "action": "hop",
-     "seed": 36,
-     "bounce": {
-      "sin": {
-       "amp": 4,
-       "rate": 5,
-       "phase": 1.5
-      }
-     },
-     "t_offset": 0.74,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        2.5,
-        [
-         0.1,
-         0.85
-        ]
-       ],
-       [
-        3.4,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": {
-      "base": 1240.0,
-      "sin": {
-       "amp": -50,
-       "rate": 9,
-       "fn": "sin"
-      }
-     },
-     "x": 470.0
     }
    ],
-   "popups": [],
+   "popups": [
+    {
+     "text": "THE GRANDFATHER",
+     "at": "@grandfather",
+     "dur": 2.0,
+     "size": 38,
+     "x": 130,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
    "music": {
     "pad": 0.55,
     "prog": [
@@ -1392,65 +1274,6 @@
      },
      "y": 1240.0,
      "x": 130.0
-    },
-    {
-     "type": "human",
-     "id": "girl",
-     "scale": 0.92,
-     "face": -1,
-     "show": [
-      -0.1,
-      null
-     ],
-     "role": "girl",
-     "gender": "female",
-     "age": "child",
-     "skin": "tan",
-     "hair": "brown",
-     "extras": [],
-     "eye": "happy",
-     "brow": [
-      -6,
-      -4
-     ],
-     "mood": "happy",
-     "action": "cheer",
-     "seed": 36,
-     "bounce": {
-      "sin": {
-       "amp": 4,
-       "rate": 5,
-       "phase": 1.5
-      }
-     },
-     "t_offset": 0.74,
-     "look": {
-      "step": [
-       [
-        0,
-        [
-         0.6,
-         0.0
-        ]
-       ],
-       [
-        2.5,
-        [
-         0.1,
-         0.85
-        ]
-       ],
-       [
-        3.4,
-        [
-         0.6,
-         0.0
-        ]
-       ]
-      ]
-     },
-     "y": 1240.0,
-     "x": 470.0
     }
    ],
    "popups": [],
