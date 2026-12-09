@@ -1693,7 +1693,11 @@
      "x": 300.0,
      "y": 1240.0,
      "scale": 1.1,
-     "face": 1
+     "face": 1,
+     "show": [
+      "@a pond,",
+      null
+     ]
     },
     {
      "type": "human",
@@ -2082,7 +2086,11 @@
      "x": 300.0,
      "y": 1240.0,
      "scale": 1.1,
-     "face": 1
+     "face": 1,
+     "show": [
+      "@the water,",
+      null
+     ]
     },
     {
      "type": "human",
@@ -2867,7 +2875,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "laugh",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@laughed back.",
+        "laugh"
+       ]
+      ]
+     },
      "seed": 26,
      "bounce": {
       "sin": {

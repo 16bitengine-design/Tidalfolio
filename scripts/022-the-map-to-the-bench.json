@@ -81,7 +81,18 @@
      "mood": "smug",
      "action": "offer",
      "seed": 37,
-     "carry": "map",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@a map.",
+        "map"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 1.5,
@@ -1002,7 +1013,18 @@
      "mood": "happy",
      "action": "stand",
      "seed": 38,
-     "carry": "map",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@map",
+        "map"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 4,
@@ -2478,7 +2500,18 @@
      "mood": "sad",
      "action": "hugself",
      "seed": 38,
-     "carry": "map",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@The",
+        "map"
+       ]
+      ]
+     },
      "tear": {
       "kf": [
        [
@@ -4086,7 +4119,18 @@
      "mood": "happy",
      "action": "cheer",
      "seed": 38,
-     "carry": "map",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@a map",
+        "map"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 4,

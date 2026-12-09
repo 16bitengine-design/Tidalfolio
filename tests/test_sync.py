@@ -145,6 +145,22 @@ def test_the_puppet_can_wear_what_the_cast_gives_it():
     assert not PE.ROLES["shopkeeper"].get("hat")                      # the role table itself is untouched
 
 
+def test_an_item_and_a_gesture_come_on_the_word_that_names_them():
+    h = _human("baker")
+    h["carry"] = "cake"
+    h["action"] = "wave"
+    s = _script("The shop was quiet that morning. Then the baker waved and carried the cake outside.", [h])
+    SY.autodirect(s)
+    th = s["scenes"][0]["things"][0]
+    assert isinstance(th["carry"], dict) and th["carry"]["step"][1][1] == "cake"     # not in the hand from the first frame
+    assert th["carry"]["step"][1][0].startswith("@") and "cake" in th["carry"]["step"][1][0]
+    assert isinstance(th["action"], dict) and th["action"]["step"][1][1] == "wave"
+    assert SY.check_script(s) == []
+    again = json.dumps(s, sort_keys=True)
+    SY.autodirect(s)
+    assert json.dumps(s, sort_keys=True) == again                                    # running it twice changes nothing
+
+
 if __name__ == "__main__":
     fns = [f for k, f in sorted(globals().items()) if k.startswith("test_")]
     for f in fns:

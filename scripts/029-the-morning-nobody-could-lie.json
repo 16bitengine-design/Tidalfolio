@@ -892,7 +892,11 @@
      "x": 300.0,
      "y": 1240.0,
      "scale": 1.0,
-     "face": 1
+     "face": 1,
+     "show": [
+      "@the steps",
+      null
+     ]
     },
     {
      "type": "human",
@@ -2455,7 +2459,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "laugh",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@laughed",
+        "laugh"
+       ]
+      ]
+     },
      "seed": 9,
      "bounce": {
       "sin": {

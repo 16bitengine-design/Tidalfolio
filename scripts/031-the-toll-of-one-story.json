@@ -283,7 +283,11 @@
      "x": 300.0,
      "y": 1240.0,
      "scale": 1.1,
-     "face": 1
+     "face": 1,
+     "show": [
+      "@bridge",
+      null
+     ]
     },
     {
      "type": "human",
@@ -966,7 +970,11 @@
      "x": 300.0,
      "y": 1240.0,
      "scale": 1.1,
-     "face": 1
+     "face": 1,
+     "show": [
+      "@the bridge",
+      null
+     ]
     },
     {
      "type": "human",

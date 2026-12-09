@@ -740,7 +740,18 @@
      "mood": "shocked",
      "action": "offer",
      "seed": 9,
-     "carry": "cake",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@The",
+        "cake"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 3,
@@ -1172,7 +1183,18 @@
      "mood": "scared",
      "action": "place",
      "seed": 9,
-     "carry": "cake",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@cake",
+        "cake"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 3,
@@ -1617,7 +1639,11 @@
      "x": 470.0,
      "y": 1240.0,
      "scale": 0.8,
-     "face": 1
+     "face": 1,
+     "show": [
+      "@her",
+      null
+     ]
     },
     {
      "type": "human",

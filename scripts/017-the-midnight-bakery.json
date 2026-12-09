@@ -541,7 +541,18 @@
      "mood": "neutral",
      "action": "stand",
      "seed": 31,
-     "carry": "paper",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@papers",
+        "paper"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 1.5,
@@ -691,7 +702,18 @@
      "mood": "happy",
      "action": "laugh",
      "seed": 22,
-     "carry": "cup",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@cups",
+        "cup"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 4,
@@ -753,7 +775,18 @@
      "mood": "happy",
      "action": "talk",
      "seed": 31,
-     "carry": "cup",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@cups",
+        "cup"
+       ]
+      ]
+     },
      "talk": {
       "sin": {
        "base": 0.5,
@@ -1032,7 +1065,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "laugh",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@laughed",
+        "laugh"
+       ]
+      ]
+     },
      "seed": 31,
      "carry": "none",
      "bounce": {
@@ -2478,7 +2522,18 @@
      "mood": "happy",
      "action": "offer",
      "seed": 22,
-     "carry": "cup",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@a",
+        "cup"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 4,

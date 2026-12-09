@@ -82,7 +82,18 @@
      "mood": "smug",
      "action": "place",
      "seed": 9,
-     "carry": "cake",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@a cake",
+        "cake"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 1.5,
@@ -1148,7 +1159,18 @@
      "mood": "neutral",
      "action": "stand",
      "seed": 9,
-     "carry": "cake",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@the",
+        "cake"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 1.5,
@@ -2457,7 +2479,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "offer",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@handed",
+        "offer"
+       ]
+      ]
+     },
      "seed": 9,
      "carry": "none",
      "bounce": {
@@ -2846,7 +2879,18 @@
      "mood": "happy",
      "action": "cheer",
      "seed": 38,
-     "carry": "cake",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@the cake",
+        "cake"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 4,

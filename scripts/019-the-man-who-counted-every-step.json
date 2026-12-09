@@ -380,7 +380,18 @@
      "mood": "smug",
      "action": "think",
      "seed": 20,
-     "carry": "paper",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@the",
+        "paper"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 1.5,
@@ -1880,7 +1891,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "wave",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@waved back,",
+        "wave"
+       ]
+      ]
+     },
      "seed": 20,
      "carry": "none",
      "bounce": {
@@ -1940,7 +1962,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "wave",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@waved",
+        "wave"
+       ]
+      ]
+     },
      "seed": 36,
      "carry": "none",
      "bounce": {

@@ -80,7 +80,18 @@
      "mood": "shocked",
      "action": "think",
      "seed": 12,
-     "carry": "letter",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@a letter",
+        "letter"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 3,
@@ -1649,7 +1660,18 @@
      "mood": "happy",
      "action": "stand",
      "seed": 12,
-     "carry": "bag",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@her",
+        "bag"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 4,
@@ -2498,7 +2520,18 @@
      "mood": "happy",
      "action": "cheer",
      "seed": 12,
-     "carry": "bag",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@her",
+        "bag"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 4,

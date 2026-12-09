@@ -67,7 +67,8 @@
      "scale": 1.15,
      "face": 1,
      "show": [
-      -0.1
+      "@waves",
+      null
      ]
     },
     {
@@ -93,7 +94,18 @@
      "mood": "shocked",
      "action": "hold",
      "seed": 12,
-     "carry": "letter",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@a letter",
+        "letter"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 3,
@@ -577,7 +589,18 @@
       6
      ],
      "mood": "smug",
-     "action": "wave",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@waved politely,",
+        "wave"
+       ]
+      ]
+     },
      "seed": 2,
      "bounce": {
       "sin": {

@@ -65,7 +65,8 @@
      "scale": 1.0,
      "face": 1,
      "show": [
-      -0.1
+      "@window",
+      null
      ]
     },
     {
@@ -1721,7 +1722,18 @@
      "mood": "sad",
      "action": "hold",
      "seed": 37,
-     "carry": "letter",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@A",
+        "letter"
+       ]
+      ]
+     },
      "tear": {
       "kf": [
        [
@@ -2084,9 +2096,31 @@
       -6
      ],
      "mood": "sad",
-     "action": "hold",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@read",
+        "hold"
+       ]
+      ]
+     },
      "seed": 2,
-     "carry": "letter",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@the letter",
+        "letter"
+       ]
+      ]
+     },
      "tear": {
       "kf": [
        [
@@ -2567,7 +2601,18 @@
      "mood": "sad",
      "action": "think",
      "seed": 2,
-     "carry": "book",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@an alphabet",
+        "book"
+       ]
+      ]
+     },
      "tear": {
       "kf": [
        [
@@ -2751,7 +2796,18 @@
      "mood": "happy",
      "action": "stand",
      "seed": 2,
-     "carry": "book",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@the book",
+        "book"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 4,
@@ -2922,7 +2978,18 @@
      "mood": "happy",
      "action": "offer",
      "seed": 2,
-     "carry": "book",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@the book.",
+        "book"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 4,

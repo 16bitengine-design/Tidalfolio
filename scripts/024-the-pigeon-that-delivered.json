@@ -2147,7 +2147,11 @@
      "x": 470.0,
      "y": 1240.0,
      "scale": 1.0,
-     "face": 1
+     "face": 1,
+     "show": [
+      "@the",
+      null
+     ]
     },
     {
      "type": "human",
@@ -2999,7 +3003,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "wrap",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@wrapped",
+        "wrap"
+       ]
+      ]
+     },
      "seed": 11,
      "carry": "none",
      "bounce": {
@@ -3314,8 +3329,8 @@
      "scale": 1.0,
      "face": 1,
      "show": [
-      -0.1,
-      "@left with"
+      "@the",
+      null
      ]
     },
     {
@@ -3577,9 +3592,31 @@
       -4
      ],
      "mood": "happy",
-     "action": "place",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@wrote the",
+        "place"
+       ]
+      ]
+     },
      "seed": 38,
-     "carry": "letter",
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@letter,",
+        "letter"
+       ]
+      ]
+     },
      "bounce": {
       "sin": {
        "amp": 4,
