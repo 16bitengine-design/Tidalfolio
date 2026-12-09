@@ -145,7 +145,8 @@
      "skin": "light",
      "hair": "white",
      "extras": [
-      "mustache"
+      "mustache",
+      "hat"
      ],
      "eye": "half",
      "brow": [
@@ -353,7 +354,8 @@
      "skin": "light",
      "hair": "white",
      "extras": [
-      "mustache"
+      "mustache",
+      "hat"
      ],
      "eye": "happy",
      "brow": [
@@ -765,7 +767,8 @@
      "skin": "light",
      "hair": "white",
      "extras": [
-      "mustache"
+      "mustache",
+      "hat"
      ],
      "eye": "open",
      "brow": [
@@ -1258,7 +1261,8 @@
      "skin": "light",
      "hair": "white",
      "extras": [
-      "mustache"
+      "mustache",
+      "hat"
      ],
      "eye": "wide",
      "brow": [

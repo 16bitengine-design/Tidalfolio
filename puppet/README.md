@@ -125,3 +125,6 @@ People are drawn on the line y = 1240; the background (wall base, kerb, horizon,
 
     python -m puppet.sync scripts/020-the-customer-who-never-bought.json      # report
     python -m puppet.sync --fix scripts/*.json                                # fix what can be fixed, write the files, report the rest
+
+### Hats, coats and slippers
+If the narration puts a hat, cap, coat or slippers on someone ("tipped his hat", "in his slippers", "a long coat"), `puppet/sync.py` checks the person wears it and `autodirect` adds `hat`, `cap`, `coat` or `slippers` to their `extras`, in every scene they are in (nobody changes hats between cuts). A job's own outfit counts (a baker already has a chef hat, a judge a coat). Things taken off, held, lost or refused ("took off his hat", "hat in hand", "never wore slippers") are not demanded. Drawn in both looks (`people.py`, `vector_people.py`) through `_worn`.

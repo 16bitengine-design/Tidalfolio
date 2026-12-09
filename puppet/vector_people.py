@@ -7,7 +7,7 @@ import skia
 
 from . import engine as E
 from . import vector as V
-from .people import HAIR, ROLES, SKIN
+from .people import HAIR, ROLES, SKIN, _worn
 from . import design as DZ
 from . import builtin_props as BP
 from .vector import dark, lite, mixc, oval, paint, poly, rad, lin, rrect, smooth, curve
@@ -208,7 +208,7 @@ def person(x, y, s=1.0, f=1, t=0.0, role="stranger", gender="male", age="adult",
            prev_action=None, prev_mood=None, blend=1.0, wblend=None, listening=0.0, draped="none", design=None):
     cv = V.cv
     dz = DZ.sanitize_design(design)                         # always cleaned, whatever sent it
-    spec = DZ.build_spec(ROLES.get(role, ROLES["stranger"]), dz)
+    spec = _worn(DZ.build_spec(ROLES.get(role, ROLES["stranger"]), dz), extras)     # a hat, coat or slippers the story gives them
     skin, hair = dz.get("skin", skin), dz.get("hair", hair)
     kid, elder, fem = age == "child", age == "elder", gender == "female"
     s = s * (0.72 if kid else (0.97 if elder else 1.0)) * dz.get("height", 1.0)
@@ -298,7 +298,7 @@ def _front(x, y, s, f, t, spec, role, kid, elder, fem, skin, hair, skin_c, hair_
     # ---------------- legs and shoes (feet stay planted; the hips move over them)
     hip_y = -140 if not kid else -128
     hipx = sway * 0.8
-    shoe = (250, 250, 252) if role in ("doctor", "nurse") else SHOES[(seed + len(role)) % len(SHOES)]
+    shoe = spec.get("shoe") or ((250, 250, 252) if role in ("doctor", "nurse") else SHOES[(seed + len(role)) % len(SHOES)])
     dress = fem and spec.get("dress") and not kid or (kid and fem)
     leg_col = skin_c if dress else bottom
     for sx in (-1, 1):
@@ -325,7 +325,7 @@ def _front(x, y, s, f, t, spec, role, kid, elder, fem, skin, hair, skin_c, hair_
         hm = CFG["hem"]
         fill_grad([(-tw + 6, -156), (tw - 6, -156), (tw + 32, -70 - hm), (0, -60 - hm), (-tw - 32, -70 - hm)], skirt, f, tw + 30)
         V.poly([(-tw - 32, -70 - hm), (-tw - 22, -58 - hm), (-8, -50 - hm), (8, -50 - hm), (tw + 22, -58 - hm), (tw + 32, -70 - hm)], paint(dark(skirt, 0.28), 160))
-    if spec.get("coat") and role in ("doctor", "scientist", "judge", "firefighter", "stranger"):
+    if spec.get("coat") and (role in ("doctor", "scientist", "judge", "firefighter", "stranger") or spec.get("long_coat")):
         fill_grad([(-tw, -156), (tw, -156), (tw + 12, -56), (0, -48), (-tw - 12, -56)], spec["coat"], f, tw + 10)
     torso = [(-tw * 0.6, -292), (tw * 0.6, -292), (tw * 1.02, -272), (tw * 0.94, -206), (tw * 0.9, -146), (-tw * 0.9, -146), (-tw * 0.94, -206), (-tw * 1.02, -272)]
     fill_grad(torso, torso_col, f, tw)
@@ -676,7 +676,7 @@ def _side(x, y, s, f, t, spec, role, kid, elder, fem, skin, hair, skin_c, hair_c
     cv.scale(f * s, s)
     dress = fem and spec.get("dress") and not kid or (kid and fem)
     leg_col = skin_c if dress else bottom
-    shoe = (250, 250, 252) if role in ("doctor", "nurse") else SHOES[(seed + len(role)) % len(SHOES)]
+    shoe = spec.get("shoe") or ((250, 250, 252) if role in ("doctor", "nurse") else SHOES[(seed + len(role)) % len(SHOES)])
     hip = (0, -142 if not kid else -128)
     fyc = -bob                                              # cancel the bob so the feet stay on the ground
 

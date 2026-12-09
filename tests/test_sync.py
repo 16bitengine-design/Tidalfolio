@@ -115,6 +115,36 @@ def test_every_story_that_has_not_gone_out_shows_what_it_says():
         assert audit.audit_script(t) == [], f.name
 
 
+def test_a_hat_coat_or_slippers_the_narrator_gives_someone_is_on_them_in_every_scene():
+    man = _human("shopkeeper", who="a")
+    s = {"engine": "puppet", "scenes": [
+        {"narration": "The shopkeeper pulled on his coat and tipped his hat.", "world": "toon_day_street", "things": [man], "popups": []},
+        {"narration": "He waited at the corner.", "world": "toon_day_street", "things": [copy.deepcopy(man)], "popups": []}]}
+    assert len(SY.check_script(s)) == 2                     # a coat and a hat the picture does not show
+    SY.autodirect(s)
+    assert SY.check_script(s) == []
+    for sc in s["scenes"]:                                  # and he does not take them off between cuts
+        assert {"coat", "hat"} <= set(sc["things"][0]["extras"])
+
+
+def test_clothes_taken_off_or_refused_are_not_demanded():
+    for line in ("He took off his hat and sat down.", "She never wore slippers.", "A hat lay on the bench."):
+        s = _script(line, [_human("shopkeeper")])
+        assert SY.check_script(s) == [], line
+
+
+def test_a_job_that_already_has_the_clothing_needs_nothing_added():
+    s = _script("The baker tipped his hat.", [_human("baker")])        # the baker's chef hat counts
+    assert SY.check_script(s) == []
+
+
+def test_the_puppet_can_wear_what_the_cast_gives_it():
+    from puppet import people as PE
+    spec = PE._worn(PE.ROLES["shopkeeper"], ["hat", "coat", "slippers"])
+    assert spec["hat"] and spec["coat"] and spec["shoe"]
+    assert not PE.ROLES["shopkeeper"].get("hat")                      # the role table itself is untouched
+
+
 if __name__ == "__main__":
     fns = [f for k, f in sorted(globals().items()) if k.startswith("test_")]
     for f in fns:
