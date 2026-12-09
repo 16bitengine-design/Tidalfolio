@@ -436,6 +436,21 @@ SYNC_PROPS.update({
               for s in ({"k": "rrect", "x0": x - 42, "y0": -h + 80, "x1": x + 42, "y1": 0, "r": 26, "c": c},
                         {"k": "oval", "x": x, "y": -h + 44, "rx": 36, "ry": 38, "c": "#f2c9a0" if i % 2 else "#c8946c"},
                         {"k": "line", "x0": x - 14, "y0": -h + 40, "x1": x + 14, "y1": -h + 40, "w": 9, "c": "#2a2230"})],
+    # a neighbour's own house: a different building from the one the story is in (set piece, about 580 wide, 400 tall: coordinates must stay within 400)
+    "house": [
+        {"k": "rrect", "x0": -250, "y0": -300, "x1": 250, "y1": 0, "r": 6, "c": "#9ec7e8"},
+        {"k": "poly", "pts": [[-290, -300], [0, -400], [290, -300]], "c": "#c0534f"},
+        {"k": "rrect", "x0": 140, "y0": -390, "x1": 186, "y1": -320, "r": 4, "c": "#8a5a3c"},
+        {"k": "rrect", "x0": -50, "y0": -190, "x1": 50, "y1": 0, "r": 8, "c": "#7a4a2a"},
+        {"k": "oval", "x": 30, "y": -92, "rx": 6, "ry": 6, "c": "#f4c23c"},
+        {"k": "rrect", "x0": -205, "y0": -240, "x1": -105, "y1": -140, "r": 6, "c": "#fdf3cf"},
+        {"k": "line", "x0": -155, "y0": -240, "x1": -155, "y1": -140, "w": 6, "c": "#ffffff"},
+        {"k": "line", "x0": -205, "y0": -190, "x1": -105, "y1": -190, "w": 6, "c": "#ffffff"},
+        {"k": "rrect", "x0": 105, "y0": -240, "x1": 205, "y1": -140, "r": 6, "c": "#fdf3cf"},
+        {"k": "line", "x0": 155, "y0": -240, "x1": 155, "y1": -140, "w": 6, "c": "#ffffff"},
+        {"k": "line", "x0": 105, "y0": -190, "x1": 205, "y1": -190, "w": 6, "c": "#ffffff"},
+        {"k": "rrect", "x0": -250, "y0": -20, "x1": 250, "y1": 0, "r": 4, "c": "#7d8aa8"},
+    ],
 })
 RAW.update(SYNC_PROPS)
 NAMES = tuple(RAW)

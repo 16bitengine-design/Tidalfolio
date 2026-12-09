@@ -369,6 +369,19 @@
    "things": [
     {
      "type": "prop",
+     "id": "sync_house",
+     "item": "house",
+     "x": 300.0,
+     "y": 1150.0,
+     "scale": 0.95,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ]
+    },
+    {
+     "type": "prop",
      "id": "bgs2_0",
      "item": "bg_lamp",
      "x": 560.0,

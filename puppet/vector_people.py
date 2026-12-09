@@ -119,9 +119,9 @@ def two_bone(S, Hd, l1, l2, side, ywt=0.35):
 
 def resolve_pose(action, mood, walk, talk=0.0):
     if action == "stand" and walk <= 0.3:
-        if talk > 0.05 and mood not in ("sad", "scared"):                 # someone who is speaking always gestures
+        if talk > 0.05 and mood not in ("sad", "scared"):                 # someone who is speaking keeps the hands calm and lifts one on the beat of the speech
             return "talk"
-        return {"shocked": "up", "scared": "up", "angry": "hips", "sad": "limp", "happy": "wave", "smug": "hips"}.get(mood, "stand")
+        return {"shocked": "up", "scared": "up", "angry": "hips", "sad": "limp", "smug": "hips"}.get(mood, "stand")
     return action
 
 
@@ -142,17 +142,13 @@ def hand_target(pose, sx, ax, ay, t, seed, near, head_y, gait, walk, sw):
     """where the hand wants to be for a pose, in character units; the elbow follows by itself (two_bone)"""
     if pose == "stand":
         asw = math.sin(gait + (math.pi if sx > 0 else 0.0)) * walk
-        wsx = math.tanh(2.2 * math.sin(t * 1.0 + seed * 2.3)) * (1.0 - 0.7 * walk)
+        wsx = math.tanh(2.2 * math.sin(t * 1.0 + seed * 2.3)) * (1.0 - 0.7 * walk) * (0.25 + 0.75 * min(1.0, walk * 3))
         return (ax + sx * 26 + asw * 20 + wsx * 13 + math.sin(t * 1.9 + sx + seed) * 4, ay + 128 + sw * 6 * sx - abs(asw) * 6 - abs(wsx) * 5 * (1 if sx > 0 else -0.4))
     if pose == "limp":
         return (ax + sx * 10, ay + 138)
-    if pose == "talk":
-        ph = t * 0.95 + seed * 0.37
-        k0 = math.floor(ph)
-        w = ease((ph - k0) / 0.28)
-        a = _talk_target(int(k0 - 1) % 4, sx, ax, ay, t, seed, near)
-        b = _talk_target(int(k0) % 4, sx, ax, ay, t, seed, near)
-        return (lerp(a[0], b[0], w), lerp(a[1], b[1], w))
+    if pose == "talk":                                     # hands rest; the near one lifts a little on each stressed beat, like the head nod. No wandering gestures.
+        beat = max(0.0, math.sin(t * 2.6 + seed * 1.3)) ** 8
+        return (ax + sx * 24 + (30 if sx == near else 0) * beat, ay + 120 - (34 if sx == near else 0) * beat)
     if pose == "hop":
         return (ax + sx * 48, ay - 96)
     if pose == "flap":
@@ -578,8 +574,8 @@ def _front(x, y, s, f, t, spec, role, kid, elder, fem, skin, hair, skin_c, hair_
         tgt_old = hand_target(prev_pose, sx, ax, ay, t, seed, near, hy, gait, walk, sw) if blend < 1.0 else tgt_new
         hx_, hy_ = lerp(tgt_old[0], tgt_new[0], e_), lerp(tgt_old[1], tgt_new[1], e_)
         if pose not in ("flap", "cheer", "tremble", "laugh", "hop"):               # hands are never perfectly still
-            hx_ += nz(t, seed + sx * 3, 1.3) * 4.0 + sway * 0.2
-            hy_ += nz(t, seed + sx * 5 + 1, 1.1) * 3.5 + breath * 1.2
+            hx_ += nz(t, seed + sx * 3, 1.3) * 1.2 + sway * 0.1
+            hy_ += nz(t, seed + sx * 5 + 1, 1.1) * 1.0 + breath * 1.0
         el, wr = two_bone((ax, ay), (hx_, hy_ - 12), 64, 68, sx)
         ddx, ddy = wr[0] - el[0], wr[1] - el[0 + 1]
         dn = math.hypot(ddx, ddy) or 1.0

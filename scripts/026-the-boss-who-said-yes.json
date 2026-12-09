@@ -1122,7 +1122,7 @@
   },
   {
    "narration": "Then the office worker walked in, holding a cup in each hand, and set one down in front of him.",
-   "world": "toon_day_office",
+   "world": "toon_day_street",
    "camera": {
     "x": 300,
     "y": 1100,

@@ -325,7 +325,7 @@
   },
   {
    "narration": "She burned the loaves on purpose. The crust turned dark and smoky, and her neighbour closed his eyes and sighed.",
-   "world": "toon_day_kitchen",
+   "world": "toon_day_street",
    "camera": {
     "x": 300,
     "y": 1100,
@@ -343,6 +343,19 @@
     }
    },
    "things": [
+    {
+     "type": "prop",
+     "id": "sync_house",
+     "item": "house",
+     "x": 400.0,
+     "y": 1150.0,
+     "scale": 0.95,
+     "face": 1,
+     "show": [
+      "@her",
+      null
+     ]
+    },
     {
      "type": "prop",
      "id": "sync1_burnt_loaves",
@@ -1259,7 +1272,7 @@
   },
   {
    "narration": "Word spread. By the last day a long line of hungry people stood outside her kitchen, waiting for whatever she had hidden.",
-   "world": "toon_dusk_kitchen",
+   "world": "toon_dusk_street",
    "camera": {
     "x": 300,
     "y": 1100,
@@ -2079,6 +2092,19 @@
    "things": [
     {
      "type": "prop",
+     "id": "sync_house",
+     "item": "house",
+     "x": 400.0,
+     "y": 1150.0,
+     "scale": 0.95,
+     "face": 1,
+     "show": [
+      "@Her",
+      null
+     ]
+    },
+    {
+     "type": "prop",
      "id": "bgs8_0",
      "item": "bg_flowers",
      "x": 590.0,
@@ -2394,6 +2420,19 @@
     "z": 1.5
    },
    "things": [
+    {
+     "type": "prop",
+     "id": "sync_house",
+     "item": "house",
+     "x": 400.0,
+     "y": 1150.0,
+     "scale": 0.95,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ]
+    },
     {
      "type": "prop",
      "id": "bgs9_0",
