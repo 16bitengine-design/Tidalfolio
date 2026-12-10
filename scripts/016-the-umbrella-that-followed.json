@@ -126,7 +126,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 300.0
+     "x": 300.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "charcoal",
+      "shoes": "grey",
+      "accent": "mustard",
+      "top": "lavender",
+      "hair_style": "spiky"
+     }
     },
     {
      "type": "prop",
@@ -286,7 +294,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 300.0
+     "x": 300.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "charcoal",
+      "shoes": "grey",
+      "accent": "mustard",
+      "top": "lavender",
+      "hair_style": "spiky"
+     }
     },
     {
      "type": "prop",
@@ -446,6 +462,14 @@
         470.0
        ]
       ]
+     },
+     "design": {
+      "keep_role": true,
+      "bottom": "charcoal",
+      "shoes": "grey",
+      "accent": "mustard",
+      "top": "lavender",
+      "hair_style": "spiky"
      }
     },
     {
@@ -617,6 +641,14 @@
         900.0
        ]
       ]
+     },
+     "design": {
+      "keep_role": true,
+      "bottom": "charcoal",
+      "shoes": "grey",
+      "accent": "mustard",
+      "top": "lavender",
+      "hair_style": "spiky"
      }
     },
     {
@@ -791,7 +823,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 300.0
+     "x": 300.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "charcoal",
+      "shoes": "grey",
+      "accent": "mustard",
+      "top": "lavender",
+      "hair_style": "spiky"
+     }
     },
     {
      "type": "prop",
@@ -967,7 +1007,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 300.0
+     "x": 300.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "charcoal",
+      "shoes": "grey",
+      "accent": "mustard",
+      "top": "lavender",
+      "hair_style": "spiky"
+     }
     },
     {
      "type": "prop",
@@ -1139,6 +1187,14 @@
         470.0
        ]
       ]
+     },
+     "design": {
+      "keep_role": true,
+      "bottom": "charcoal",
+      "shoes": "grey",
+      "accent": "mustard",
+      "top": "lavender",
+      "hair_style": "spiky"
      }
     },
     {
@@ -1296,7 +1352,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 470.0
+     "x": 470.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "charcoal",
+      "shoes": "grey",
+      "accent": "mustard",
+      "top": "lavender",
+      "hair_style": "spiky"
+     }
     },
     {
      "type": "prop",
@@ -1458,7 +1522,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 300.0
+     "x": 300.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "charcoal",
+      "shoes": "grey",
+      "accent": "mustard",
+      "top": "lavender",
+      "hair_style": "spiky"
+     }
     },
     {
      "type": "prop",
@@ -1623,7 +1695,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 300.0
+     "x": 300.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "charcoal",
+      "shoes": "grey",
+      "accent": "mustard",
+      "top": "lavender",
+      "hair_style": "spiky"
+     }
     },
     {
      "type": "prop",
@@ -1781,7 +1861,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 300.0
+     "x": 300.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "charcoal",
+      "shoes": "grey",
+      "accent": "mustard",
+      "top": "lavender",
+      "hair_style": "spiky"
+     }
     },
     {
      "type": "prop",
@@ -1940,7 +2028,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 300.0
+     "x": 300.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "charcoal",
+      "shoes": "grey",
+      "accent": "mustard",
+      "top": "lavender",
+      "hair_style": "spiky"
+     }
     },
     {
      "type": "prop",
@@ -2087,7 +2183,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 300.0
+     "x": 300.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "charcoal",
+      "shoes": "grey",
+      "accent": "mustard",
+      "top": "lavender",
+      "hair_style": "spiky"
+     }
     },
     {
      "type": "prop",
@@ -2247,6 +2351,14 @@
         470.0
        ]
       ]
+     },
+     "design": {
+      "keep_role": true,
+      "bottom": "charcoal",
+      "shoes": "grey",
+      "accent": "mustard",
+      "top": "lavender",
+      "hair_style": "spiky"
      }
     },
     {

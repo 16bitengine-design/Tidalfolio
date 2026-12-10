@@ -128,7 +128,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 130.0
+     "x": 130.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "denim",
+      "shoes": "brown",
+      "accent": "teal",
+      "top": "mustard",
+      "hair_style": "spiky"
+     }
     }
    ],
    "popups": [
@@ -287,7 +295,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 300.0
+     "x": 300.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "denim",
+      "shoes": "brown",
+      "accent": "teal",
+      "top": "mustard",
+      "hair_style": "spiky"
+     }
     }
    ],
    "popups": [],
@@ -435,6 +451,14 @@
         900.0
        ]
       ]
+     },
+     "design": {
+      "keep_role": true,
+      "bottom": "forest",
+      "shoes": "brown",
+      "accent": "plum",
+      "top": "sand",
+      "hair_style": "short"
      }
     },
     {
@@ -506,6 +530,14 @@
         -300.0
        ]
       ]
+     },
+     "design": {
+      "keep_role": true,
+      "bottom": "slate",
+      "shoes": "white",
+      "accent": "navy",
+      "top": "coral",
+      "hair_style": "curly"
      }
     },
     {
@@ -669,7 +701,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 300.0
+     "x": 300.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "denim",
+      "shoes": "brown",
+      "accent": "teal",
+      "top": "mustard",
+      "hair_style": "spiky"
+     }
     }
    ],
    "popups": [],
@@ -812,7 +852,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 470.0
+     "x": 470.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "slate",
+      "shoes": "white",
+      "accent": "navy",
+      "top": "coral",
+      "hair_style": "curly"
+     }
     }
    ],
    "popups": [],
@@ -949,7 +997,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 470.0
+     "x": 470.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "slate",
+      "shoes": "white",
+      "accent": "navy",
+      "top": "coral",
+      "hair_style": "curly"
+     }
     }
    ],
    "popups": [],
@@ -1086,7 +1142,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 470.0
+     "x": 470.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "slate",
+      "shoes": "white",
+      "accent": "navy",
+      "top": "coral",
+      "hair_style": "curly"
+     }
     }
    ],
    "popups": [],
@@ -1238,7 +1302,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 470.0
+     "x": 470.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "slate",
+      "shoes": "white",
+      "accent": "navy",
+      "top": "coral",
+      "hair_style": "curly"
+     }
     }
    ],
    "popups": [],
@@ -1401,7 +1473,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 300.0
+     "x": 300.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "slate",
+      "shoes": "white",
+      "accent": "navy",
+      "top": "coral",
+      "hair_style": "curly"
+     }
     }
    ],
    "popups": [],
@@ -1547,7 +1627,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 300.0
+     "x": 300.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "slate",
+      "shoes": "white",
+      "accent": "navy",
+      "top": "coral",
+      "hair_style": "curly"
+     }
     }
    ],
    "popups": [],
@@ -1706,6 +1794,14 @@
         470.0
        ]
       ]
+     },
+     "design": {
+      "keep_role": true,
+      "bottom": "denim",
+      "shoes": "brown",
+      "accent": "teal",
+      "top": "mustard",
+      "hair_style": "spiky"
      }
     }
    ],
@@ -1845,7 +1941,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 130.0
+     "x": 130.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "denim",
+      "shoes": "brown",
+      "accent": "teal",
+      "top": "mustard",
+      "hair_style": "spiky"
+     }
     },
     {
      "type": "human",
@@ -1905,7 +2009,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 300.0
+     "x": 300.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "forest",
+      "shoes": "brown",
+      "accent": "plum",
+      "top": "sand",
+      "hair_style": "short"
+     }
     }
    ],
    "popups": [],
@@ -2055,6 +2167,14 @@
         470.0
        ]
       ]
+     },
+     "design": {
+      "keep_role": true,
+      "bottom": "denim",
+      "shoes": "brown",
+      "accent": "teal",
+      "top": "mustard",
+      "hair_style": "spiky"
      }
     },
     {
@@ -2115,7 +2235,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 300.0
+     "x": 300.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "forest",
+      "shoes": "brown",
+      "accent": "plum",
+      "top": "sand",
+      "hair_style": "short"
+     }
     }
    ],
    "popups": [],
@@ -2265,6 +2393,14 @@
         470.0
        ]
       ]
+     },
+     "design": {
+      "keep_role": true,
+      "bottom": "denim",
+      "shoes": "brown",
+      "accent": "teal",
+      "top": "mustard",
+      "hair_style": "spiky"
      }
     },
     {
