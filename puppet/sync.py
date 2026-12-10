@@ -276,6 +276,8 @@ def _drawn(sc):
         if th.get("type") == "prop" and not str(th.get("id", "")).startswith("bg"):
             drawn.add(str(th.get("item")).lower())
         elif th.get("type") == "human":
+            if "_q" in str(th.get("id", "")) and str(th.get("id", "")).startswith("sync"):
+                drawn.add("queue")                                    # a line of real people
             c = th.get("carry")
             if isinstance(c, dict):
                 drawn.update(str(v).lower() for _, v in c.get("step", []) if v and v != "none")
@@ -375,8 +377,18 @@ def _direct_objects(sc, si, changes):
                 x = max(HSLOTS.values(), key=lambda v: min([abs(v - _x0(h)) for h in hs] or [999]))
                 if item == "queue":                                          # the line stands on the side away from the people, so none of it is hidden
                     x = 400.0 if min([_x0(h) for h in hs] or [300]) < 300 else 200.0
-            sc["things"].insert(0, {"type": "prop", "id": f"sync{si}_{item}", "item": item, "x": float(x), "y": float(y), "scale": scale, "face": 1, "show": [-0.1]})
-            changes.append(f"scene {si + 1}: drew the {item} the narration names")
+            if item == "queue":                                              # a line of real people, drawn like the rest of the cast, standing one behind the other
+                shown = [-0.1] if not isinstance(m, re.Match) else ["@" + _uniq(sc.get("narration", ""), m.start()), None]
+                left = x < 300
+                for qi, (qrole, qg, qage) in enumerate((("mother", "female", "adult"), ("father", "male", "adult"), ("grandfather", "male", "elder"), ("student", "female", "adult"), ("stranger", "male", "adult"))):
+                    qx = (x - 120 + qi * 62) if not left else (x + 120 - qi * 62)
+                    sc["things"].insert(0, {"type": "human", "id": f"sync{si}_q{qi}", "role": qrole, "gender": qg, "age": qage, "skin": ("tan", "light", "brown", "fair", "dark")[qi],
+                                            "hair": ("brown", "black", "grey", "red", "black")[qi], "extras": [], "x": float(qx), "y": float(y) - 14 * qi, "scale": 0.86 - 0.05 * qi,
+                                            "face": 1 if left else -1, "show": list(shown), "eye": "open", "mood": "neutral", "action": "stand", "seed": 60 + qi})
+                changes.append(f"scene {si + 1}: drew the line of people as real people")
+            else:
+                sc["things"].insert(0, {"type": "prop", "id": f"sync{si}_{item}", "item": item, "x": float(x), "y": float(y), "scale": scale, "face": 1, "show": [-0.1]})
+                changes.append(f"scene {si + 1}: drew the {item} the narration names")
             if item == "burnt_loaves":                                       # the loaves are the burnt ones on the tray, not a plain stick in a hand
                 for h in hs:
                     if h.get("carry") == "baguette" or (isinstance(h.get("carry"), dict) and any(st[1] == "baguette" for st in h["carry"].get("step", []))):
@@ -509,7 +521,7 @@ def _direct_cast(script, changes):
         male = bool(PRONOUN_M.search(text))
         female = bool(PRONOUN_F.search(text))
         for h in list(_humans(sc)):
-            if id(h) in first or h.get("id") in prev or len(_humans(sc)) < 2 or _moving(h) or h.get("run") \
+            if id(h) in first or h.get("id") in prev or str(h.get("id", "")).startswith("sync") or len(_humans(sc)) < 2 or _moving(h) or h.get("run") \
                     or h.get("carry") not in (None, "none") or h.get("go"):
                 continue                                              # named, already there, or doing the scene's work (moving, holding)
             if (h.get("gender") == "male" and male) or (h.get("gender") == "female" and female):
@@ -611,6 +623,56 @@ def _direct_neighbour(script, changes):
         changes.append(f"scene {si + 1}: the neighbour stands in front of his own house (a different building)")
 
 
+# ------------------------------------------------------------------------------------------ DRESS CODE: EVERY VIDEO WEARS SOMETHING DIFFERENT
+# one outfit palette; a story's number shifts who wears which, so neighbouring stories never repeat an outfit and nobody in a story matches anybody else
+WARDROBE = [  # (top, bottom, shoes, accent)
+    ("tomato", "navy", "brown", "mustard"), ("teal", "charcoal", "white", "coral"), ("mustard", "denim", "brown", "teal"),
+    ("plum", "khaki", "black", "cream"), ("forest", "tan", "brown", "red"), ("coral", "slate", "white", "navy"),
+    ("sky", "olive", "brown", "orange"), ("burgundy", "cream", "black", "gold"), ("lime", "indigo", "white", "pink"),
+    ("orange", "teal", "black", "white"), ("lavender", "charcoal", "grey", "mustard"), ("crimson", "denim", "white", "sky"),
+    ("turquoise", "brown", "black", "coral"), ("sand", "forest", "brown", "plum"),
+]
+UNIFORM_ROLES = ("judge", "police officer", "firefighter", "nurse", "doctor", "scientist", "chef", "baker", "waiter", "mail carrier", "taxi driver", "barber", "boss")
+HAIR_STYLES_BY = {"female": ("long", "bun", "ponytail", "curly", "braids", "short"), "male": ("short", "spiky", "curly", "afro", "short")}
+
+
+def _story_number(script):
+    import zlib
+    m = re.match(r"(\d+)", str(script.get("slug") or ""))
+    return int(m.group(1)) if m else zlib.crc32(str(script.get("title", "")).encode()) % 97
+
+
+def _direct_wardrobe(script, changes):
+    """each person without a design of their own gets a different outfit from the last story's: colours, hair style (a job's signature - the chef's hat, the judge's robe - stays)"""
+    n = _story_number(script)
+    people = {}
+    for sc in script.get("scenes", []):
+        for h in _humans(sc):
+            people.setdefault(h.get("id") or h.get("role"), h)
+    done = 0
+    for k, (pid, h0) in enumerate(sorted(people.items(), key=lambda kv: str(kv[0]))):
+        top, bottom, shoes, accent = WARDROBE[(n * 5 + k * 3) % len(WARDROBE)]
+        dz = {"keep_role": True, "bottom": bottom, "shoes": shoes, "accent": accent}
+        role = h0.get("role")
+        if role not in UNIFORM_ROLES:
+            dz["top"] = top
+        if h0.get("age") != "elder" and h0.get("gender") in HAIR_STYLES_BY and role not in UNIFORM_ROLES:
+            opts = HAIR_STYLES_BY[h0["gender"]]
+            dz["hair_style"] = opts[(n + k) % len(opts)]
+        for sc in script.get("scenes", []):
+            for h in _humans(sc):
+                if (h.get("id") or h.get("role")) != pid:
+                    continue
+                cur = h.get("design")
+                if cur and not cur.get("keep_role"):
+                    continue                                  # the writer designed this person: leave it
+                if cur != dz:
+                    h["design"] = dict(dz)
+                    done += 1
+    if done:
+        changes.append(f"dress code: {done} outfit(s) varied for story {n}")
+
+
 # ------------------------------------------------------------------------------------------ the two entry points
 # ------------------------------------------------------------------------------------------ CLOTHES
 # a hat, a coat or slippers the narration puts on someone must be on them, in every scene that person is in (a man does not change hats between cuts)
@@ -695,6 +757,7 @@ def autodirect(script):
         _direct_timing(sc, si, changes)
     _direct_cast(script, changes)
     _direct_neighbour(script, changes)
+    _direct_wardrobe(script, changes)
     _direct_clothes(script, changes)
     _direct_variety([sc for sc in script.get("scenes", []) if isinstance(sc.get("things"), list)], changes, script.get("props"))
     return changes

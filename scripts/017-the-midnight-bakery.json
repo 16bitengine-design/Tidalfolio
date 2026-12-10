@@ -117,7 +117,13 @@
       ]
      },
      "y": 1240.0,
-     "x": 300.0
+     "x": 300.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "charcoal",
+      "shoes": "white",
+      "accent": "coral"
+     }
     }
    ],
    "popups": [
@@ -280,7 +286,13 @@
       ]
      },
      "y": 1240.0,
-     "x": 470.0
+     "x": 470.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "charcoal",
+      "shoes": "white",
+      "accent": "coral"
+     }
     }
    ],
    "popups": [],
@@ -440,6 +452,12 @@
         470.0
        ]
       ]
+     },
+     "design": {
+      "keep_role": true,
+      "bottom": "tan",
+      "shoes": "brown",
+      "accent": "red"
      }
     }
    ],
@@ -608,6 +626,14 @@
         470.0
        ]
       ]
+     },
+     "design": {
+      "keep_role": true,
+      "bottom": "cream",
+      "shoes": "black",
+      "accent": "gold",
+      "top": "burgundy",
+      "hair_style": "bun"
      }
     }
    ],
@@ -768,7 +794,13 @@
       ]
      },
      "y": 1240.0,
-     "x": 130.0
+     "x": 130.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "tan",
+      "shoes": "brown",
+      "accent": "red"
+     }
     },
     {
      "type": "human",
@@ -850,7 +882,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 300.0
+     "x": 300.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "cream",
+      "shoes": "black",
+      "accent": "gold",
+      "top": "burgundy",
+      "hair_style": "bun"
+     }
     },
     {
      "type": "human",
@@ -912,7 +952,13 @@
       ]
      },
      "y": 1240.0,
-     "x": 470.0
+     "x": 470.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "charcoal",
+      "shoes": "white",
+      "accent": "coral"
+     }
     }
    ],
    "popups": [],
@@ -1060,7 +1106,13 @@
       ]
      },
      "y": 1240.0,
-     "x": 130.0
+     "x": 130.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "tan",
+      "shoes": "brown",
+      "accent": "red"
+     }
     },
     {
      "type": "human",
@@ -1133,7 +1185,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 470.0
+     "x": 470.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "cream",
+      "shoes": "black",
+      "accent": "gold",
+      "top": "burgundy",
+      "hair_style": "bun"
+     }
     }
    ],
    "popups": [],
@@ -1272,7 +1332,13 @@
       ]
      },
      "y": 1240.0,
-     "x": 130.0
+     "x": 130.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "tan",
+      "shoes": "brown",
+      "accent": "red"
+     }
     },
     {
      "type": "human",
@@ -1343,7 +1409,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 470.0
+     "x": 470.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "cream",
+      "shoes": "black",
+      "accent": "gold",
+      "top": "burgundy",
+      "hair_style": "bun"
+     }
     }
    ],
    "popups": [],
@@ -1494,7 +1568,13 @@
       ]
      },
      "y": 1240.0,
-     "x": 300.0
+     "x": 300.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "charcoal",
+      "shoes": "white",
+      "accent": "coral"
+     }
     }
    ],
    "popups": [],
@@ -1642,7 +1722,13 @@
       ]
      },
      "y": 1240.0,
-     "x": 300.0
+     "x": 300.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "charcoal",
+      "shoes": "white",
+      "accent": "coral"
+     }
     }
    ],
    "popups": [],
@@ -1778,7 +1864,13 @@
       ]
      },
      "y": 1240.0,
-     "x": 300.0
+     "x": 300.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "tan",
+      "shoes": "brown",
+      "accent": "red"
+     }
     }
    ],
    "popups": [],
@@ -1930,6 +2022,12 @@
         900.0
        ]
       ]
+     },
+     "design": {
+      "keep_role": true,
+      "bottom": "tan",
+      "shoes": "brown",
+      "accent": "red"
      }
     },
     {
@@ -2003,6 +2101,14 @@
         900.0
        ]
       ]
+     },
+     "design": {
+      "keep_role": true,
+      "bottom": "cream",
+      "shoes": "black",
+      "accent": "gold",
+      "top": "burgundy",
+      "hair_style": "bun"
      }
     },
     {
@@ -2168,7 +2274,13 @@
       ]
      },
      "y": 1240.0,
-     "x": 130.0
+     "x": 130.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "charcoal",
+      "shoes": "white",
+      "accent": "coral"
+     }
     },
     {
      "type": "human",
@@ -2242,7 +2354,13 @@
       ]
      },
      "y": 1240.0,
-     "x": 300.0
+     "x": 300.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "tan",
+      "shoes": "brown",
+      "accent": "red"
+     }
     },
     {
      "type": "human",
@@ -2316,7 +2434,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 470.0
+     "x": 470.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "cream",
+      "shoes": "black",
+      "accent": "gold",
+      "top": "burgundy",
+      "hair_style": "bun"
+     }
     }
    ],
    "popups": [],
@@ -2453,7 +2579,13 @@
       ]
      },
      "y": 1240.0,
-     "x": 300.0
+     "x": 300.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "charcoal",
+      "shoes": "white",
+      "accent": "coral"
+     }
     },
     {
      "type": "human",
@@ -2526,7 +2658,13 @@
       ]
      },
      "y": 1240.0,
-     "x": 130.0
+     "x": 130.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "tan",
+      "shoes": "brown",
+      "accent": "red"
+     }
     },
     {
      "type": "human",
@@ -2588,7 +2726,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 470.0
+     "x": 470.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "cream",
+      "shoes": "black",
+      "accent": "gold",
+      "top": "burgundy",
+      "hair_style": "bun"
+     }
     }
    ],
    "popups": [],
@@ -2725,7 +2871,13 @@
       ]
      },
      "y": 1240.0,
-     "x": 130.0
+     "x": 130.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "tan",
+      "shoes": "brown",
+      "accent": "red"
+     }
     },
     {
      "type": "human",
@@ -2787,7 +2939,13 @@
       ]
      },
      "y": 1240.0,
-     "x": 300.0
+     "x": 300.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "charcoal",
+      "shoes": "white",
+      "accent": "coral"
+     }
     },
     {
      "type": "human",
@@ -2849,7 +3007,15 @@
       ]
      },
      "y": 1240.0,
-     "x": 470.0
+     "x": 470.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "cream",
+      "shoes": "black",
+      "accent": "gold",
+      "top": "burgundy",
+      "hair_style": "bun"
+     }
     }
    ],
    "popups": [],

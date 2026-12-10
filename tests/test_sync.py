@@ -183,8 +183,22 @@ def test_burnt_loaves_and_a_line_of_people_are_drawn_as_themselves():
     s = _script("She burned the loaves on purpose. By noon a long line of hungry people waited outside.", [_human("baker")])
     SY.autodirect(s)
     items = {t.get("item") for t in s["scenes"][0]["things"] if t.get("type") == "prop"}
-    assert {"burnt_loaves", "queue"} <= items
+    assert "burnt_loaves" in items and "queue" not in items                          # the line is real people, not a prop of shapes
+    line = [t for t in s["scenes"][0]["things"] if t.get("type") == "human" and "_q" in t.get("id", "")]
+    assert len(line) >= 4 and len({t["role"] for t in line}) >= 3
     assert SY.check_script(s) == []
+
+
+def test_every_story_gets_its_own_dress_code():
+    mk = lambda: _script("The baker met a neighbour.", [dict(_human("baker"), id="baker"), dict(_human("neighbour"), id="neighbour")])
+    a, b = mk(), mk()
+    a["slug"], b["slug"] = "040-x", "041-y"
+    SY.autodirect(a); SY.autodirect(b)
+    fit = lambda s: [(t["role"], json.dumps(t["design"], sort_keys=True)) for t in s["scenes"][0]["things"] if t.get("type") == "human"]
+    assert fit(a) != fit(b)                                                           # neighbouring stories never dress alike
+    designs = [t["design"] for t in a["scenes"][0]["things"] if t.get("type") == "human"]
+    assert designs[0]["top"] if "top" in designs[0] else True
+    assert designs[0] != designs[1]                                                   # nor do two people in one story
 
 
 def test_captions_show_about_three_words_at_a_time():

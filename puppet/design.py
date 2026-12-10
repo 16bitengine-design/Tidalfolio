@@ -51,6 +51,8 @@ def sanitize_design(d):
     if not isinstance(d, dict):
         return {}
     out = {}
+    if d.get("keep_role"):                                   # recolour the job's own outfit (its hat, apron, tool stay) instead of replacing it
+        out["keep_role"] = True
     if d.get("build") in BUILDS:
         out["build"] = d["build"]
     if d.get("height") is not None:
@@ -89,7 +91,11 @@ def build_spec(role_spec, design):
     """the outfit of a person: the base role's outfit with the writer's design laid over it"""
     dz = design or {}
     # a designed character starts from a plain outfit, so nothing of a base role (its cap, coat, tool) leaks into the design
-    spec = dict(top=role_spec["top"], bottom=role_spec["bottom"], tool=None) if dz else dict(role_spec)
+    spec = dict(top=role_spec["top"], bottom=role_spec["bottom"], tool=None) if (dz and not dz.get("keep_role")) else dict(role_spec)
+    if dz.get("keep_role") and dz.get("accent"):
+        for k in ("apron", "cardigan", "vest", "bib", "tie"):
+            if isinstance(spec.get(k), tuple):
+                spec[k] = dz["accent"]
     if dz.get("top"):
         spec["top"] = dz["top"]
     if dz.get("bottom"):
