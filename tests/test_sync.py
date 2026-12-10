@@ -240,3 +240,14 @@ def test_people_outside_are_on_the_street_and_the_neighbour_has_his_own_house():
 def test_a_hopping_person_can_still_get_a_label():
     scr = _script("The judge laughed. Then the neighbour hopped for joy.", [dict(_human("judge"), id="judge"), dict(_human("neighbour"), id="neighbour", y={"base": 1240.0, "sin": {"amp": -50, "rate": 9}})])
     SY.autodirect(scr)                                                                 # used to crash: the label read y as a number
+
+
+def test_every_colour_in_the_wardrobe_and_the_lead_cast_is_one_the_designer_knows():
+    from puppet import design as DZ, cast as CA
+    for row in SY.WARDROBE:
+        assert all(c in DZ.NAMES for c in row), row
+    for name, st in CA.STARS.items():
+        assert DZ.sanitize_design(st["design"]) == DZ.sanitize_design(DZ.sanitize_design(st["design"])), name
+        for k in ("top", "bottom", "shoes", "accent", "hat_color"):
+            assert st["design"].get(k) is None or st["design"][k] in DZ.NAMES, (name, k)
+    assert [n for n in CA.STARS] == list(CA.NAMES) and len(CA.NAMES) == 5

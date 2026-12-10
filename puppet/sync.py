@@ -65,6 +65,8 @@ def _is_role(h, role):
         return h.get("age") == "elder" and h.get("gender") == "male" or h.get("role") == "grandfather"
     if role == "~elder_f":
         return h.get("age") == "elder" and h.get("gender") == "female" or h.get("role") == "grandmother"
+    if str(role).startswith("star:"):
+        return str(h.get("name", "")).lower() == role[5:]
     return h.get("role") == role
 
 
@@ -97,6 +99,9 @@ for _r in PE.ROLES:
 for _a, _r in {"grandma": "grandmother", "granny": "grandmother", "grandpa": "grandfather", "mum": "mother", "mom": "mother", "dad": "father", "mailman": "mail carrier",
                "postman": "mail carrier", "old man": "~elder_m", "old woman": "~elder_f", "neighbor": "neighbour", "seller": "shopkeeper", "vendor": "shopkeeper"}.items():
     ROLE_WORDS[_a] = _r
+from .cast import NAMES as STAR_NAMES
+for _n in STAR_NAMES:                                                    # the lead players answer to their names ("Mara laughed")
+    ROLE_WORDS[_n.lower()] = "star:" + _n.lower()
 _ROLE_RE = re.compile(r"\b(" + "|".join(sorted((re.escape(w) for w in ROLE_WORDS), key=len, reverse=True)) + r")(s?)\b", re.I)
 _POSSESSIVE_BEFORE = re.compile(r"\b(his|her|their|its|my|our|your|whose)\s+(old\s+)?$", re.I)
 
@@ -550,7 +555,7 @@ def _direct_cast(script, changes):
                 h["show"] = ["@" + _uniq(nar, start), None]
                 changes.append(f"scene {si + 1}: the {h.get('role')} comes in on the word that names them")
             key = _identity(h)
-            label = ("THE " + word[id(h)]).upper()
+            label = word[id(h)].upper() if h.get("name") else ("THE " + word[id(h)]).upper()
             if key not in seen and not any(p.get("text") == label for p in sc.get("popups", [])):
                 s_ = float(h.get("scale", 1.0) or 1.0)
                 above = 450 * s_ * (0.72 if h.get("age") == "child" else 1.0)
@@ -633,12 +638,12 @@ def _direct_neighbour(script, changes):
 
 # ------------------------------------------------------------------------------------------ DRESS CODE: EVERY VIDEO WEARS SOMETHING DIFFERENT
 # one outfit palette; a story's number shifts who wears which, so neighbouring stories never repeat an outfit and nobody in a story matches anybody else
-WARDROBE = [  # (top, bottom, shoes, accent)
-    ("tomato", "navy", "brown", "mustard"), ("teal", "charcoal", "white", "coral"), ("mustard", "denim", "brown", "teal"),
-    ("plum", "khaki", "black", "cream"), ("forest", "tan", "brown", "red"), ("coral", "slate", "white", "navy"),
-    ("sky", "olive", "brown", "orange"), ("burgundy", "cream", "black", "gold"), ("lime", "indigo", "white", "pink"),
-    ("orange", "teal", "black", "white"), ("lavender", "charcoal", "grey", "mustard"), ("crimson", "denim", "white", "sky"),
-    ("turquoise", "brown", "black", "coral"), ("sand", "forest", "brown", "plum"),
+WARDROBE = [  # (top, bottom, shoes, accent): only colour names the designer knows (design.NAMES)
+    ("red", "navy", "brown", "mustard"), ("teal", "charcoal", "white", "coral"), ("mustard", "blue", "brown", "teal"),
+    ("purple", "khaki", "black", "cream"), ("green", "tan", "brown", "red"), ("coral", "grey", "white", "navy"),
+    ("sky", "olive", "brown", "orange"), ("maroon", "cream", "black", "gold"), ("mint", "violet", "white", "pink"),
+    ("orange", "teal", "black", "white"), ("lavender", "charcoal", "grey", "mustard"), ("crimson", "blue", "white", "sky"),
+    ("turquoise", "brown", "black", "coral"), ("beige", "green", "brown", "purple"),
 ]
 UNIFORM_ROLES = ("judge", "police officer", "firefighter", "nurse", "doctor", "scientist", "chef", "baker", "waiter", "mail carrier", "taxi driver", "barber", "boss")
 HAIR_STYLES_BY = {"female": ("long", "bun", "ponytail", "curly", "braids", "short"), "male": ("short", "spiky", "curly", "afro", "short")}

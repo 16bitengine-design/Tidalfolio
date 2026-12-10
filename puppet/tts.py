@@ -66,14 +66,39 @@ def channel_style():
     return _style
 
 
-def radio_finish(audio):
+# The narrator changes how he tells a story to stir a different feeling in the listener. One profile per genre; the pace is still ONE speed
+# for the whole story (the profile fixes it), only the colour of the voice, the pitch, the warmth and the breathing space change.
+PROFILES = {
+    "fiction":   dict(blend=CHANNEL_BLEND, speed=0.82, pitch=-0.5, bass=3.0, presence=2.5, sent_gap=0.50, short_gap=0.70, clause_gap=0.14),   # the channel's own voice
+    "comic":     dict(blend=(("bm_lewis", 0.4), ("am_michael", 0.4), ("am_puck", 0.2)), speed=0.90, pitch=0.3, bass=2.0, presence=3.5, sent_gap=0.38, short_gap=0.50, clause_gap=0.10),
+    "fairytale": dict(blend=(("bm_fable", 0.6), ("bm_george", 0.4)), speed=0.76, pitch=-0.2, bass=2.5, presence=1.5, sent_gap=0.65, short_gap=0.90, clause_gap=0.20),
+    "drama":     dict(blend=(("bm_daniel", 0.5), ("bm_lewis", 0.5)), speed=0.78, pitch=-1.4, bass=4.5, presence=2.0, sent_gap=0.60, short_gap=0.95, clause_gap=0.18),
+}
+GENRES = tuple(PROFILES)
+_styles = {}
+
+
+def profile(name):
+    return PROFILES.get(name) or PROFILES["fiction"]
+
+
+def profile_style(name):
+    if name not in _styles:
+        k = _kokoro()
+        bl = profile(name)["blend"]
+        _styles[name] = sum(w * k.get_voice_style(v) for v, w in bl) / sum(w for _, w in bl)
+    return _styles[name]
+
+
+def radio_finish(audio, pitch=None, bass=None, presence=None):
     """Lower the pitch a little, add low-end warmth and presence, and level it gently (ffmpeg). The length stays the same, so the
     sentence timings measured by speak() stay valid. If ffmpeg is missing the plain audio is returned."""
     try:
         import soundfile as sf
-        r = 2 ** (PITCH_SEMITONES / 12)
+        pitch, bass, presence = PITCH_SEMITONES if pitch is None else pitch, BASS_DB if bass is None else bass, PRESENCE_DB if presence is None else presence
+        r = 2 ** (pitch / 12)
         af = (f"asetrate={int(SR * r)},aresample={SR},atempo={1 / r:.4f},"
-              f"equalizer=f=110:t=h:w=100:g={BASS_DB},equalizer=f=3200:t=q:w=1.2:g={PRESENCE_DB},"
+              f"equalizer=f=110:t=h:w=100:g={bass},equalizer=f=3200:t=q:w=1.2:g={presence},"
               "acompressor=threshold=-20dB:ratio=3:attack=15:release=180:makeup=4,alimiter=limit=0.9:level=disabled")
         with tempfile.TemporaryDirectory() as d:
             src, dst = os.path.join(d, "in.wav"), os.path.join(d, "out.wav")
@@ -134,10 +159,13 @@ def clauses(snt, max_words=11):
     return out
 
 
-def _say(text, voice, dry):
+def _say(text, voice, dry, prof=None):
     words = len(text.split())
     if dry:
-        return np.zeros(int(words / 2.2 * SR), dtype="float32")
+        return np.zeros(int(words / 2.2 * SR / (profile(prof)["speed"] / SPEED if prof else 1.0)), dtype="float32")
+    if prof and voice in LEGACY_NAMES:
+        a, _ = _kokoro().create(text, voice=profile_style(prof), speed=profile(prof)["speed"], lang="en-gb")
+        return a
     if voice in LEGACY_NAMES:
         a, _ = _kokoro().create(text, voice=channel_style(), speed=SPEED, lang="en-gb")
         return a
@@ -148,28 +176,29 @@ def _say(text, voice, dry):
 LAST_DETAIL = []          # set by speak(): for every sentence, its clauses as (chars_from, chars_to, start_s, duration_s) in the spoken text
 
 
-def speak(text, voice=CHANNEL_VOICE, dry=False):
+def speak(text, voice=CHANNEL_VOICE, dry=False, prof=None):
     """returns (audio float32 @24 kHz, marks) where marks = [(start_s, duration_s)] per sentence.
     tts.LAST_DETAIL then holds the clause timings, so words can be placed in time much more exactly than by sentence."""
     sents = split_sents(text)
     if not sents:
         raise SystemExit(f"Narration has no full sentence (end each with . ? or !): {text!r}")
+    pr = profile(prof) if prof else dict(sent_gap=SENT_GAP, short_gap=SHORT_GAP, clause_gap=CLAUSE_GAP)
     parts, t, marks, detail = [], 0.0, [], []
     for snt in sents:
         pieces, cl, tc, pos = [], [], t, 0
         spoken = speakable(snt)
         for k, c in enumerate(clauses(spoken)):
             if k:
-                pieces.append(np.zeros(int(CLAUSE_GAP * SR), dtype="float32"))
-                tc += CLAUSE_GAP
-            a_ = _say(c, voice, dry)
+                pieces.append(np.zeros(int(pr["clause_gap"] * SR), dtype="float32"))
+                tc += pr["clause_gap"]
+            a_ = _say(c, voice, dry, prof)
             pieces.append(a_)
             c0 = spoken.find(c, pos)
             pos = c0 + len(c)
             cl.append((c0, pos, round(tc, 3), round(len(a_) / SR, 3)))
             tc += len(a_) / SR
         a = np.concatenate(pieces)
-        gap = SHORT_GAP if len(snt.split()) <= 3 else SENT_GAP
+        gap = pr["short_gap"] if len(snt.split()) <= 3 else pr["sent_gap"]
         marks.append((round(t, 3), round(len(a) / SR, 3)))
         detail.append({"len": len(spoken), "clauses": cl})
         parts += [a, np.zeros(int(gap * SR), dtype=a.dtype)]
@@ -177,7 +206,7 @@ def speak(text, voice=CHANNEL_VOICE, dry=False):
     LAST_DETAIL[:] = detail
     audio = np.concatenate(parts[:-1])
     if not dry and voice in LEGACY_NAMES:
-        audio = radio_finish(audio)
+        audio = radio_finish(audio, *(((profile(prof)["pitch"], profile(prof)["bass"], profile(prof)["presence"])) if prof else ()))
     return audio, marks
 
 
