@@ -1,0 +1,3498 @@
+{
+ "engine": "puppet",
+ "look": "vector",
+ "cast_species": [
+  "human"
+ ],
+ "cast_roles": [
+  "tourist",
+  "fisherman",
+  "baker",
+  "taxi driver"
+ ],
+ "cast_lead": {
+  "role": "tourist",
+  "gender": "female"
+ },
+ "slug": "039-the-tourist-who-lost-her-map",
+ "title": "The Tourist Who Lost Her Map",
+ "short_title": "The Tourist Who Lost Her Map",
+ "series_part": {
+  "story": "The Tourist Who Lost Her Map",
+  "part": 1,
+  "of": 1
+ },
+ "thumbnail_scene": 6,
+ "thumbnail_hook": "LOST AND FOUND",
+ "voice": {
+  "kokoro": "tidal"
+ },
+ "theme": "nursery",
+ "story": {
+  "lesson": "The detour is often the destination.",
+  "cause": "believed"
+ },
+ "uncommon_word": {
+  "word": "serene",
+  "meaning": "calm, bright and untroubled"
+ },
+ "props": {},
+ "scenes": [
+  {
+   "narration": "A tourist arrived in a small seaside town with one plan. She would see the famous view from the top of the hill, and then go home.",
+   "world": "toon_dawn_street",
+   "camera": {
+    "x": 300,
+    "y": 1100,
+    "z": {
+     "kf": [
+      [
+       0,
+       1.5
+      ],
+      [
+       "@end",
+       1.7999999999999998
+      ]
+     ]
+    }
+   },
+   "things": [
+    {
+     "type": "prop",
+     "id": "bgs0_0",
+     "item": "bg_lamp",
+     "x": 330.0,
+     "y": 1150.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs0_1",
+     "item": "bg_tree",
+     "x": 560.0,
+     "y": 1168.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs0_2",
+     "item": "bg_flowers",
+     "x": 120.0,
+     "y": 1195.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "human",
+     "id": "bg0_0",
+     "scale": 0.52,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "girl",
+     "gender": "female",
+     "age": "child",
+     "skin": "light",
+     "hair": "brown",
+     "extras": [],
+     "eye": "open",
+     "brow": [
+      0,
+      0
+     ],
+     "mood": "neutral",
+     "action": "stand",
+     "seed": 5,
+     "carry": "none",
+     "bounce": {
+      "sin": {
+       "amp": 1.5,
+       "rate": 2.5,
+       "phase": 1.0
+      }
+     },
+     "t_offset": 1.85,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        1.8,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        3.3000000000000003,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1170.0,
+     "x": {
+      "kf": [
+       [
+        0,
+        600.0
+       ],
+       [
+        "@end",
+        490.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "human",
+     "id": "bg0_1",
+     "scale": 0.52,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "office worker",
+     "gender": "male",
+     "age": "adult",
+     "skin": "fair",
+     "hair": "black",
+     "extras": [],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "stand",
+     "seed": 27,
+     "carry": "none",
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 0.5
+      }
+     },
+     "t_offset": 3.7,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        3.2,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        4.1000000000000005,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1170.0,
+     "x": 300.0
+    },
+    {
+     "type": "prop",
+     "id": "bgthing0",
+     "item": "bg_bus",
+     "face": 1,
+     "show": [
+      -0.1
+     ],
+     "scale": 0.62,
+     "y": 1140.0,
+     "x": {
+      "kf": [
+       [
+        0,
+        -260.0
+       ],
+       [
+        "@end",
+        920.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "human",
+     "id": "tourist",
+     "scale": 1.0,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "tourist",
+     "gender": "female",
+     "age": "adult",
+     "skin": "fair",
+     "hair": "red",
+     "extras": [
+      "glasses"
+     ],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "point",
+     "seed": 48,
+     "carry": "map",
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 0.0
+      }
+     },
+     "t_offset": 5.18,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        3.8999999999999995,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        4.8,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": {
+      "kf": [
+       [
+        "@A",
+        130.0
+       ],
+       [
+        "@end-1.0",
+        470.0
+       ]
+      ]
+     },
+     "design": {
+      "keep_role": true,
+      "bottom": "indigo",
+      "shoes": "white",
+      "accent": "pink",
+      "top": "lime",
+      "hair_style": "long"
+     }
+    }
+   ],
+   "popups": [
+    {
+     "text": "TO THE VIEW!",
+     "at": "@famous view",
+     "dur": 2.2,
+     "x": 130,
+     "y": 760,
+     "size": 52,
+     "shape": "bubble"
+    },
+    {
+     "text": "THE TOURIST",
+     "at": "@tourist",
+     "dur": 2.0,
+     "size": 38,
+     "x": 130,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
+   "music": {
+    "pad": 0.55,
+    "prog": [
+     [
+      48,
+      55,
+      60,
+      64
+     ],
+     [
+      53,
+      57,
+      60,
+      65
+     ],
+     [
+      55,
+      59,
+      62,
+      67
+     ],
+     [
+      48,
+      55,
+      60,
+      64
+     ]
+    ],
+    "pluck": {
+     "step": 0.45,
+     "notes": [
+      0,
+      2,
+      1,
+      3,
+      2,
+      4,
+      3,
+      1
+     ],
+     "vol": 0.85,
+     "scale": [
+      72,
+      74,
+      76,
+      79,
+      81,
+      84,
+      86
+     ],
+     "len": 0.9
+    }
+   },
+   "tone": "playful"
+  },
+  {
+   "narration": "But as she stood on the edge of the pond, a gust of wind took her map, and dropped it with a splash.",
+   "world": "toon_day_park",
+   "camera": {
+    "x": 300,
+    "y": 1100,
+    "z": {
+     "kf": [
+      [
+       0,
+       1.5
+      ],
+      [
+       "@end",
+       1.7999999999999998
+      ]
+     ]
+    }
+   },
+   "things": [
+    {
+     "type": "prop",
+     "id": "bgs1_0",
+     "item": "bg_pine",
+     "x": 40.0,
+     "y": 1150.0,
+     "scale": 0.8075,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs1_1",
+     "item": "bg_bush",
+     "x": 200.0,
+     "y": 1195.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs1_2",
+     "item": "bg_pine_dark",
+     "x": 600.0,
+     "y": 1186.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs1_3",
+     "item": "bg_flowers",
+     "x": 470.0,
+     "y": 1195.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs1_4",
+     "item": "bg_fence",
+     "x": 340.0,
+     "y": 1195.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "human",
+     "id": "bg1_0",
+     "scale": 0.52,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "grandmother",
+     "gender": "female",
+     "age": "elder",
+     "skin": "brown",
+     "hair": "brown",
+     "extras": [],
+     "eye": "open",
+     "brow": [
+      0,
+      0
+     ],
+     "mood": "neutral",
+     "action": "stand",
+     "seed": 10,
+     "carry": "none",
+     "bounce": {
+      "sin": {
+       "amp": 1.5,
+       "rate": 2.5,
+       "phase": 1.5
+      }
+     },
+     "t_offset": 3.7,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        1.8,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        3.0,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1170.0,
+     "x": {
+      "kf": [
+       [
+        0,
+        600.0
+       ],
+       [
+        "@end",
+        490.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "human",
+     "id": "bg1_1",
+     "scale": 0.52,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "boy",
+     "gender": "male",
+     "age": "child",
+     "skin": "dark",
+     "hair": "black",
+     "extras": [],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "stand",
+     "seed": 44,
+     "carry": "none",
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 1.0
+      }
+     },
+     "t_offset": 3.7,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        4.6,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        6.1,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1170.0,
+     "x": 300.0
+    },
+    {
+     "type": "prop",
+     "id": "bgthing1",
+     "item": "bg_bird",
+     "face": -1,
+     "show": [
+      -0.1
+     ],
+     "scale": 1.15,
+     "y": 1240.0,
+     "float": 630.0,
+     "bob": [
+      7,
+      10.0
+     ],
+     "x": {
+      "kf": [
+       [
+        0,
+        700.0
+       ],
+       [
+        "@end",
+        -80.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "prop",
+     "id": "prop0",
+     "item": "pond",
+     "x": 470.0,
+     "y": 1240.0,
+     "scale": 1.0,
+     "face": 1,
+     "show": [
+      "@the pond,",
+      null
+     ]
+    },
+    {
+     "type": "human",
+     "id": "tourist",
+     "scale": 1.0,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "tourist",
+     "gender": "female",
+     "age": "adult",
+     "skin": "fair",
+     "hair": "red",
+     "extras": [
+      "glasses"
+     ],
+     "eye": "wide",
+     "brow": [
+      -8,
+      -8
+     ],
+     "mood": "shocked",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@took",
+        "reach"
+       ]
+      ]
+     },
+     "seed": 48,
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@her",
+        "map"
+       ]
+      ]
+     },
+     "bounce": {
+      "sin": {
+       "amp": 3,
+       "rate": 26,
+       "phase": 0.0
+      }
+     },
+     "t_offset": 5.18,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        3.8999999999999995,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        4.8,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 130.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "indigo",
+      "shoes": "white",
+      "accent": "pink",
+      "top": "lime",
+      "hair_style": "long"
+     }
+    }
+   ],
+   "popups": [
+    {
+     "text": "MY MAP!",
+     "at": "@gust of wind",
+     "dur": 2.2,
+     "x": 170,
+     "y": 760,
+     "size": 64,
+     "shape": "burst",
+     "shake": 6
+    }
+   ],
+   "music": {
+    "pad": 0.75,
+    "prog": [
+     [
+      38,
+      45,
+      50,
+      53
+     ],
+     [
+      38,
+      45,
+      50,
+      52
+     ],
+     [
+      37,
+      44,
+      49,
+      52
+     ],
+     [
+      38,
+      45,
+      50,
+      53
+     ]
+    ],
+    "drone": {
+     "from": 0.5,
+     "peak": 0.34
+    },
+    "pluck": {
+     "step": 0.42,
+     "notes": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      2
+     ],
+     "vol": 0.8,
+     "scale": [
+      45,
+      46,
+      48,
+      51,
+      52
+     ],
+     "len": 0.7
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "A fisherman said, \"The hill is that way,\" and he pointed left. Then he went back to his rod, and caught nothing at all.",
+   "world": "toon_day_park",
+   "camera": {
+    "x": {
+     "lin": [
+      [
+       0,
+       250
+      ],
+      [
+       "@end",
+       350
+      ]
+     ]
+    },
+    "y": 1100,
+    "z": 1.5
+   },
+   "things": [
+    {
+     "type": "prop",
+     "id": "bgs2_0",
+     "item": "bg_tree_gold",
+     "x": 40.0,
+     "y": 1150.0,
+     "scale": 0.8075,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs2_1",
+     "item": "bg_bush",
+     "x": 200.0,
+     "y": 1195.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs2_2",
+     "item": "bg_tree",
+     "x": 600.0,
+     "y": 1186.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs2_3",
+     "item": "bg_flowers",
+     "x": 470.0,
+     "y": 1195.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs2_4",
+     "item": "bg_fence",
+     "x": 340.0,
+     "y": 1195.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "human",
+     "id": "bg2_0",
+     "scale": 0.52,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "gardener",
+     "gender": "male",
+     "age": "adult",
+     "skin": "fair",
+     "hair": "black",
+     "extras": [],
+     "eye": "open",
+     "brow": [
+      0,
+      0
+     ],
+     "mood": "neutral",
+     "action": "stand",
+     "seed": 47,
+     "carry": "none",
+     "bounce": {
+      "sin": {
+       "amp": 1.5,
+       "rate": 2.5,
+       "phase": 1.0
+      }
+     },
+     "t_offset": 4.81,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        3.2,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        4.7,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1170.0,
+     "x": {
+      "kf": [
+       [
+        0,
+        300.0
+       ],
+       [
+        "@end",
+        190.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "prop",
+     "id": "bgthing2",
+     "item": "bg_dog",
+     "face": 1,
+     "show": [
+      -0.1
+     ],
+     "scale": 0.62,
+     "y": 1190.0,
+     "bob": [
+      3,
+      7.0
+     ],
+     "x": {
+      "kf": [
+       [
+        0,
+        40.0
+       ],
+       [
+        "@end",
+        230.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "human",
+     "id": "fisherman",
+     "scale": 1.0,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "fisherman",
+     "gender": "male",
+     "age": "elder",
+     "skin": "tan",
+     "hair": "white",
+     "extras": [
+      "mustache"
+     ],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "point",
+     "seed": 45,
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 2.5
+      }
+     },
+     "t_offset": 4.07,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        1.8,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        2.7,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": {
+      "kf": [
+       [
+        "@Then",
+        470.0
+       ],
+       [
+        "@end-1.0",
+        130.0
+       ]
+      ]
+     },
+     "carry": {
+      "step": [
+       [
+        0,
+        null
+       ],
+       [
+        "@Then",
+        "fishing_rod"
+       ]
+      ]
+     },
+     "design": {
+      "keep_role": true,
+      "bottom": "denim",
+      "shoes": "brown",
+      "accent": "teal",
+      "top": "mustard"
+     }
+    },
+    {
+     "type": "human",
+     "id": "tourist",
+     "scale": 1.0,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "tourist",
+     "gender": "female",
+     "age": "adult",
+     "skin": "fair",
+     "hair": "red",
+     "extras": [
+      "glasses"
+     ],
+     "eye": "open",
+     "brow": [
+      0,
+      0
+     ],
+     "mood": "neutral",
+     "action": "stand",
+     "seed": 48,
+     "bounce": {
+      "sin": {
+       "amp": 1.5,
+       "rate": 2.5,
+       "phase": 0.0
+      }
+     },
+     "t_offset": 5.18,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        3.8999999999999995,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        4.8,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 130.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "indigo",
+      "shoes": "white",
+      "accent": "pink",
+      "top": "lime",
+      "hair_style": "long"
+     }
+    }
+   ],
+   "popups": [
+    {
+     "text": "THE FISHERMAN",
+     "at": "@fisherman",
+     "dur": 2.0,
+     "size": 38,
+     "x": 470,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
+   "music": {
+    "pad": 0.55,
+    "prog": [
+     [
+      48,
+      55,
+      60,
+      64
+     ],
+     [
+      53,
+      57,
+      60,
+      65
+     ],
+     [
+      55,
+      59,
+      62,
+      67
+     ],
+     [
+      48,
+      55,
+      60,
+      64
+     ]
+    ],
+    "pluck": {
+     "step": 0.45,
+     "notes": [
+      0,
+      2,
+      1,
+      3,
+      2,
+      4,
+      3,
+      1
+     ],
+     "vol": 0.85,
+     "scale": [
+      72,
+      74,
+      76,
+      79,
+      81,
+      84,
+      86
+     ],
+     "len": 0.9
+    }
+   },
+   "tone": "playful"
+  },
+  {
+   "narration": "She followed his finger and found a baker, who said the hill was in the other direction, and gave her a warm roll to keep her going.",
+   "world": "toon_day_shop",
+   "camera": {
+    "x": 300,
+    "y": 1100,
+    "z": {
+     "kf": [
+      [
+       0,
+       1.7399999999999998
+      ],
+      [
+       "@end",
+       1.44
+      ]
+     ]
+    }
+   },
+   "things": [
+    {
+     "type": "prop",
+     "id": "bgs3_0",
+     "item": "bg_flowers",
+     "x": 40.0,
+     "y": 1195.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs3_1",
+     "item": "bg_bush",
+     "x": 590.0,
+     "y": 1195.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "human",
+     "id": "bg3_0",
+     "scale": 0.52,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "grandfather",
+     "gender": "male",
+     "age": "elder",
+     "skin": "dark",
+     "hair": "black",
+     "extras": [],
+     "eye": "open",
+     "brow": [
+      0,
+      0
+     ],
+     "mood": "neutral",
+     "action": "stand",
+     "seed": 36,
+     "carry": "none",
+     "bounce": {
+      "sin": {
+       "amp": 1.5,
+       "rate": 2.5,
+       "phase": 3.0
+      }
+     },
+     "t_offset": 0.74,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        2.5,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        3.4,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1170.0,
+     "x": {
+      "kf": [
+       [
+        0,
+        300.0
+       ],
+       [
+        "@end",
+        190.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "prop",
+     "id": "bgthing3",
+     "item": "bg_cat",
+     "face": -1,
+     "show": [
+      -0.1
+     ],
+     "scale": 0.62,
+     "y": 1190.0,
+     "bob": [
+      3,
+      7.0
+     ],
+     "x": {
+      "kf": [
+       [
+        0,
+        560.0
+       ],
+       [
+        "@end",
+        370.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "human",
+     "id": "baker",
+     "scale": 1.0,
+     "face": -1,
+     "show": [
+      "@a baker,",
+      null
+     ],
+     "role": "baker",
+     "gender": "female",
+     "age": "adult",
+     "skin": "brown",
+     "hair": "black",
+     "extras": [],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "offer",
+     "seed": 9,
+     "carry": "baguette",
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 2.0
+      }
+     },
+     "t_offset": 3.33,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        4.6,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        5.5,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": {
+      "kf": [
+       [
+        "@She",
+        470.0
+       ],
+       [
+        "@end-1.0",
+        130.0
+       ]
+      ]
+     },
+     "design": {
+      "keep_role": true,
+      "bottom": "forest",
+      "shoes": "brown",
+      "accent": "plum"
+     }
+    },
+    {
+     "type": "human",
+     "id": "tourist",
+     "scale": 1.0,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "tourist",
+     "gender": "female",
+     "age": "adult",
+     "skin": "fair",
+     "hair": "red",
+     "extras": [
+      "glasses"
+     ],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "point",
+     "seed": 48,
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 0.0
+      }
+     },
+     "t_offset": 5.18,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        3.8999999999999995,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        4.8,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 130.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "indigo",
+      "shoes": "white",
+      "accent": "pink",
+      "top": "lime",
+      "hair_style": "long"
+     }
+    }
+   ],
+   "popups": [
+    {
+     "text": "THE OTHER WAY?",
+     "at": "@other direction",
+     "dur": 2.2,
+     "x": 130,
+     "y": 760,
+     "size": 52,
+     "shape": "bubble"
+    },
+    {
+     "text": "THE BAKER",
+     "at": "@baker,",
+     "dur": 2.0,
+     "size": 38,
+     "x": 470,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
+   "music": {
+    "pad": 0.55,
+    "prog": [
+     [
+      48,
+      55,
+      60,
+      64
+     ],
+     [
+      53,
+      57,
+      60,
+      65
+     ],
+     [
+      55,
+      59,
+      62,
+      67
+     ],
+     [
+      48,
+      55,
+      60,
+      64
+     ]
+    ],
+    "pluck": {
+     "step": 0.45,
+     "notes": [
+      0,
+      2,
+      1,
+      3,
+      2,
+      4,
+      3,
+      1
+     ],
+     "vol": 0.85,
+     "scale": [
+      72,
+      74,
+      76,
+      79,
+      81,
+      84,
+      86
+     ],
+     "len": 0.9
+    }
+   },
+   "tone": "playful"
+  },
+  {
+   "narration": "A taxi driver offered a ride. He drove her in a wide circle, and dropped her off exactly where she had started.",
+   "world": "toon_dusk_street",
+   "camera": {
+    "x": {
+     "lin": [
+      [
+       0,
+       350
+      ],
+      [
+       "@end",
+       250
+      ]
+     ]
+    },
+    "y": 1100,
+    "z": 1.5
+   },
+   "things": [
+    {
+     "type": "prop",
+     "id": "bgs4_0",
+     "item": "bg_lamp",
+     "x": 560.0,
+     "y": 1150.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs4_1",
+     "item": "bg_pine",
+     "x": 30.0,
+     "y": 1168.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs4_2",
+     "item": "bg_bush",
+     "x": 330.0,
+     "y": 1195.0,
+     "scale": 0.6375,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "human",
+     "id": "bg4_0",
+     "scale": 0.52,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "mother",
+     "gender": "male",
+     "age": "adult",
+     "skin": "fair",
+     "hair": "black",
+     "extras": [],
+     "eye": "open",
+     "brow": [
+      0,
+      0
+     ],
+     "mood": "neutral",
+     "action": "stand",
+     "seed": 35,
+     "carry": "none",
+     "bounce": {
+      "sin": {
+       "amp": 1.5,
+       "rate": 2.5,
+       "phase": 1.0
+      }
+     },
+     "t_offset": 0.37,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        1.8,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        3.3000000000000003,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1170.0,
+     "x": {
+      "kf": [
+       [
+        0,
+        300.0
+       ],
+       [
+        "@end",
+        190.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "prop",
+     "id": "bgthing4",
+     "item": "bg_dog",
+     "face": 1,
+     "show": [
+      -0.1
+     ],
+     "scale": 0.62,
+     "y": 1190.0,
+     "bob": [
+      3,
+      7.0
+     ],
+     "x": {
+      "kf": [
+       [
+        0,
+        40.0
+       ],
+       [
+        "@end",
+        230.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "human",
+     "id": "taxi driver",
+     "scale": 1.0,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "taxi driver",
+     "gender": "male",
+     "age": "adult",
+     "skin": "dark",
+     "hair": "black",
+     "extras": [],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "wave",
+     "seed": 26,
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 3.0
+      }
+     },
+     "t_offset": 3.33,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        2.5,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        4.0,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 470.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "slate",
+      "shoes": "white",
+      "accent": "navy"
+     }
+    },
+    {
+     "type": "human",
+     "id": "tourist",
+     "scale": 1.0,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "tourist",
+     "gender": "female",
+     "age": "adult",
+     "skin": "fair",
+     "hair": "red",
+     "extras": [
+      "glasses"
+     ],
+     "eye": "spiral",
+     "brow": [
+      0,
+      0
+     ],
+     "mood": "dizzy",
+     "action": "hugself",
+     "seed": 48,
+     "bounce": {
+      "sin": {
+       "amp": 1.5,
+       "rate": 2.5,
+       "phase": 0.0
+      }
+     },
+     "t_offset": 5.18,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        3.8999999999999995,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        4.8,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 130.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "indigo",
+      "shoes": "white",
+      "accent": "pink",
+      "top": "lime",
+      "hair_style": "long"
+     }
+    }
+   ],
+   "popups": [
+    {
+     "text": "SAME PLACE!",
+     "at": "@wide circle",
+     "dur": 2.2,
+     "x": 170,
+     "y": 760,
+     "size": 64,
+     "shape": "burst",
+     "shake": 6
+    },
+    {
+     "text": "THE TAXI DRIVER",
+     "at": "@taxi",
+     "dur": 2.0,
+     "size": 38,
+     "x": 470,
+     "y": 1330,
+     "shape": "bubble"
+    }
+   ],
+   "music": {
+    "pad": 0.55,
+    "prog": [
+     [
+      48,
+      55,
+      60,
+      64
+     ],
+     [
+      53,
+      57,
+      60,
+      65
+     ],
+     [
+      55,
+      59,
+      62,
+      67
+     ],
+     [
+      48,
+      55,
+      60,
+      64
+     ]
+    ],
+    "pluck": {
+     "step": 0.45,
+     "notes": [
+      0,
+      2,
+      1,
+      3,
+      2,
+      4,
+      3,
+      1
+     ],
+     "vol": 0.85,
+     "scale": [
+      72,
+      74,
+      76,
+      79,
+      81,
+      84,
+      86
+     ],
+     "len": 0.9
+    }
+   },
+   "tone": "playful"
+  },
+  {
+   "narration": "Every person was kind, and every person pointed somewhere new. By evening her feet hurt, and the sun was going down.",
+   "world": "toon_sunset_street",
+   "camera": {
+    "x": 300,
+    "y": 1100,
+    "z": {
+     "kf": [
+      [
+       0,
+       1.7399999999999998
+      ],
+      [
+       "@end",
+       1.44
+      ]
+     ]
+    }
+   },
+   "things": [
+    {
+     "type": "prop",
+     "id": "bgs5_0",
+     "item": "bg_lamp",
+     "x": 70.0,
+     "y": 1150.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs5_1",
+     "item": "bg_tree_gold",
+     "x": 590.0,
+     "y": 1168.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs5_2",
+     "item": "bg_bush",
+     "x": 330.0,
+     "y": 1195.0,
+     "scale": 0.6375,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "human",
+     "id": "bg5_0",
+     "scale": 0.52,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "boy",
+     "gender": "male",
+     "age": "child",
+     "skin": "dark",
+     "hair": "black",
+     "extras": [],
+     "eye": "open",
+     "brow": [
+      0,
+      0
+     ],
+     "mood": "neutral",
+     "action": "stand",
+     "seed": 46,
+     "carry": "none",
+     "bounce": {
+      "sin": {
+       "amp": 1.5,
+       "rate": 2.5,
+       "phase": 1.0
+      }
+     },
+     "t_offset": 4.4399999999999995,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        2.5,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        3.6999999999999997,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1170.0,
+     "x": {
+      "kf": [
+       [
+        0,
+        300.0
+       ],
+       [
+        "@end",
+        190.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "prop",
+     "id": "bgthing5",
+     "item": "bg_car_blue",
+     "face": -1,
+     "show": [
+      -0.1
+     ],
+     "scale": 0.62,
+     "y": 1140.0,
+     "x": {
+      "kf": [
+       [
+        0,
+        920.0
+       ],
+       [
+        "@end",
+        -260.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "human",
+     "id": "tourist",
+     "scale": 1.0,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "tourist",
+     "gender": "female",
+     "age": "adult",
+     "skin": "fair",
+     "hair": "red",
+     "extras": [
+      "glasses"
+     ],
+     "eye": "open",
+     "brow": [
+      10,
+      -6
+     ],
+     "mood": "sad",
+     "action": "clasp",
+     "seed": 48,
+     "tear": {
+      "kf": [
+       [
+        0,
+        0
+       ],
+       [
+        2.0,
+        0.55
+       ]
+      ]
+     },
+     "bounce": {
+      "sin": {
+       "amp": 1.5,
+       "rate": 2.5,
+       "phase": 0.0
+      }
+     },
+     "t_offset": 5.18,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        3.8999999999999995,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        4.8,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 130.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "indigo",
+      "shoes": "white",
+      "accent": "pink",
+      "top": "lime",
+      "hair_style": "long"
+     }
+    }
+   ],
+   "popups": [],
+   "music": {
+    "pad": 0.6,
+    "prog": [
+     [
+      45,
+      52,
+      57,
+      60
+     ],
+     [
+      41,
+      48,
+      53,
+      57
+     ],
+     [
+      43,
+      50,
+      55,
+      58
+     ],
+     [
+      45,
+      52,
+      57,
+      60
+     ]
+    ],
+    "pluck": {
+     "step": 2.3,
+     "notes": [
+      4,
+      3,
+      2,
+      1,
+      0,
+      0
+     ],
+     "vol": 0.55,
+     "scale": [
+      57,
+      60,
+      62,
+      64,
+      67,
+      69
+     ],
+     "len": 3.0
+    }
+   },
+   "tone": "sad"
+  },
+  {
+   "narration": "She sat on the steps of a house, ready to give up. Then she heard laughing, and music, and the smell of a hundred good dinners.",
+   "world": "toon_sunset_street",
+   "camera": {
+    "x": 300,
+    "y": 1100,
+    "z": {
+     "kf": [
+      [
+       0,
+       1.5
+      ],
+      [
+       "@end",
+       1.7999999999999998
+      ]
+     ]
+    }
+   },
+   "things": [
+    {
+     "type": "prop",
+     "id": "sync6_steps",
+     "item": "steps",
+     "x": 470.0,
+     "y": 1240.0,
+     "scale": 1.0,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs6_0",
+     "item": "bg_lamp",
+     "x": 330.0,
+     "y": 1150.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs6_1",
+     "item": "bg_tree",
+     "x": 560.0,
+     "y": 1168.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs6_2",
+     "item": "bg_flowers",
+     "x": 120.0,
+     "y": 1195.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "human",
+     "id": "bg6_0",
+     "scale": 0.52,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "mother",
+     "gender": "female",
+     "age": "adult",
+     "skin": "light",
+     "hair": "brown",
+     "extras": [],
+     "eye": "open",
+     "brow": [
+      0,
+      0
+     ],
+     "mood": "neutral",
+     "action": "stand",
+     "seed": 13,
+     "carry": "none",
+     "bounce": {
+      "sin": {
+       "amp": 1.5,
+       "rate": 2.5,
+       "phase": 3.0
+      }
+     },
+     "t_offset": 4.81,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        3.8999999999999995,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        5.1,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1170.0,
+     "x": {
+      "kf": [
+       [
+        0,
+        600.0
+       ],
+       [
+        "@end",
+        490.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "human",
+     "id": "bg6_1",
+     "scale": 0.52,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "girl",
+     "gender": "male",
+     "age": "child",
+     "skin": "fair",
+     "hair": "black",
+     "extras": [],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "stand",
+     "seed": 35,
+     "carry": "none",
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 1.5
+      }
+     },
+     "t_offset": 0.37,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        1.8,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        3.3000000000000003,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1170.0,
+     "x": 300.0
+    },
+    {
+     "type": "prop",
+     "id": "bgthing6",
+     "item": "bg_bus",
+     "face": 1,
+     "show": [
+      -0.1
+     ],
+     "scale": 0.62,
+     "y": 1140.0,
+     "x": {
+      "kf": [
+       [
+        0,
+        -260.0
+       ],
+       [
+        "@end",
+        920.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "human",
+     "id": "tourist",
+     "scale": 1.0,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "tourist",
+     "gender": "female",
+     "age": "adult",
+     "skin": "fair",
+     "hair": "red",
+     "extras": [
+      "glasses"
+     ],
+     "eye": "wide",
+     "brow": [
+      -8,
+      -8
+     ],
+     "mood": "shocked",
+     "action": "think",
+     "seed": 48,
+     "bounce": {
+      "sin": {
+       "amp": 3,
+       "rate": 26,
+       "phase": 0.0
+      }
+     },
+     "t_offset": 5.18,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        3.8999999999999995,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        4.8,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 130.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "indigo",
+      "shoes": "white",
+      "accent": "pink",
+      "top": "lime",
+      "hair_style": "long"
+     }
+    }
+   ],
+   "popups": [
+    {
+     "text": "WHAT IS THAT?",
+     "at": "@smell of a hundred",
+     "dur": 2.2,
+     "x": 130,
+     "y": 760,
+     "size": 52,
+     "shape": "bubble"
+    }
+   ],
+   "music": {
+    "pad": 0.55,
+    "prog": [
+     [
+      48,
+      55,
+      60,
+      64
+     ],
+     [
+      45,
+      52,
+      57,
+      64
+     ],
+     [
+      53,
+      57,
+      60,
+      65
+     ],
+     [
+      48,
+      55,
+      60,
+      67
+     ]
+    ],
+    "pluck": {
+     "step": 1.9,
+     "notes": [
+      0,
+      2,
+      4,
+      3,
+      1,
+      2
+     ],
+     "vol": 0.6,
+     "scale": [
+      67,
+      69,
+      72,
+      74,
+      76,
+      79,
+      81
+     ],
+     "len": 3.0
+    },
+    "silence_before": "the smell of a hundred"
+   },
+   "tone": "tender",
+   "freeze": "@the smell of a hundred-0.3"
+  },
+  {
+   "narration": "The whole town was having a street party. The baker waved her over, the fisherman pulled out a seat, and the driver found her a warm dinner.",
+   "world": "toon_night_street",
+   "camera": {
+    "x": 300,
+    "y": 1100,
+    "z": {
+     "kf": [
+      [
+       0,
+       1.5
+      ],
+      [
+       "@end",
+       1.7999999999999998
+      ]
+     ]
+    }
+   },
+   "things": [
+    {
+     "type": "prop",
+     "id": "bgs7_0",
+     "item": "bg_lamp",
+     "x": 70.0,
+     "y": 1150.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs7_1",
+     "item": "bg_tree",
+     "x": 590.0,
+     "y": 1168.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs7_2",
+     "item": "bg_bush",
+     "x": 330.0,
+     "y": 1195.0,
+     "scale": 0.6375,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "human",
+     "id": "baker",
+     "scale": 0.92,
+     "face": -1,
+     "show": [
+      "@The baker",
+      null
+     ],
+     "role": "baker",
+     "gender": "female",
+     "age": "adult",
+     "skin": "brown",
+     "hair": "black",
+     "extras": [],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "beckon",
+     "seed": 9,
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 2.0
+      }
+     },
+     "t_offset": 3.33,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        4.6,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        5.5,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 470.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "forest",
+      "shoes": "brown",
+      "accent": "plum"
+     }
+    },
+    {
+     "type": "human",
+     "id": "fisherman",
+     "scale": 0.92,
+     "face": 1,
+     "show": [
+      "@the",
+      null
+     ],
+     "role": "fisherman",
+     "gender": "male",
+     "age": "elder",
+     "skin": "tan",
+     "hair": "white",
+     "extras": [
+      "mustache"
+     ],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "wave",
+     "seed": 45,
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 2.5
+      }
+     },
+     "t_offset": 4.07,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        1.8,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        2.7,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 300.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "denim",
+      "shoes": "brown",
+      "accent": "teal",
+      "top": "mustard"
+     }
+    },
+    {
+     "type": "human",
+     "id": "tourist",
+     "scale": 0.92,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "tourist",
+     "gender": "female",
+     "age": "adult",
+     "skin": "fair",
+     "hair": "red",
+     "extras": [
+      "glasses"
+     ],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "stand",
+     "seed": 48,
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 0.0
+      }
+     },
+     "t_offset": 5.18,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        3.8999999999999995,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        4.8,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 130.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "indigo",
+      "shoes": "white",
+      "accent": "pink",
+      "top": "lime",
+      "hair_style": "long"
+     }
+    }
+   ],
+   "popups": [],
+   "music": {
+    "pad": 0.85,
+    "prog": [
+     [
+      48,
+      55,
+      60,
+      64
+     ],
+     [
+      45,
+      52,
+      57,
+      60
+     ],
+     [
+      53,
+      57,
+      60,
+      65
+     ],
+     [
+      55,
+      59,
+      62,
+      67
+     ]
+    ],
+    "pluck": {
+     "step": 0.5,
+     "notes": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      5,
+      4
+     ],
+     "vol": 1.0,
+     "scale": [
+      72,
+      74,
+      76,
+      79,
+      81,
+      84,
+      88
+     ],
+     "len": 1.2
+    }
+   },
+   "tone": "joyful"
+  },
+  {
+   "narration": "The famous view, they told her, was best seen in the morning. Tonight she was a guest, and guests never needed directions.",
+   "world": "toon_dawn_street",
+   "camera": {
+    "x": 300,
+    "y": 1100,
+    "z": {
+     "kf": [
+      [
+       0,
+       1.5
+      ],
+      [
+       "@end",
+       1.5675
+      ]
+     ]
+    }
+   },
+   "things": [
+    {
+     "type": "prop",
+     "id": "bgs8_0",
+     "item": "bg_lamp",
+     "x": 560.0,
+     "y": 1150.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs8_1",
+     "item": "bg_pine",
+     "x": 30.0,
+     "y": 1168.0,
+     "scale": 0.68,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs8_2",
+     "item": "bg_bush",
+     "x": 330.0,
+     "y": 1195.0,
+     "scale": 0.6375,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "human",
+     "id": "fisherman",
+     "scale": 1.0,
+     "face": -1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "fisherman",
+     "gender": "male",
+     "age": "elder",
+     "skin": "tan",
+     "hair": "white",
+     "extras": [
+      "mustache"
+     ],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "talk",
+     "seed": 45,
+     "talk": {
+      "sin": {
+       "base": 0.5,
+       "amp": 0.5,
+       "rate": 10,
+       "from": 0.6,
+       "to": "@end-1.0"
+      }
+     },
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 2.5
+      }
+     },
+     "t_offset": 4.07,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        1.8,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        2.7,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 470.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "denim",
+      "shoes": "brown",
+      "accent": "teal",
+      "top": "mustard"
+     }
+    },
+    {
+     "type": "human",
+     "id": "tourist",
+     "scale": 1.0,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "tourist",
+     "gender": "female",
+     "age": "adult",
+     "skin": "fair",
+     "hair": "red",
+     "extras": [
+      "glasses"
+     ],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "laugh",
+     "seed": 48,
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 0.0
+      }
+     },
+     "t_offset": 5.18,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        3.8999999999999995,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        4.8,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 130.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "indigo",
+      "shoes": "white",
+      "accent": "pink",
+      "top": "lime",
+      "hair_style": "long"
+     }
+    }
+   ],
+   "popups": [],
+   "music": {
+    "pad": 0.55,
+    "prog": [
+     [
+      48,
+      55,
+      60,
+      64
+     ],
+     [
+      45,
+      52,
+      57,
+      64
+     ],
+     [
+      53,
+      57,
+      60,
+      65
+     ],
+     [
+      48,
+      55,
+      60,
+      67
+     ]
+    ],
+    "pluck": {
+     "step": 1.9,
+     "notes": [
+      0,
+      2,
+      4,
+      3,
+      1,
+      2
+     ],
+     "vol": 0.6,
+     "scale": [
+      67,
+      69,
+      72,
+      74,
+      76,
+      79,
+      81
+     ],
+     "len": 3.0
+    }
+   },
+   "tone": "tender"
+  },
+  {
+   "narration": "She stayed three days. She never saw the hill, but she wrote home that it was the most serene trip of her life.",
+   "world": "toon_day_park",
+   "camera": {
+    "x": {
+     "lin": [
+      [
+       0,
+       250
+      ],
+      [
+       "@end",
+       350
+      ]
+     ]
+    },
+    "y": 1100,
+    "z": 1.5
+   },
+   "things": [
+    {
+     "type": "prop",
+     "id": "bgs9_0",
+     "item": "bg_pine",
+     "x": 40.0,
+     "y": 1150.0,
+     "scale": 0.8075,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs9_1",
+     "item": "bg_bush",
+     "x": 200.0,
+     "y": 1195.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs9_2",
+     "item": "bg_pine_dark",
+     "x": 600.0,
+     "y": 1186.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs9_3",
+     "item": "bg_flowers",
+     "x": 470.0,
+     "y": 1195.0,
+     "scale": 0.85,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgs9_4",
+     "item": "bg_fence",
+     "x": 340.0,
+     "y": 1195.0,
+     "scale": 0.765,
+     "face": 1,
+     "show": [
+      -0.1
+     ]
+    },
+    {
+     "type": "prop",
+     "id": "bgthing9",
+     "item": "bg_bird",
+     "face": -1,
+     "show": [
+      -0.1
+     ],
+     "scale": 1.15,
+     "y": 1240.0,
+     "float": 560.0,
+     "bob": [
+      7,
+      10.0
+     ],
+     "x": {
+      "kf": [
+       [
+        0,
+        700.0
+       ],
+       [
+        "@end",
+        -80.0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "human",
+     "id": "tourist",
+     "scale": 0.92,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "tourist",
+     "gender": "female",
+     "age": "adult",
+     "skin": "fair",
+     "hair": "red",
+     "extras": [
+      "glasses"
+     ],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "cheer",
+     "seed": 48,
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 0.0
+      }
+     },
+     "t_offset": 5.18,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        3.8999999999999995,
+        [
+         0.1,
+         0.85
+        ]
+       ],
+       [
+        4.8,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 300.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "indigo",
+      "shoes": "white",
+      "accent": "pink",
+      "top": "lime",
+      "hair_style": "long"
+     }
+    },
+    {
+     "type": "human",
+     "id": "baker",
+     "scale": 0.92,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ],
+     "role": "baker",
+     "gender": "female",
+     "age": "adult",
+     "skin": "brown",
+     "hair": "black",
+     "extras": [],
+     "eye": "happy",
+     "brow": [
+      -6,
+      -4
+     ],
+     "mood": "happy",
+     "action": "wave",
+     "seed": 9,
+     "bounce": {
+      "sin": {
+       "amp": 4,
+       "rate": 5,
+       "phase": 2.0
+      }
+     },
+     "t_offset": 3.33,
+     "look": {
+      "step": [
+       [
+        0,
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       [
+        4.6,
+        [
+         -0.5,
+         0.25
+        ]
+       ],
+       [
+        5.5,
+        [
+         0.6,
+         0.0
+        ]
+       ]
+      ]
+     },
+     "y": 1240.0,
+     "x": 130.0,
+     "design": {
+      "keep_role": true,
+      "bottom": "forest",
+      "shoes": "brown",
+      "accent": "plum"
+     }
+    }
+   ],
+   "popups": [],
+   "music": {
+    "pad": 0.85,
+    "prog": [
+     [
+      48,
+      55,
+      60,
+      64
+     ],
+     [
+      45,
+      52,
+      57,
+      60
+     ],
+     [
+      53,
+      57,
+      60,
+      65
+     ],
+     [
+      55,
+      59,
+      62,
+      67
+     ]
+    ],
+    "pluck": {
+     "step": 0.5,
+     "notes": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      5,
+      4
+     ],
+     "vol": 1.0,
+     "scale": [
+      72,
+      74,
+      76,
+      79,
+      81,
+      84,
+      88
+     ],
+     "len": 1.2
+    }
+   },
+   "tone": "joyful",
+   "end_card": true
+  }
+ ],
+ "youtube": {
+  "description": "A tourist drops her map into a pond and asks the whole town for directions. A funny, warm story about getting lost on purpose.",
+  "tags": [
+   "short story",
+   "funny stories",
+   "everyday life",
+   "animated story",
+   "storytelling",
+   "heartwarming",
+   "cartoon story",
+   "tourist",
+   "travel"
+  ],
+  "pinned_comment": "What is the best place you ever got lost in?",
+  "title": "The Tourist Who Lost Her Map"
+ },
+ "tiktok": {
+  "caption": "She lost her map and found the best day of her trip.",
+  "hashtags": [
+   "#storytime",
+   "#funnystories",
+   "#heartwarming",
+   "#animatedstory",
+   "#tidalfolio"
+  ]
+ }
+}

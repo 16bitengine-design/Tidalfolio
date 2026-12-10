@@ -1,0 +1,333 @@
+{
+ "title": "The Teacher Who Gave Everyone an A",
+ "lesson": "Trust given before it is earned can make people grow into it.",
+ "cause": "believed",
+ "uncommon_word": {
+  "word": "unwavering",
+  "meaning": "steady and never changing"
+ },
+ "tone": "gentle comedy that turns proud",
+ "tone_arc": [
+  "puzzled, playful, tense, tender, joyful"
+ ],
+ "planted_detail": "The teacher marks every test with the same green A before the class even sits down.",
+ "twist": "The grade was never a reward. It was a promise the class had to keep.",
+ "outline": [
+  "A teacher gives the whole class an A on day one, and the class works hard to deserve it."
+ ],
+ "youtube": {
+  "description": "On the first day of school, a teacher announces that everyone already has an A. A funny, gentle story about being trusted.",
+  "tags": [
+   "short story",
+   "funny stories",
+   "everyday life",
+   "animated story",
+   "storytelling",
+   "heartwarming",
+   "cartoon story",
+   "teacher",
+   "school"
+  ],
+  "pinned_comment": "Who believed in you before you had earned it?"
+ },
+ "tiktok": {
+  "caption": "She gave the whole class an A before they did anything.",
+  "hashtags": [
+   "#storytime",
+   "#funnystories",
+   "#heartwarming",
+   "#animatedstory",
+   "#tidalfolio"
+  ]
+ },
+ "cast": {
+  "teacher": {
+   "role": "teacher",
+   "gender": "female",
+   "age": "adult",
+   "skin": "brown",
+   "hair": "black",
+   "extras": [
+    "glasses"
+   ]
+  },
+  "student": {
+   "role": "boy",
+   "gender": "male",
+   "age": "child",
+   "skin": "fair",
+   "hair": "red",
+   "extras": []
+  },
+  "principal": {
+   "role": "boss",
+   "gender": "male",
+   "age": "elder",
+   "skin": "light",
+   "hair": "grey",
+   "extras": []
+  }
+ },
+ "parts": [
+  {
+   "thumbnail_scene": 0,
+   "thumbnail_hook": "A FOR EVERYONE",
+   "scenes": [
+    {
+     "narration": "On the first morning of school, a new teacher walked in, smiled at her class, and announced that every one of them already had an A.",
+     "world": "day",
+     "stage": "classroom",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "teacher",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "wave"
+      },
+      {
+       "who": "student",
+       "at": "ground_right",
+       "mood": "shocked",
+       "action": "point"
+      }
+     ],
+     "popups": [
+      {
+       "text": "AN A?!",
+       "kind": "burst",
+       "at": "already had an A",
+       "near": "student"
+      }
+     ],
+     "camera": "push_in"
+    },
+    {
+     "narration": "The class cheered. A boy at the back put his feet up and decided that this was the best year of his entire life.",
+     "world": "day",
+     "stage": "classroom",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "student",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "cheer"
+      },
+      {
+       "who": "teacher",
+       "at": "ground_left",
+       "mood": "neutral",
+       "action": "stand"
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "For a week nobody did a thing. The teacher taught anyway, and she asked questions as if every answer mattered.",
+     "world": "dusk",
+     "stage": "classroom",
+     "tone": "tense",
+     "actors": [
+      {
+       "who": "teacher",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "talk"
+      },
+      {
+       "who": "student",
+       "at": "ground_right",
+       "mood": "sleepy",
+       "action": "stand"
+      }
+     ],
+     "popups": [
+      {
+       "text": "NO HOMEWORK!",
+       "kind": "bubble",
+       "at": "every answer mattered",
+       "near": "student"
+      }
+     ],
+     "camera": "pan_right"
+    },
+    {
+     "narration": "Then the boy at the back gave a wrong answer. The teacher thanked him warmly. It was the first time anyone had called his mistake useful.",
+     "world": "sunset",
+     "stage": "classroom",
+     "tone": "tender",
+     "actors": [
+      {
+       "who": "student",
+       "at": "ground_right",
+       "mood": "shocked",
+       "action": "think"
+      },
+      {
+       "who": "teacher",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "offer"
+      }
+     ],
+     "camera": "pull_back"
+    },
+    {
+     "narration": "The principal heard about the secret A. He marched down the hall, red in the face, to put a stop to it.",
+     "world": "dusk",
+     "stage": "office",
+     "tone": "tense",
+     "actors": [
+      {
+       "who": "principal",
+       "at": "ground_left",
+       "mood": "angry",
+       "action": "point"
+      },
+      {
+       "who": "teacher",
+       "at": "ground_right",
+       "mood": "neutral",
+       "action": "stand"
+      }
+     ],
+     "popups": [
+      {
+       "text": "THIS IS WRONG!",
+       "kind": "burst",
+       "at": "put a stop",
+       "near": "principal"
+      }
+     ],
+     "camera": "pan_left"
+    },
+    {
+     "narration": "\"You cannot give marks for nothing,\" he said. She answered, \"It is not for nothing. It is for what they are about to become.\"",
+     "world": "dusk",
+     "stage": "office",
+     "tone": "tense",
+     "actors": [
+      {
+       "who": "teacher",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "talk"
+      },
+      {
+       "who": "principal",
+       "at": "ground_left",
+       "mood": "shocked",
+       "action": "stand"
+      }
+     ],
+     "silence_before": "what they are about to become",
+     "camera": "hold"
+    },
+    {
+     "narration": "The boy at the back had overheard everything from the corridor. That night he opened a book for the first time in his life.",
+     "world": "night",
+     "stage": "home",
+     "tone": "tender",
+     "actors": [
+      {
+       "who": "student",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "think",
+       "carry": "book"
+      }
+     ],
+     "popups": [
+      {
+       "text": "EARN IT!",
+       "kind": "bubble",
+       "at": "opened a book",
+       "near": "student"
+      }
+     ],
+     "camera": "push_in"
+    },
+    {
+     "narration": "By spring the whole class was working so hard that the clock on the wall seemed to run too fast.",
+     "world": "dawn",
+     "stage": "classroom",
+     "tone": "joyful",
+     "actors": [
+      {
+       "who": "student",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "hop",
+       "carry": "book"
+      },
+      {
+       "who": "teacher",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "clasp"
+      }
+     ],
+     "camera": "push_in"
+    },
+    {
+     "narration": "On the last day the principal came again. He looked at the work, then at the teacher, and he said it was unwavering belief, and not marks, that had done it.",
+     "world": "day",
+     "stage": "classroom",
+     "tone": "tender",
+     "actors": [
+      {
+       "who": "principal",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "clasp"
+      },
+      {
+       "who": "teacher",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "wave"
+      }
+     ],
+     "popups": [
+      {
+       "text": "HE SMILED!",
+       "kind": "bubble",
+       "at": "unwavering belief",
+       "near": "principal"
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "And the boy at the back stood up, and read his answer aloud. It was perfect, and the whole class clapped.",
+     "world": "sunset",
+     "stage": "classroom",
+     "tone": "joyful",
+     "actors": [
+      {
+       "who": "student",
+       "at": "ground_mid",
+       "mood": "happy",
+       "action": "cheer",
+       "carry": "book"
+      },
+      {
+       "who": "teacher",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "cheer"
+      },
+      {
+       "who": "principal",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "wave"
+      }
+     ],
+     "camera": "pan_right"
+    }
+   ]
+  }
+ ]
+}

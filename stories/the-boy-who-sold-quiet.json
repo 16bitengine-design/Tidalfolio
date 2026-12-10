@@ -1,0 +1,343 @@
+{
+ "title": "The Boy Who Sold Quiet",
+ "lesson": "The most valuable thing you can give a busy person is your full attention.",
+ "cause": "believed",
+ "uncommon_word": {
+  "word": "tranquil",
+  "meaning": "calm and peaceful"
+ },
+ "tone": "clever comedy that turns tender",
+ "tone_arc": [
+  "playful, tense, funny, tender, joyful"
+ ],
+ "planted_detail": "The boy keeps a stopwatch on a string around his neck and starts it only when he stops talking.",
+ "twist": "The grandmother buys all his quiet just to hear him talk.",
+ "outline": [
+  "A boy in a loud city sells one-minute packets of quiet, until a lonely grandmother buys the rest of his day."
+ ],
+ "youtube": {
+  "description": "In the loudest city in the world, a boy starts selling minutes of quiet. A funny, warm story about what people really want to buy.",
+  "tags": [
+   "short story",
+   "funny stories",
+   "everyday life",
+   "animated story",
+   "storytelling",
+   "heartwarming",
+   "cartoon story",
+   "boy",
+   "quiet"
+  ],
+  "pinned_comment": "When did you last sit in complete quiet with someone you love?"
+ },
+ "tiktok": {
+  "caption": "He sold minutes of quiet in the loudest city on earth.",
+  "hashtags": [
+   "#storytime",
+   "#funnystories",
+   "#heartwarming",
+   "#animatedstory",
+   "#tidalfolio"
+  ]
+ },
+ "cast": {
+  "boy": {
+   "role": "boy",
+   "gender": "male",
+   "age": "child",
+   "skin": "brown",
+   "hair": "black",
+   "extras": []
+  },
+  "boss": {
+   "role": "boss",
+   "gender": "female",
+   "age": "adult",
+   "skin": "fair",
+   "hair": "blonde",
+   "extras": [
+    "glasses"
+   ]
+  },
+  "builder": {
+   "role": "builder",
+   "gender": "male",
+   "age": "adult",
+   "skin": "tan",
+   "hair": "brown",
+   "extras": []
+  },
+  "grandmother": {
+   "role": "grandmother",
+   "gender": "female",
+   "age": "elder",
+   "skin": "light",
+   "hair": "white",
+   "extras": []
+  }
+ },
+ "parts": [
+  {
+   "thumbnail_scene": 8,
+   "thumbnail_hook": "QUIET FOR SALE",
+   "scenes": [
+    {
+     "narration": "It was the loudest city in the world. Horns honked, drills drilled, and everybody shouted over everybody else.",
+     "world": "day",
+     "stage": "street",
+     "tone": "tense",
+     "actors": [
+      {
+       "who": "builder",
+       "at": "ground_left",
+       "mood": "angry",
+       "action": "talk",
+       "carry": "hammer"
+      },
+      {
+       "who": "boy",
+       "at": "ground_right",
+       "mood": "scared",
+       "action": "hugself"
+      }
+     ],
+     "popups": [
+      {
+       "text": "SO LOUD!",
+       "kind": "burst",
+       "at": "loudest city",
+       "near": "boy"
+      }
+     ],
+     "camera": "push_in"
+    },
+    {
+     "narration": "One small boy had an idea. He stood on the corner with a timer and told every passer-by, \"One minute of quiet, for a coin.\"",
+     "world": "day",
+     "stage": "street",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "boy",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "offer"
+      },
+      {
+       "who": "builder",
+       "at": "ground_right",
+       "mood": "neutral",
+       "action": "stand"
+      }
+     ],
+     "popups": [
+      {
+       "text": "QUIET FOR SALE!",
+       "kind": "bubble",
+       "at": "One minute of quiet",
+       "near": "boy"
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "The first customer was a builder. The boy started the timer, folded his hands, and said absolutely nothing for sixty seconds.",
+     "world": "day",
+     "stage": "street",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "builder",
+       "at": "ground_right",
+       "mood": "neutral",
+       "action": "hips",
+       "carry": "hammer"
+      },
+      {
+       "who": "boy",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "clasp"
+      }
+     ],
+     "silence_before": "sixty seconds",
+     "camera": "pan_right"
+    },
+    {
+     "narration": "The builder sighed. His shoulders dropped for the first time that year. He gave the boy two coins and walked back to work smiling.",
+     "world": "day",
+     "stage": "street",
+     "tone": "tender",
+     "actors": [
+      {
+       "who": "builder",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "wave",
+       "carry": "hammer"
+      },
+      {
+       "who": "boy",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "wave"
+      }
+     ],
+     "popups": [
+      {
+       "text": "WORTH IT!",
+       "kind": "bubble",
+       "at": "two coins",
+       "near": "builder"
+      }
+     ],
+     "camera": "pull_back"
+    },
+    {
+     "narration": "Word spread. By noon the line went around the block, and it was the quietest line in history.",
+     "world": "day",
+     "stage": "park",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "boy",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "stand"
+      },
+      {
+       "who": "builder",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "stand"
+      }
+     ],
+     "camera": "pan_left"
+    },
+    {
+     "narration": "A boss in a hurry pushed to the front. She wanted an hour of quiet, and she wanted it right now, and she waved her phone at him.",
+     "world": "dusk",
+     "stage": "office",
+     "tone": "tense",
+     "actors": [
+      {
+       "who": "boss",
+       "at": "ground_right",
+       "mood": "angry",
+       "action": "point",
+       "carry": "phone"
+      },
+      {
+       "who": "boy",
+       "at": "ground_left",
+       "mood": "scared",
+       "action": "stand"
+      }
+     ],
+     "popups": [
+      {
+       "text": "ONE HOUR NOW!",
+       "kind": "burst",
+       "at": "an hour of quiet",
+       "near": "boss"
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "The boy said a minute was all he could sell. Quiet could not be hurried. She put away the phone, sat down, and waited.",
+     "world": "dusk",
+     "stage": "office",
+     "tone": "tender",
+     "actors": [
+      {
+       "who": "boss",
+       "at": "ground_right",
+       "mood": "sleepy",
+       "action": "think"
+      },
+      {
+       "who": "boy",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "stand"
+      }
+     ],
+     "camera": "push_in"
+    },
+    {
+     "narration": "At sunset a grandmother came last of all. She did not want a minute. She bought the whole evening, and paid with every coin she had.",
+     "world": "sunset",
+     "stage": "park",
+     "tone": "tender",
+     "actors": [
+      {
+       "who": "grandmother",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "offer"
+      },
+      {
+       "who": "boy",
+       "at": "ground_left",
+       "mood": "shocked",
+       "action": "stand"
+      }
+     ],
+     "popups": [
+      {
+       "text": "THE WHOLE EVENING?",
+       "kind": "bubble",
+       "at": "the whole evening",
+       "near": "boy"
+      }
+     ],
+     "camera": "push_in"
+    },
+    {
+     "narration": "They sat side by side on a bench. Then she said, \"Now, would you talk to me? I only bought the quiet so you would have time to speak.\"",
+     "world": "sunset",
+     "stage": "park",
+     "tone": "tender",
+     "actors": [
+      {
+       "who": "grandmother",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "talk"
+      },
+      {
+       "who": "boy",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "stand"
+      }
+     ],
+     "silence_before": "Now, would you talk to me",
+     "camera": "hold"
+    },
+    {
+     "narration": "So he talked, and she listened, and the whole tranquil city felt a little less alone.",
+     "world": "night",
+     "stage": "park",
+     "tone": "joyful",
+     "actors": [
+      {
+       "who": "boy",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "talk"
+      },
+      {
+       "who": "grandmother",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "clasp"
+      }
+     ],
+     "camera": "pan_right"
+    }
+   ]
+  }
+ ]
+}
