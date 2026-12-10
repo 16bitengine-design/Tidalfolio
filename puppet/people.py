@@ -325,7 +325,7 @@ def person(d, x, y, s=1.0, f=1, t=0.0, role="stranger", gender="male", age="adul
     sh = -268 if not kid else -240
     pose = action
     if pose == "stand" and walk <= 0.3:            # a walking person swings their arms whatever their mood
-        pose = {"shocked": "up", "scared": "up", "angry": "hips", "sad": "limp", "happy": "wave", "smug": "hips"}.get(mood, "stand")
+        pose = {"shocked": "up", "scared": "up", "angry": "hips", "sad": "limp", "smug": "hips"}.get(mood, "stand")
     near = 1                                 # the arm on the side the person faces
     hands = {}
     for sx in (-1, 1):

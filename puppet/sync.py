@@ -324,9 +324,15 @@ PLACES = ((re.compile(r"\bkitchen\b", re.I), ("kitchen",)),
           (re.compile(r"\b(bakery|shop|store|market)\b", re.I), ("shop", "street", "park")))
 
 
+INDOOR = ("kitchen", "classroom", "office", "home")
+OUT_CUE = re.compile(r"\b(?:outside|in front of|out front of|in the street|on the street|down the street|along the street|across the street|in the town square|in the square|on the road)\b", re.I)
+
+
 def _wrong_place(sc):
     text = _blank_quotes(sc.get("narration", ""))
     world, stage = _scene_parts(sc)
+    if OUT_CUE.search(text):                      # "a line stood outside her kitchen": the people are on the street, not inside the room named
+        return ("outside", ("street", "park", "shop")) if stage in INDOOR else None
     wanted = [(rx.search(text).group(0), allowed) for rx, allowed in PLACES if rx.search(text)]
     if len(wanted) != 1:
         return None
@@ -570,6 +576,41 @@ def _direct_place(sc, si, changes):
     changes.append(f"scene {si + 1}: the setting is now the {new} (the narration says {pl[0]}; it was painted as a {stage})")
 
 
+# ------------------------------------------------------------------------------------------ THE NEIGHBOUR LIVES IN ANOTHER BUILDING
+# a neighbour is not in the room of the person next door: unless the narration brings him in, he is shown outdoors in front of his own house
+NEIGHBOUR_ROLES = ("neighbour", "neighbor")
+INSIDE_CUE = re.compile(r"\b(?:came (?:in|into|over|to)|walked in|stepped in|burst in|knocked|visited|inside|into (?:her|his|the|their)|at (?:her|his|the) (?:door|table|counter|stove)|stove|oven|cupboard|sink)\b", re.I)
+
+
+def _direct_neighbour(script, changes):
+    import copy
+    from . import audit as AU
+    for si, sc in enumerate(script.get("scenes", [])):
+        if not isinstance(sc.get("things"), list):
+            continue
+        nb = [h for h in _humans(sc) if h.get("role") in NEIGHBOUR_ROLES]
+        if not nb or any(t.get("id") == "sync_house" for t in sc["things"]):
+            continue
+        text = _blank_quotes(sc.get("narration", ""))
+        world, stage = _scene_parts(sc)
+        if stage in INDOOR and not INSIDE_CUE.search(text) and not any(rx.search(text) and stage in allowed for rx, allowed in PLACES):
+            for new in ("street", "park"):
+                trial = copy.deepcopy(sc)
+                trial["world"] = f"toon_{world}_{new}"
+                if AU.audit_script({"engine": "puppet", "props": script.get("props"), "scenes": [trial]}) == []:
+                    sc["world"] = trial["world"]
+                    changes.append(f"scene {si + 1}: moved outdoors, because the neighbour is not in the room of the person next door")
+                    break
+        if _scene_parts(sc)[1] not in ("street", "park"):
+            continue
+        h = nb[0]
+        x = h.get("x") if isinstance(h.get("x"), (int, float)) else 470.0
+        x = min(x, 400.0)                                          # the camera sees about x 100 to 500: keep the whole building in view, set back behind the people
+        house = {"type": "prop", "id": "sync_house", "item": "house", "x": x, "y": 1150.0, "scale": 0.95, "face": 1, "show": copy.deepcopy(h.get("show", [-0.1]))}
+        sc["things"].insert(0, house)                                    # first in the list: behind everybody
+        changes.append(f"scene {si + 1}: the neighbour stands in front of his own house (a different building)")
+
+
 # ------------------------------------------------------------------------------------------ the two entry points
 # ------------------------------------------------------------------------------------------ CLOTHES
 # a hat, a coat or slippers the narration puts on someone must be on them, in every scene that person is in (a man does not change hats between cuts)
@@ -653,6 +694,7 @@ def autodirect(script):
         _direct_gestures(sc, si, changes)
         _direct_timing(sc, si, changes)
     _direct_cast(script, changes)
+    _direct_neighbour(script, changes)
     _direct_clothes(script, changes)
     _direct_variety([sc for sc in script.get("scenes", []) if isinstance(sc.get("things"), list)], changes, script.get("props"))
     return changes

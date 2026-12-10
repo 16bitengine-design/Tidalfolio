@@ -37,7 +37,7 @@
  "scenes": [
   {
    "narration": "An umbrella opened over a man's head, all by itself. The sky outside was perfectly blue.",
-   "world": "toon_day_home",
+   "world": "toon_day_street",
    "camera": {
     "x": 300,
     "y": 1100,

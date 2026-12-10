@@ -138,3 +138,9 @@ What the narrator names appears on the word that names it, and a gesture happens
 - **Entrances**: `_direct_cast` brings each person in on the word that names them ("the judge"), removes people the narration never mentions, and never leaves an empty stage. First time a role appears it gets a small label ("THE NEIGHBOUR") so unnamed look-alikes are told apart.
 - **Burnt loaves** (`burnt_loaves`) and a **line of people** (`queue`) are real props, triggered by "burned the loaves" / "lined up / queue / line of people".
 - Run `python -m puppet.sync --fix scripts/NNN-*.json` on every new script; the audit gate refuses what it can't show.
+
+## Calm hands, and who lives where
+
+- Hands rest unless the narration gives them something to do. A person who is speaking only lifts the near hand a little on each stressed beat; a happy person no longer waves non-stop; idle hand drift is tiny. Real gestures come only from the narration (`autodirect` gestures).
+- "Outside / in front of her kitchen" puts the scene on the street, not inside the room named.
+- A neighbour is not in the room of the person next door: unless the narration brings him in (came in, stove, cupboard ...), the scene moves to the street or park and he stands in front of his own house (`house` prop). If the audit would break outdoors (a bowl only the kitchen draws), the scene stays indoors.

@@ -201,3 +201,23 @@ if __name__ == "__main__":
         f()
         print("ok  ", f.__name__)
     print(f"\n{len(fns)} passed")
+
+
+def test_hands_rest_unless_the_narration_gives_them_something_to_do():
+    from puppet import vector_people as VP
+    assert VP.resolve_pose("stand", "happy", 0.0, 0.0) == "stand"            # a happy person does not wave non-stop
+    for t in (0.0, 0.7, 1.9, 3.3, 6.1):                                       # a speaker's hands stay near rest, no wandering gestures
+        x, y = VP.hand_target("talk", 1, 50, -260, t, 3, 1, -380, 0.0, 0.0, 0.0)
+        assert abs(x - (50 + 24)) <= 31 and 120 - 34 + -260 - 1 <= y <= -260 + 121
+
+
+def test_people_outside_are_on_the_street_and_the_neighbour_has_his_own_house():
+    scr = {"engine": "puppet", "scenes": [
+        {"narration": "A long line of hungry people stood outside her kitchen.", "world": "toon_day_kitchen", "things": [], "popups": []},
+        {"narration": "The baker waved and her neighbour sighed.", "world": "toon_day_kitchen", "things": [
+            {"type": "human", "id": "baker", "role": "baker", "gender": "female", "x": 130.0, "y": 1240.0, "show": [-0.1, None]},
+            {"type": "human", "id": "neighbour", "role": "neighbour", "gender": "male", "x": 470.0, "y": 1240.0, "show": [-0.1, None]}], "popups": []}]}
+    SY.autodirect(scr)
+    assert SY._scene_parts(scr["scenes"][0])[1] == "street"
+    sc = scr["scenes"][1]
+    assert SY._scene_parts(sc)[1] in ("street", "park") and any(t.get("id") == "sync_house" for t in sc["things"])

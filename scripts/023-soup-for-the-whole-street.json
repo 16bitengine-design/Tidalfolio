@@ -605,6 +605,19 @@
    "things": [
     {
      "type": "prop",
+     "id": "sync_house",
+     "item": "house",
+     "x": 400.0,
+     "y": 1150.0,
+     "scale": 0.95,
+     "face": 1,
+     "show": [
+      "@a neighbor.",
+      null
+     ]
+    },
+    {
+     "type": "prop",
      "id": "bgs3_0",
      "item": "bg_lamp",
      "x": 330.0,
@@ -2324,6 +2337,19 @@
    "things": [
     {
      "type": "prop",
+     "id": "sync_house",
+     "item": "house",
+     "x": 300.0,
+     "y": 1150.0,
+     "scale": 0.95,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ]
+    },
+    {
+     "type": "prop",
      "id": "bgs11_0",
      "item": "bg_lamp",
      "x": 70.0,
@@ -2504,6 +2530,19 @@
     }
    },
    "things": [
+    {
+     "type": "prop",
+     "id": "sync_house",
+     "item": "house",
+     "x": 300.0,
+     "y": 1150.0,
+     "scale": 0.95,
+     "face": 1,
+     "show": [
+      "@neighbor",
+      null
+     ]
+    },
     {
      "type": "prop",
      "id": "bgs12_0",

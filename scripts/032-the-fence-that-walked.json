@@ -236,6 +236,19 @@
    "things": [
     {
      "type": "prop",
+     "id": "sync_house",
+     "item": "house",
+     "x": 400.0,
+     "y": 1150.0,
+     "scale": 0.95,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ]
+    },
+    {
+     "type": "prop",
      "id": "bgs1_0",
      "item": "bg_pine",
      "x": 40.0,
@@ -473,6 +486,19 @@
     "z": 1.5
    },
    "things": [
+    {
+     "type": "prop",
+     "id": "sync_house",
+     "item": "house",
+     "x": 400.0,
+     "y": 1150.0,
+     "scale": 0.95,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ]
+    },
     {
      "type": "prop",
      "id": "bgs2_0",
@@ -838,6 +864,19 @@
     }
    },
    "things": [
+    {
+     "type": "prop",
+     "id": "sync_house",
+     "item": "house",
+     "x": 400.0,
+     "y": 1150.0,
+     "scale": 0.95,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ]
+    },
     {
      "type": "prop",
      "id": "bgs3_0",
@@ -1259,6 +1298,19 @@
    "things": [
     {
      "type": "prop",
+     "id": "sync_house",
+     "item": "house",
+     "x": 400.0,
+     "y": 1150.0,
+     "scale": 0.95,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ]
+    },
+    {
+     "type": "prop",
      "id": "bgs4_0",
      "item": "bg_tree",
      "x": 40.0,
@@ -1647,6 +1699,19 @@
    "things": [
     {
      "type": "prop",
+     "id": "sync_house",
+     "item": "house",
+     "x": 400.0,
+     "y": 1150.0,
+     "scale": 0.95,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ]
+    },
+    {
+     "type": "prop",
      "id": "bgs5_0",
      "item": "bg_pine",
      "x": 40.0,
@@ -1940,6 +2005,19 @@
     }
    },
    "things": [
+    {
+     "type": "prop",
+     "id": "sync_house",
+     "item": "house",
+     "x": 400.0,
+     "y": 1150.0,
+     "scale": 0.95,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ]
+    },
     {
      "type": "prop",
      "id": "bgs6_0",
@@ -2324,6 +2402,19 @@
     }
    },
    "things": [
+    {
+     "type": "prop",
+     "id": "sync_house",
+     "item": "house",
+     "x": 400.0,
+     "y": 1150.0,
+     "scale": 0.95,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ]
+    },
     {
      "type": "prop",
      "id": "bgs7_0",
@@ -2724,6 +2815,19 @@
    "things": [
     {
      "type": "prop",
+     "id": "sync_house",
+     "item": "house",
+     "x": 400.0,
+     "y": 1150.0,
+     "scale": 0.95,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ]
+    },
+    {
+     "type": "prop",
      "id": "bgs8_0",
      "item": "bg_tree",
      "x": 40.0,
@@ -3089,6 +3193,19 @@
     "z": 1.5
    },
    "things": [
+    {
+     "type": "prop",
+     "id": "sync_house",
+     "item": "house",
+     "x": 400.0,
+     "y": 1150.0,
+     "scale": 0.95,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ]
+    },
     {
      "type": "prop",
      "id": "bgs9_0",
@@ -3475,6 +3592,19 @@
     }
    },
    "things": [
+    {
+     "type": "prop",
+     "id": "sync_house",
+     "item": "house",
+     "x": 400.0,
+     "y": 1150.0,
+     "scale": 0.95,
+     "face": 1,
+     "show": [
+      -0.1,
+      null
+     ]
+    },
     {
      "type": "prop",
      "id": "bgs10_0",
