@@ -140,7 +140,11 @@ def fix_cast(cast):
     """Fill in a person's defaults (species "human", gender, age, skin, hair) and fix near-miss values, in place."""
     if not isinstance(cast, dict):
         return cast
+    from . import cast as CAST
     for i, (key, c) in enumerate(cast.items()):
+        if isinstance(c, dict) and (c.get("star") or key in CAST.STARS and not c.get("role")):
+            c.setdefault("star", key if key in CAST.STARS else c.get("star"))
+            CAST.expand(c)                                                     # a lead player: the locked look
         if not isinstance(c, dict) or not (c.get("role") or c.get("species") == "human"):
             continue
         role = PE.norm_role(c.get("role") or key)
@@ -181,6 +185,10 @@ _NOT_NAMES = {"Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"
               "Library", "Bakery", "Market", "School", "Office", "Hospital", "Station", "Street", "Avenue", "Park", "Square", "Hall", "Room", "Floor", "Aisle", "Shelf"}
 
 
+from .cast import NAMES as _STAR_NAMES
+GENRES = ("comic", "fairytale", "drama", "fiction")      # how the narrator tells it (see tts.PROFILES)
+
+
 def personal_names(text):
     """Capitalised words in mid-sentence that look like a person's name (nobody is named on this channel)."""
     found = []
@@ -188,6 +196,8 @@ def personal_names(text):
         before = text[:m.start()].rstrip()
         if not before or before[-1] in '.!?"\u201c\u2018\':' or m.group(0) in _NOT_NAMES:   # a word right after an opening quote starts the speech, it is not a name
             continue
+        if m.group(0) in _STAR_NAMES:
+            continue                                                    # a lead player: the narrator calls them by name
         if before.endswith(("Mr", "Mrs", "Ms", "Dr")):
             found.append(m.group(0))
             continue
@@ -441,8 +451,8 @@ def check_storyboard(sb):
     if not isinstance(sb, dict):
         return ["The storyboard is not a JSON object."]
     cast = sb.get("cast")
-    if not isinstance(cast, dict) or not 1 <= len(cast) <= 4:
-        bad.append("'cast' must be an object with 1 to 4 characters.")
+    if not isinstance(cast, dict) or not 1 <= len(cast) <= 5:
+        bad.append("'cast' must be an object with 1 to 5 characters (at most three on screen at once).")
         cast = {}
     fix_cast(cast)
     for k, c in cast.items():
@@ -464,6 +474,8 @@ def check_storyboard(sb):
         ps = part.get("scenes") if isinstance(part, dict) else None
         bad += _check_scenes(ps, cast, f"part {pi}, ")
         scenes += ps if isinstance(ps, list) else []
+    if sb.get("genre") not in GENRES:
+        bad.append(f"'genre' must be one of {GENRES}: comic (bright, quick, funny), fairytale (slow, warm, wonder), drama (low, tense, serious), fiction (the channel's own steady voice).")
     uw = (sb.get("uncommon_word") or {}).get("word", "")
     alltext = " ".join(s.get("narration", "") for s in scenes)
     if not uw:
@@ -571,6 +583,8 @@ def _actor_things(a, cast, scene, crowd, centre_x, nar_end):
                   eye=CRITTER_EYE_MOOD[mood], brow=brow, mood=mood, action=action, seed=zlib.crc32(who.encode()) % 50)
         if c.get("design"):
             th["design"] = c["design"]
+        if c.get("name"):
+            th["name"] = c["name"]
         if a.get("carry") in ITEMS or a.get("carry") in _ALL_PROPS:
             th["carry"] = a["carry"]
             if a.get("carry_from"):                                       # carried only for a while: from these words until carry_to (then the usual tool again)
@@ -950,7 +964,8 @@ def compile_storyboard(sb, number=None):
             "series_part": {"story": title, "part": pi, "of": n},
             "thumbnail_scene": max(1, min(len(scenes), int(part.get("thumbnail_scene", 2)))),
             "thumbnail_hook": str(part.get("thumbnail_hook") or "").strip().upper()[:22],
-            "voice": {"kokoro": "tidal"}, "theme": CHANNEL_THEME,
+            "voice": ({"kokoro": "tidal", "profile": sb["genre"]} if sb.get("genre") in GENRES else {"kokoro": "tidal"}), "theme": CHANNEL_THEME,
+            **({"genre": sb["genre"]} if sb.get("genre") in GENRES else {}),
             "story": {"lesson": sb["lesson"].strip(), "cause": sb["cause"]},
             "uncommon_word": {"word": word.get("word", ""), "meaning": word.get("meaning", "")} if pi == 1 else {},
             "props": DZ.sanitize_props(sb.get("props")), "scenes": scenes, "youtube": yt, "tiktok": tt})

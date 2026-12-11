@@ -542,7 +542,7 @@
      },
      "design": {
       "keep_role": true,
-      "bottom": "slate",
+      "bottom": "grey",
       "shoes": "white",
       "accent": "navy",
       "top": "coral",
@@ -2508,7 +2508,7 @@
      "seed": 64,
      "design": {
       "keep_role": true,
-      "bottom": "denim",
+      "bottom": "blue",
       "shoes": "brown",
       "accent": "teal",
       "top": "mustard",
@@ -2538,10 +2538,10 @@
      "seed": 63,
      "design": {
       "keep_role": true,
-      "bottom": "forest",
+      "bottom": "green",
       "shoes": "brown",
-      "accent": "plum",
-      "top": "sand",
+      "accent": "purple",
+      "top": "beige",
       "hair_style": "curly"
      }
     },
@@ -2600,7 +2600,7 @@
       "bottom": "cream",
       "shoes": "black",
       "accent": "gold",
-      "top": "burgundy",
+      "top": "maroon",
       "hair_style": "spiky"
      }
     },
@@ -2630,7 +2630,7 @@
       "bottom": "tan",
       "shoes": "brown",
       "accent": "red",
-      "top": "forest",
+      "top": "green",
       "hair_style": "long"
      }
     },

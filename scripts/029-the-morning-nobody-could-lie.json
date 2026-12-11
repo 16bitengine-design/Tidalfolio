@@ -214,7 +214,7 @@
      "x": 130.0,
      "design": {
       "keep_role": true,
-      "bottom": "slate",
+      "bottom": "grey",
       "shoes": "white",
       "accent": "navy"
      }
@@ -279,7 +279,7 @@
      "x": 470.0,
      "design": {
       "keep_role": true,
-      "bottom": "denim",
+      "bottom": "blue",
       "shoes": "white",
       "accent": "sky",
       "top": "crimson"
@@ -566,7 +566,7 @@
      "x": 130.0,
      "design": {
       "keep_role": true,
-      "bottom": "slate",
+      "bottom": "grey",
       "shoes": "white",
       "accent": "navy"
      }
@@ -632,7 +632,7 @@
      "x": 470.0,
      "design": {
       "keep_role": true,
-      "bottom": "denim",
+      "bottom": "blue",
       "shoes": "white",
       "accent": "sky",
       "top": "crimson"
@@ -995,7 +995,7 @@
      "x": 300.0,
      "design": {
       "keep_role": true,
-      "bottom": "indigo",
+      "bottom": "violet",
       "shoes": "white",
       "accent": "pink"
      }
@@ -1212,7 +1212,7 @@
      "x": 130.0,
      "design": {
       "keep_role": true,
-      "bottom": "indigo",
+      "bottom": "violet",
       "shoes": "white",
       "accent": "pink"
      }
@@ -1471,7 +1471,7 @@
      },
      "design": {
       "keep_role": true,
-      "bottom": "denim",
+      "bottom": "blue",
       "shoes": "white",
       "accent": "sky",
       "top": "crimson"
@@ -1539,7 +1539,7 @@
      "x": 470.0,
      "design": {
       "keep_role": true,
-      "bottom": "slate",
+      "bottom": "grey",
       "shoes": "white",
       "accent": "navy"
      }
@@ -1811,7 +1811,7 @@
      "x": 300.0,
      "design": {
       "keep_role": true,
-      "bottom": "denim",
+      "bottom": "blue",
       "shoes": "white",
       "accent": "sky",
       "top": "crimson"
@@ -1879,7 +1879,7 @@
      "x": 470.0,
      "design": {
       "keep_role": true,
-      "bottom": "slate",
+      "bottom": "grey",
       "shoes": "white",
       "accent": "navy"
      }
@@ -2193,7 +2193,7 @@
      "x": 130.0,
      "design": {
       "keep_role": true,
-      "bottom": "slate",
+      "bottom": "grey",
       "shoes": "white",
       "accent": "navy"
      }
@@ -2515,7 +2515,7 @@
      "x": 130.0,
      "design": {
       "keep_role": true,
-      "bottom": "slate",
+      "bottom": "grey",
       "shoes": "white",
       "accent": "navy"
      }
@@ -2599,7 +2599,7 @@
      "x": 470.0,
      "design": {
       "keep_role": true,
-      "bottom": "indigo",
+      "bottom": "violet",
       "shoes": "white",
       "accent": "pink"
      }
@@ -2816,7 +2816,7 @@
      },
      "design": {
       "keep_role": true,
-      "bottom": "slate",
+      "bottom": "grey",
       "shoes": "white",
       "accent": "navy"
      }
@@ -2883,7 +2883,7 @@
      "x": 300.0,
      "design": {
       "keep_role": true,
-      "bottom": "indigo",
+      "bottom": "violet",
       "shoes": "white",
       "accent": "pink"
      }
@@ -3052,7 +3052,7 @@
      "x": 300.0,
      "design": {
       "keep_role": true,
-      "bottom": "slate",
+      "bottom": "grey",
       "shoes": "white",
       "accent": "navy"
      }

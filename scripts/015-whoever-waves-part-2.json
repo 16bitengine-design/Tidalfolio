@@ -125,7 +125,7 @@
      "x": 300.0,
      "design": {
       "keep_role": true,
-      "bottom": "slate",
+      "bottom": "grey",
       "shoes": "white",
       "accent": "navy"
      }
@@ -316,7 +316,7 @@
      "x": 130.0,
      "design": {
       "keep_role": true,
-      "bottom": "denim",
+      "bottom": "blue",
       "shoes": "white",
       "accent": "sky",
       "top": "crimson"
@@ -382,10 +382,10 @@
      "x": 470.0,
      "design": {
       "keep_role": true,
-      "bottom": "indigo",
+      "bottom": "violet",
       "shoes": "white",
       "accent": "pink",
-      "top": "lime",
+      "top": "mint",
       "hair_style": "braids"
      }
     }
@@ -559,7 +559,7 @@
      "x": 300.0,
      "design": {
       "keep_role": true,
-      "bottom": "denim",
+      "bottom": "blue",
       "shoes": "white",
       "accent": "sky",
       "top": "crimson"
@@ -719,7 +719,7 @@
       "bottom": "navy",
       "shoes": "brown",
       "accent": "mustard",
-      "top": "tomato",
+      "top": "red",
       "hair_style": "afro"
      }
     },
@@ -795,7 +795,7 @@
      "x": 470.0,
      "design": {
       "keep_role": true,
-      "bottom": "slate",
+      "bottom": "grey",
       "shoes": "white",
       "accent": "navy"
      }
@@ -958,7 +958,7 @@
      "x": 300.0,
      "design": {
       "keep_role": true,
-      "bottom": "slate",
+      "bottom": "grey",
       "shoes": "white",
       "accent": "navy"
      }
@@ -1103,7 +1103,7 @@
       "bottom": "navy",
       "shoes": "brown",
       "accent": "mustard",
-      "top": "tomato",
+      "top": "red",
       "hair_style": "afro"
      }
     },
@@ -1169,7 +1169,7 @@
      "x": 130.0,
      "design": {
       "keep_role": true,
-      "bottom": "denim",
+      "bottom": "blue",
       "shoes": "white",
       "accent": "sky",
       "top": "crimson"
@@ -1319,7 +1319,7 @@
       "bottom": "navy",
       "shoes": "brown",
       "accent": "mustard",
-      "top": "tomato",
+      "top": "red",
       "hair_style": "afro"
      }
     },
@@ -1384,7 +1384,7 @@
      "x": 300.0,
      "design": {
       "keep_role": true,
-      "bottom": "slate",
+      "bottom": "grey",
       "shoes": "white",
       "accent": "navy"
      }

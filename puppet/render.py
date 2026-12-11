@@ -47,12 +47,14 @@ def _srt_time(t):
 def make_narration(script, scenes, narr_dir, dry):
     import soundfile as sf
     voice = (script.get("voice") or {}).get("kokoro", tts.CHANNEL_VOICE)
+    prof = (script.get("voice") or {}).get("profile") or script.get("genre")
+    prof = prof if prof in tts.PROFILES else None                      # the narrator's colour for this kind of story (comic, fairytale, drama, fiction)
     narr_dir.mkdir(parents=True, exist_ok=True)
     for i, sc in enumerate(scenes):
-        key = hashlib.sha1(f"{voice}|{sc['narration']}|{dry}|w3radio".encode()).hexdigest()[:12]
+        key = hashlib.sha1(f"{voice}|{sc['narration']}|{dry}|w3radio{'|' + prof if prof else ''}".encode()).hexdigest()[:12]
         wav, meta = narr_dir / f"narr_{i:02}.wav", narr_dir / f"narr_{i:02}.json"
         if not (wav.exists() and meta.exists() and json.loads(meta.read_text()).get("key") == key):
-            audio, marks = tts.speak(sc["narration"], voice, dry)
+            audio, marks = tts.speak(sc["narration"], voice, dry, prof)
             sf.write(str(wav), audio, tts.SR)
             meta.write_text(json.dumps({"key": key, "marks": marks, "detail": list(tts.LAST_DETAIL), "dur": len(audio) / tts.SR}))
         m = json.loads(meta.read_text())

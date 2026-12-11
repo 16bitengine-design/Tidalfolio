@@ -381,7 +381,7 @@
       "bottom": "khaki",
       "shoes": "black",
       "accent": "cream",
-      "top": "plum",
+      "top": "purple",
       "hair_style": "afro"
      }
     }
@@ -828,7 +828,7 @@
       "bottom": "cream",
       "shoes": "black",
       "accent": "gold",
-      "top": "burgundy",
+      "top": "maroon",
       "hair_style": "short"
      }
     }
@@ -1127,7 +1127,7 @@
       "bottom": "khaki",
       "shoes": "black",
       "accent": "cream",
-      "top": "plum",
+      "top": "purple",
       "hair_style": "afro"
      }
     }
@@ -1329,7 +1329,7 @@
       "bottom": "khaki",
       "shoes": "black",
       "accent": "cream",
-      "top": "plum",
+      "top": "purple",
       "hair_style": "afro"
      }
     }
@@ -1433,10 +1433,10 @@
      "seed": 64,
      "design": {
       "keep_role": true,
-      "bottom": "indigo",
+      "bottom": "violet",
       "shoes": "white",
       "accent": "pink",
-      "top": "lime",
+      "top": "mint",
       "hair_style": "short"
      }
     },
@@ -1463,7 +1463,7 @@
      "seed": 63,
      "design": {
       "keep_role": true,
-      "bottom": "slate",
+      "bottom": "grey",
       "shoes": "white",
       "accent": "navy",
       "top": "coral",
@@ -1493,7 +1493,7 @@
      "seed": 62,
      "design": {
       "keep_role": true,
-      "bottom": "denim",
+      "bottom": "blue",
       "shoes": "brown",
       "accent": "teal",
       "top": "mustard"
@@ -1522,10 +1522,10 @@
      "seed": 61,
      "design": {
       "keep_role": true,
-      "bottom": "forest",
+      "bottom": "green",
       "shoes": "brown",
-      "accent": "plum",
-      "top": "sand",
+      "accent": "purple",
+      "top": "beige",
       "hair_style": "spiky"
      }
     },
@@ -2358,7 +2358,7 @@
       "bottom": "khaki",
       "shoes": "black",
       "accent": "cream",
-      "top": "plum",
+      "top": "purple",
       "hair_style": "afro"
      }
     }
@@ -3066,7 +3066,7 @@
       "bottom": "tan",
       "shoes": "brown",
       "accent": "red",
-      "top": "forest",
+      "top": "green",
       "hair_style": "afro"
      }
     }

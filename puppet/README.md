@@ -149,3 +149,9 @@ What the narrator names appears on the word that names it, and a gesture happens
 
 - "A long line of people / queue / lined up" draws five real people (same characters as the cast: mother, father, grandfather, student, passer-by), one behind the other, entering on the word. Never a prop of shapes.
 - `_direct_wardrobe`: every person without a writer's own design gets `{"keep_role": true, top, bottom, shoes, accent, hair_style}` from the `WARDROBE` palette, shifted by the story number so neighbouring stories never dress alike and nobody in a story matches anybody else. `keep_role` recolours the job's own outfit (the baker keeps the chef's hat and apron, the judge keeps the robe) instead of replacing it. A writer's own `design` is left alone.
+
+## Lead cast and the narrator's genres
+
+- `puppet/cast.py`: five recurring lead players with a name, a personality and a locked look: **Mara** (hero), **Tomas** (trickster), **Bram** (mentor), **Ines** (rival), **Pip** (child). A story's cast just says `{"mara": {"star": "Mara"}}`. The narrator calls them by name (the "no personal names" check allows these five), their name appears as a small label the first time they walk in, and `_direct_wardrobe` never changes them. Their mood still picks the pose, and the scene gives the place, light and camera. Everybody else is still named by role and dresses differently every story.
+- A story has a top-level `"genre"`: `comic`, `fairytale`, `drama` or `fiction`. `tts.PROFILES` gives each its own voice blend, pitch, warmth and breathing space (pace is still one speed per story), so the narrator sounds like he is choosing the feeling. The writer prompt asks for a genre and for lead players.
+- Colours must be names the designer knows (`design.NAMES`); a test guards the wardrobe and the stars.
