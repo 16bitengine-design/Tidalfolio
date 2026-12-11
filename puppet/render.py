@@ -74,7 +74,10 @@ def plan_timing(scenes):
         scenes[0]["_lead"] = OPEN_LEAD
     t = 0.0
     for sc in scenes:
-        sc["_D"] = sc["_au"] + _lead(sc) + TAIL + (END_CARD if sc.get("end_card") else 0.0)
+        tail = TAIL
+        if sc.get("noir") is not None:                  # parables run back to back: no pause between pictures
+            sc["_lead"], tail = 0.05, 0.14
+        sc["_D"] = sc["_au"] + _lead(sc) + tail + (END_CARD if sc.get("end_card") else 0.0)
         sc["_start"] = t
         t += sc["_D"]
     return t
@@ -124,6 +127,17 @@ def frame(gt, with_text=True):
     E.C.cx, E.C.cy, E.C.z = E.W / 2, E.H / 2, 1.0
     from PIL import Image
     img = Image.new("RGB", (E.W, E.H), (0, 0, 0))
+    if E.LOOK.get("noir"):
+        from . import noir
+        noir.draw_scene(img, sc, u, D, ctx)
+        i = scenes.index(sc)
+        if with_text and u < _lead(sc) + sc["_au"] + 0.5:
+            noir.captions(img, spoken_words(scenes, i), u, (sc.get("noir") or {}).get("key", []))
+        img = img.resize((OUT_W, OUT_H), Image.LANCZOS)
+        tail = _JOB.get("total", 1e9) - gt
+        if tail < FADE_OUT:
+            img = Image.eval(img, lambda v, k=max(0.0, tail / FADE_OUT): int(v * k))
+        return img
     dsl.draw_scene(img, sc, u, D, ctx)
     img = E.finish(img)                            # paper grain + vignette
     tone = sc.get("tone", "calm")                  # colour, light, mist and tremble that carry the scene's tone (captions stay clean)
@@ -247,7 +261,7 @@ def render_stills(script_path, times, outdir):
     _DZ.PROPS = _DZ.with_builtins(script.get("props"))      # built-in props plus the objects the story's writer designed
     V_.STYLE = script.get("style", "classic"); VP.set_character_look(script.get("character_look", "classic"))        # "classic": soft shading, squash and stretch, painterly backgrounds; "flat": the earlier plain vector look
     ctx = type("Ctx", (), {})()
-    ctx.worlds, ctx.nt, ctx.script = ({} if script.get("look") == "vector" else worlds.bake_for(script)), narration_time(scenes), script
+    ctx.worlds, ctx.nt, ctx.script = ({} if script.get("look") in ("vector", "noir") else worlds.bake_for(script)), narration_time(scenes), script
     _JOB.update(scenes=scenes, ctx=ctx)
     for i, sc in enumerate(scenes):
         for t in times:
@@ -284,7 +298,7 @@ def render_script(script_path, dry=False, workers=None):
     _DZ.PROPS = _DZ.with_builtins(script.get("props"))      # built-in props plus the objects the story's writer designed
     V_.STYLE = script.get("style", "classic"); VP.set_character_look(script.get("character_look", "classic"))        # "classic": soft shading, squash and stretch, painterly backgrounds; "flat": the earlier plain vector look
     ctx = type("Ctx", (), {})()
-    ctx.worlds, ctx.nt, ctx.script = ({} if script.get("look") == "vector" else worlds.bake_for(script)), nt, script
+    ctx.worlds, ctx.nt, ctx.script = ({} if script.get("look") in ("vector", "noir") else worlds.bake_for(script)), nt, script
     _JOB.update(scenes=scenes, ctx=ctx, total=total)
 
     print("[3/5] music", flush=True)
