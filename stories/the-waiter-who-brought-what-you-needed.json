@@ -1,0 +1,360 @@
+{
+ "title": "The Waiter Who Brought What You Needed",
+ "lesson": "People often need something different from what they ask for, and noticing is a kind of love.",
+ "cause": "believed",
+ "uncommon_word": {
+  "word": "perceptive",
+  "meaning": "quick to notice what others feel or need"
+ },
+ "tone": "warm comedy that turns tender",
+ "tone_arc": [
+  "playful, puzzled, tender, joyful"
+ ],
+ "planted_detail": "Every order he writes down, he tears in half and drops into his apron pocket.",
+ "twist": "The waiter never reads the orders; he reads the people.",
+ "outline": [
+  "A waiter ignores every order and brings each customer what they need, until the one who needs nothing comes."
+ ],
+ "youtube": {
+  "description": "A waiter brings every customer something they never ordered, and every time it is exactly right. A warm, funny story about noticing people.",
+  "tags": [
+   "short story",
+   "funny stories",
+   "everyday life",
+   "animated story",
+   "storytelling",
+   "heartwarming",
+   "cartoon story",
+   "waiter",
+   "kindness"
+  ],
+  "pinned_comment": "What is something you needed that you never knew how to ask for?"
+ },
+ "tiktok": {
+  "caption": "He never brought what they ordered. It was always what they needed.",
+  "hashtags": [
+   "#storytime",
+   "#funnystories",
+   "#heartwarming",
+   "#animatedstory",
+   "#tidalfolio"
+  ]
+ },
+ "cast": {
+  "waiter": {
+   "role": "waiter",
+   "gender": "male",
+   "age": "adult",
+   "skin": "brown",
+   "hair": "black",
+   "extras": [
+    "mustache"
+   ]
+  },
+  "grumpy man": {
+   "role": "boss",
+   "gender": "male",
+   "age": "adult",
+   "skin": "light",
+   "hair": "grey",
+   "extras": []
+  },
+  "grandmother": {
+   "role": "grandmother",
+   "gender": "female",
+   "age": "elder",
+   "skin": "fair",
+   "hair": "white",
+   "extras": [
+    "glasses"
+   ]
+  },
+  "student": {
+   "role": "student",
+   "gender": "female",
+   "age": "adult",
+   "skin": "tan",
+   "hair": "brown",
+   "extras": []
+  }
+ },
+ "parts": [
+  {
+   "thumbnail_scene": 6,
+   "thumbnail_hook": "NOTHING?",
+   "scenes": [
+    {
+     "narration": "In a little cafe on the corner, a waiter wrote down every order, tore the paper in half, and brought something else entirely.",
+     "world": "day",
+     "stage": "shop",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "waiter",
+       "at": "ground_left",
+       "mood": "smug",
+       "action": "stand",
+       "carry": "tray"
+      },
+      {
+       "who": "grumpy man",
+       "at": "ground_right",
+       "mood": "angry",
+       "action": "hips"
+      }
+     ],
+     "popups": [
+      {
+       "text": "WRONG ORDER?",
+       "kind": "bubble",
+       "at": "brought something else",
+       "near": "grumpy man"
+      }
+     ],
+     "camera": "push_in"
+    },
+    {
+     "narration": "A grumpy man ordered the strongest drink in the house. The waiter set down a tall glass of cold water and a quiet smile.",
+     "world": "day",
+     "stage": "shop",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "waiter",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "offer",
+       "carry": "cup"
+      },
+      {
+       "who": "grumpy man",
+       "at": "ground_right",
+       "mood": "angry",
+       "action": "point"
+      }
+     ],
+     "popups": [
+      {
+       "text": "I ORDERED STRONG!",
+       "kind": "burst",
+       "at": "strongest drink",
+       "near": "grumpy man"
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "The man drank it anyway. He had not slept for three days, and the water was the first kind thing that had happened to him all week.",
+     "world": "dusk",
+     "stage": "shop",
+     "tone": "tender",
+     "actors": [
+      {
+       "who": "grumpy man",
+       "at": "ground_right",
+       "mood": "sleepy",
+       "action": "hugself",
+       "carry": "cup"
+      },
+      {
+       "who": "waiter",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "stand"
+      }
+     ],
+     "camera": "pan_right"
+    },
+    {
+     "narration": "A student ordered a huge slice of cake. The waiter brought her a notebook and a plain glass of milk.",
+     "world": "day",
+     "stage": "shop",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "student",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "point"
+      },
+      {
+       "who": "waiter",
+       "at": "ground_left",
+       "mood": "smug",
+       "action": "place",
+       "carry": "notebook"
+      }
+     ],
+     "popups": [
+      {
+       "text": "WHERE IS MY CAKE?",
+       "kind": "bubble",
+       "at": "huge slice of cake",
+       "near": "student"
+      }
+     ],
+     "camera": "pull_back"
+    },
+    {
+     "narration": "She stared at the notebook. Then she remembered the speech she was afraid to write, and the milk helped her to begin.",
+     "world": "dusk",
+     "stage": "shop",
+     "tone": "tender",
+     "actors": [
+      {
+       "who": "student",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "think",
+       "carry": "notebook"
+      },
+      {
+       "who": "waiter",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "wave"
+      }
+     ],
+     "camera": "pan_left"
+    },
+    {
+     "narration": "Customers whispered. Was the waiter mad? Was he magic? The owner of the cafe watched him closely, with her arms crossed.",
+     "world": "dusk",
+     "stage": "shop",
+     "tone": "tense",
+     "actors": [
+      {
+       "who": "waiter",
+       "at": "ground_left",
+       "mood": "neutral",
+       "action": "stand"
+      },
+      {
+       "who": "grandmother",
+       "at": "ground_right",
+       "mood": "neutral",
+       "action": "hips"
+      }
+     ],
+     "popups": [
+      {
+       "text": "IS HE MAGIC?",
+       "kind": "bubble",
+       "at": "Was he magic",
+       "near": "grandmother"
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "An old woman sat down last of all, and the waiter brought her nothing. He only pulled out a seat, and sat with her for a while.",
+     "world": "dusk",
+     "stage": "shop",
+     "tone": "tender",
+     "actors": [
+      {
+       "who": "grandmother",
+       "at": "ground_right",
+       "mood": "sad",
+       "action": "clasp"
+      },
+      {
+       "who": "waiter",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "stand"
+      }
+     ],
+     "popups": [
+      {
+       "text": "NOTHING?",
+       "kind": "bubble",
+       "at": "brought her nothing",
+       "near": "grandmother"
+      }
+     ],
+     "silence_before": "brought her nothing",
+     "camera": "push_in"
+    },
+    {
+     "narration": "She cried a little, because it was the first time in a year that anyone had asked how she was, and then waited for the answer.",
+     "world": "dusk",
+     "stage": "shop",
+     "tone": "tender",
+     "actors": [
+      {
+       "who": "grandmother",
+       "at": "ground_right",
+       "mood": "sad",
+       "action": "wipe"
+      },
+      {
+       "who": "waiter",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "offer"
+      }
+     ],
+     "camera": "push_in"
+    },
+    {
+     "narration": "The owner uncrossed her arms. She said it was the most perceptive waiting she had ever seen, and she gave him the menu to rewrite.",
+     "world": "night",
+     "stage": "shop",
+     "tone": "joyful",
+     "actors": [
+      {
+       "who": "grandmother",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "wave"
+      },
+      {
+       "who": "waiter",
+       "at": "ground_left",
+       "mood": "shocked",
+       "action": "cheer",
+       "carry": "tray"
+      }
+     ],
+     "popups": [
+      {
+       "text": "A NEW MENU!",
+       "kind": "burst",
+       "at": "rewrite",
+       "near": "waiter"
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "The new menu had only one line. It asked each guest how they were, and promised to bring the rest.",
+     "world": "night",
+     "stage": "shop",
+     "tone": "joyful",
+     "actors": [
+      {
+       "who": "waiter",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "cheer"
+      },
+      {
+       "who": "student",
+       "at": "ground_mid",
+       "mood": "happy",
+       "action": "wave"
+      },
+      {
+       "who": "grumpy man",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "wave"
+      }
+     ],
+     "camera": "pan_right"
+    }
+   ]
+  }
+ ]
+}

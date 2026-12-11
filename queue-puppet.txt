@@ -44,3 +44,9 @@
 031-the-toll-of-one-story.json
 032-the-fence-that-walked.json
 033-the-slowest-collector.json
+034-the-waiter-who-brought-what-you-needed.json
+035-the-teacher-who-gave-everyone-an-a.json
+036-the-mail-carrier-with-one-last-letter.json
+037-the-boy-who-sold-quiet.json
+038-the-painter-who-only-had-grey.json
+039-the-tourist-who-lost-her-map.json

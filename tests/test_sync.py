@@ -235,3 +235,8 @@ def test_people_outside_are_on_the_street_and_the_neighbour_has_his_own_house():
     assert SY._scene_parts(scr["scenes"][0])[1] == "street"
     sc = scr["scenes"][1]
     assert SY._scene_parts(sc)[1] in ("street", "park") and any(t.get("id") == "sync_house" for t in sc["things"])
+
+
+def test_a_hopping_person_can_still_get_a_label():
+    scr = _script("The judge laughed. Then the neighbour hopped for joy.", [dict(_human("judge"), id="judge"), dict(_human("neighbour"), id="neighbour", y={"base": 1240.0, "sin": {"amp": -50, "rate": 9}})])
+    SY.autodirect(scr)                                                                 # used to crash: the label read y as a number

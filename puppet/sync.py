@@ -30,6 +30,14 @@ def _blank_quotes(text):
     return re.sub(r'"[^"]*("|$)', lambda m: " " * len(m.group(0)), t)
 
 
+def _y0(h):
+    """where a person stands vertically at the start (a hopping person's y is a recipe with a base)"""
+    y = h.get("y", 1240)
+    if isinstance(y, dict):
+        y = y.get("base", 1240)
+    return float(y) if isinstance(y, (int, float)) else 1240.0
+
+
 def _uniq(nar, i):
     """a few words of the narration starting at i that find() locates at i (so a timed @phrase means exactly that place)"""
     while i < len(nar) and not nar[i].isalnum():
@@ -547,7 +555,7 @@ def _direct_cast(script, changes):
                 s_ = float(h.get("scale", 1.0) or 1.0)
                 above = 450 * s_ * (0.72 if h.get("age") == "child" else 1.0)
                 sc.setdefault("popups", []).append({"text": label, "at": "@" + _uniq(nar, idx), "dur": 2.0, "size": 38,
-                    "x": round(max(130.0, min(480.0, _x0(h)))), "y": round(float(h.get("y", 1240)) + 90), "shape": "bubble"})
+                    "x": round(max(130.0, min(480.0, _x0(h)))), "y": round(_y0(h) + 90), "shape": "bubble"})
                 changes.append(f"scene {si + 1}: a label '{label}' marks who the {h.get('role')} is the first time they are named")
         prev = {h.get("id") for h in _humans(sc)}
         seen |= {_identity(h) for h in _humans(sc)}

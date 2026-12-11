@@ -1,0 +1,358 @@
+{
+ "title": "The Painter Who Only Had Grey",
+ "lesson": "Other people can add the colour you cannot find alone.",
+ "cause": "believed",
+ "uncommon_word": {
+  "word": "vivid",
+  "meaning": "bright and full of life"
+ },
+ "tone": "gentle comedy that turns bright",
+ "tone_arc": [
+  "sad, playful, tender, joyful"
+ ],
+ "planted_detail": "Every morning the painter wipes his brush on his sleeve, and the sleeve is the only colourful thing he owns.",
+ "twist": "The colours were in the children all along.",
+ "outline": [
+  "A painter who can only buy grey paint is joined by children who bring every colour from home."
+ ],
+ "youtube": {
+  "description": "A painter has only grey, and the whole town is grey with him. A gentle, funny story about colour, children and sharing.",
+  "tags": [
+   "short story",
+   "funny stories",
+   "everyday life",
+   "animated story",
+   "storytelling",
+   "heartwarming",
+   "cartoon story",
+   "painter",
+   "colour"
+  ],
+  "pinned_comment": "What colour would you add to your town?"
+ },
+ "tiktok": {
+  "caption": "He only had grey paint, until the children showed up.",
+  "hashtags": [
+   "#storytime",
+   "#heartwarming",
+   "#twist",
+   "#animatedstory",
+   "#tidalfolio"
+  ]
+ },
+ "cast": {
+  "painter": {
+   "role": "painter",
+   "gender": "male",
+   "age": "adult",
+   "skin": "light",
+   "hair": "brown",
+   "extras": [
+    "mustache"
+   ]
+  },
+  "girl": {
+   "role": "girl",
+   "gender": "female",
+   "age": "child",
+   "skin": "tan",
+   "hair": "black",
+   "extras": []
+  },
+  "boy": {
+   "role": "boy",
+   "gender": "male",
+   "age": "child",
+   "skin": "dark",
+   "hair": "black",
+   "extras": []
+  },
+  "shopkeeper": {
+   "role": "shopkeeper",
+   "gender": "male",
+   "age": "adult",
+   "skin": "fair",
+   "hair": "grey",
+   "extras": []
+  }
+ },
+ "parts": [
+  {
+   "thumbnail_scene": 6,
+   "thumbnail_hook": "GOLD DOG",
+   "scenes": [
+    {
+     "narration": "A painter lived in a grey little town, and he had exactly one tube of paint left. It was grey.",
+     "world": "dusk",
+     "stage": "street",
+     "tone": "sad",
+     "actors": [
+      {
+       "who": "painter",
+       "at": "ground_left",
+       "mood": "sad",
+       "action": "hold",
+       "carry": "brush"
+      }
+     ],
+     "popups": [
+      {
+       "text": "ONLY GREY?",
+       "kind": "bubble",
+       "at": "one tube of paint",
+       "near": "painter"
+      }
+     ],
+     "camera": "push_in"
+    },
+    {
+     "narration": "He asked the shopkeeper for red. The shopkeeper shook his head. Red had run out, and so had blue, and yellow, and every colour you can name.",
+     "world": "dusk",
+     "stage": "shop",
+     "tone": "sad",
+     "actors": [
+      {
+       "who": "painter",
+       "at": "ground_left",
+       "mood": "sad",
+       "action": "reach"
+      },
+      {
+       "who": "shopkeeper",
+       "at": "ground_right",
+       "mood": "sad",
+       "action": "shrug"
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "So he painted what he had. A grey sky, a grey road, a grey dog asleep on a grey step.",
+     "world": "day",
+     "stage": "street",
+     "tone": "sad",
+     "actors": [
+      {
+       "who": "painter",
+       "at": "ground_left",
+       "mood": "neutral",
+       "action": "stand",
+       "carry": "brush"
+      }
+     ],
+     "props": [
+      {
+       "item": "bg_dog",
+       "at": "ground_right",
+       "size": 1.0
+      }
+     ],
+     "camera": "pan_right"
+    },
+    {
+     "narration": "Nobody looked twice. The town was so grey that his work could not be told apart from the place.",
+     "world": "day",
+     "stage": "park",
+     "tone": "sad",
+     "actors": [
+      {
+       "who": "painter",
+       "at": "ground_left",
+       "mood": "sad",
+       "action": "facepalm",
+       "carry": "brush"
+      },
+      {
+       "who": "shopkeeper",
+       "at": "ground_right",
+       "mood": "neutral",
+       "action": "stand"
+      }
+     ],
+     "popups": [
+      {
+       "text": "NOBODY NOTICED",
+       "kind": "bubble",
+       "at": "could not be told apart",
+       "near": "painter"
+      }
+     ],
+     "camera": "pull_back"
+    },
+    {
+     "narration": "Then a little girl stopped and tugged at his sleeve. She said, \"You forgot the colours,\" and she held out her hands, covered in gold and pink.",
+     "world": "day",
+     "stage": "park",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "girl",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "offer"
+      },
+      {
+       "who": "painter",
+       "at": "ground_left",
+       "mood": "shocked",
+       "action": "stand",
+       "carry": "brush"
+      }
+     ],
+     "popups": [
+      {
+       "text": "YOU FORGOT COLOURS",
+       "kind": "bubble",
+       "at": "forgot the colours",
+       "near": "girl"
+      }
+     ],
+     "camera": "pan_left"
+    },
+    {
+     "narration": "She had been playing with finger paints at school. A boy came running behind her with blue up to his elbows, and then a whole line of children followed.",
+     "world": "day",
+     "stage": "park",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "girl",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "cheer"
+      },
+      {
+       "who": "boy",
+       "at": "ground_mid",
+       "mood": "happy",
+       "action": "hop"
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "The painter gave each of them a brush. They did not ask what to paint. They painted the road, and the walls, and the grey dog, bright gold.",
+     "world": "sunset",
+     "stage": "street",
+     "tone": "joyful",
+     "actors": [
+      {
+       "who": "boy",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "cheer",
+       "carry": "brush"
+      },
+      {
+       "who": "girl",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "hop",
+       "carry": "brush"
+      },
+      {
+       "who": "painter",
+       "at": "ground_mid",
+       "mood": "happy",
+       "action": "stand"
+      }
+     ],
+     "popups": [
+      {
+       "text": "GOLD DOG!",
+       "kind": "burst",
+       "at": "bright gold",
+       "near": "boy"
+      }
+     ],
+     "props": [
+      {
+       "item": "bg_dog",
+       "at": "ground_mid",
+       "size": 1.0
+      }
+     ],
+     "camera": "push_in"
+    },
+    {
+     "narration": "By evening the street was vivid. The shopkeeper stepped outside, blinked, and laughed so hard that he had to sit on his own steps.",
+     "world": "sunset",
+     "stage": "street",
+     "tone": "joyful",
+     "actors": [
+      {
+       "who": "shopkeeper",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "laugh"
+      },
+      {
+       "who": "painter",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "cheer"
+      }
+     ],
+     "camera": "push_in"
+    },
+    {
+     "narration": "The painter looked at the one tube of grey, still in his pocket, and he understood. Grey was only the colour you needed to make everything else shine.",
+     "world": "dusk",
+     "stage": "street",
+     "tone": "tender",
+     "actors": [
+      {
+       "who": "painter",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "think",
+       "carry": "brush"
+      },
+      {
+       "who": "girl",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "wave"
+      }
+     ],
+     "popups": [
+      {
+       "text": "GREY WAS ENOUGH",
+       "kind": "bubble",
+       "at": "only the colour",
+       "near": "painter"
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "From then on, every child in the town brought a little colour to school, and the painter taught them all, with his one grey tube.",
+     "world": "day",
+     "stage": "park",
+     "tone": "joyful",
+     "actors": [
+      {
+       "who": "painter",
+       "at": "ground_mid",
+       "mood": "happy",
+       "action": "talk"
+      },
+      {
+       "who": "girl",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "wave"
+      },
+      {
+       "who": "boy",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "wave"
+      }
+     ],
+     "camera": "pan_right"
+    }
+   ]
+  }
+ ]
+}

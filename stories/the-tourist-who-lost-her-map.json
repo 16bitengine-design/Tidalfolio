@@ -1,0 +1,344 @@
+{
+ "title": "The Tourist Who Lost Her Map",
+ "lesson": "The detour is often the destination.",
+ "cause": "believed",
+ "uncommon_word": {
+  "word": "serene",
+  "meaning": "calm, bright and untroubled"
+ },
+ "tone": "light comedy that turns warm",
+ "tone_arc": [
+  "playful, anxious, funny, tender, joyful"
+ ],
+ "planted_detail": "Every person she asks points in a different direction, and every direction is right.",
+ "twist": "She never reaches the famous tower. She reaches a dinner table instead.",
+ "outline": [
+  "A tourist loses her map and is sent in circles by kind strangers, ending up at a street party instead of the famous view."
+ ],
+ "youtube": {
+  "description": "A tourist drops her map into a pond and asks the whole town for directions. A funny, warm story about getting lost on purpose.",
+  "tags": [
+   "short story",
+   "funny stories",
+   "everyday life",
+   "animated story",
+   "storytelling",
+   "heartwarming",
+   "cartoon story",
+   "tourist",
+   "travel"
+  ],
+  "pinned_comment": "What is the best place you ever got lost in?"
+ },
+ "tiktok": {
+  "caption": "She lost her map and found the best day of her trip.",
+  "hashtags": [
+   "#storytime",
+   "#funnystories",
+   "#heartwarming",
+   "#animatedstory",
+   "#tidalfolio"
+  ]
+ },
+ "cast": {
+  "tourist": {
+   "role": "tourist",
+   "gender": "female",
+   "age": "adult",
+   "skin": "fair",
+   "hair": "red",
+   "extras": [
+    "glasses"
+   ]
+  },
+  "fisherman": {
+   "role": "fisherman",
+   "gender": "male",
+   "age": "elder",
+   "skin": "tan",
+   "hair": "white",
+   "extras": [
+    "mustache"
+   ]
+  },
+  "baker": {
+   "role": "baker",
+   "gender": "female",
+   "age": "adult",
+   "skin": "brown",
+   "hair": "black",
+   "extras": []
+  },
+  "taxi driver": {
+   "role": "taxi driver",
+   "gender": "male",
+   "age": "adult",
+   "skin": "dark",
+   "hair": "black",
+   "extras": []
+  }
+ },
+ "parts": [
+  {
+   "thumbnail_scene": 6,
+   "thumbnail_hook": "LOST AND FOUND",
+   "scenes": [
+    {
+     "narration": "A tourist arrived in a small seaside town with one plan. She would see the famous view from the top of the hill, and then go home.",
+     "world": "dawn",
+     "stage": "street",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "tourist",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "point",
+       "carry": "map"
+      }
+     ],
+     "popups": [
+      {
+       "text": "TO THE VIEW!",
+       "kind": "bubble",
+       "at": "famous view",
+       "near": "tourist"
+      }
+     ],
+     "camera": "push_in"
+    },
+    {
+     "narration": "But as she stood on the edge of the pond, a gust of wind took her map, and dropped it with a splash.",
+     "world": "day",
+     "stage": "park",
+     "tone": "tense",
+     "actors": [
+      {
+       "who": "tourist",
+       "at": "ground_left",
+       "mood": "shocked",
+       "action": "reach",
+       "carry": "map"
+      }
+     ],
+     "popups": [
+      {
+       "text": "MY MAP!",
+       "kind": "burst",
+       "at": "gust of wind",
+       "near": "tourist"
+      }
+     ],
+     "props": [
+      {
+       "item": "pond",
+       "at": "ground_right",
+       "size": 1.0
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "A fisherman said, \"The hill is that way,\" and he pointed left. Then he went back to his rod, and caught nothing at all.",
+     "world": "day",
+     "stage": "park",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "fisherman",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "point"
+      },
+      {
+       "who": "tourist",
+       "at": "ground_left",
+       "mood": "neutral",
+       "action": "stand"
+      }
+     ],
+     "camera": "pan_right"
+    },
+    {
+     "narration": "She followed his finger and found a baker, who said the hill was in the other direction, and gave her a warm roll to keep her going.",
+     "world": "day",
+     "stage": "shop",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "baker",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "offer",
+       "carry": "baguette"
+      },
+      {
+       "who": "tourist",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "point"
+      }
+     ],
+     "popups": [
+      {
+       "text": "THE OTHER WAY?",
+       "kind": "bubble",
+       "at": "other direction",
+       "near": "tourist"
+      }
+     ],
+     "camera": "pull_back"
+    },
+    {
+     "narration": "A taxi driver offered a ride. He drove her in a wide circle, and dropped her off exactly where she had started.",
+     "world": "dusk",
+     "stage": "street",
+     "tone": "playful",
+     "actors": [
+      {
+       "who": "taxi driver",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "wave"
+      },
+      {
+       "who": "tourist",
+       "at": "ground_left",
+       "mood": "dizzy",
+       "action": "hugself"
+      }
+     ],
+     "popups": [
+      {
+       "text": "SAME PLACE!",
+       "kind": "burst",
+       "at": "wide circle",
+       "near": "tourist"
+      }
+     ],
+     "camera": "pan_left"
+    },
+    {
+     "narration": "Every person was kind, and every person pointed somewhere new. By evening her feet hurt, and the sun was going down.",
+     "world": "sunset",
+     "stage": "street",
+     "tone": "sad",
+     "actors": [
+      {
+       "who": "tourist",
+       "at": "ground_left",
+       "mood": "sad",
+       "action": "clasp"
+      },
+      {
+       "who": "fisherman",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "point"
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "She sat on the steps of a house, ready to give up. Then she heard laughing, and music, and the smell of a hundred good dinners.",
+     "world": "sunset",
+     "stage": "street",
+     "tone": "tender",
+     "actors": [
+      {
+       "who": "tourist",
+       "at": "ground_left",
+       "mood": "shocked",
+       "action": "think"
+      }
+     ],
+     "popups": [
+      {
+       "text": "WHAT IS THAT?",
+       "kind": "bubble",
+       "at": "smell of a hundred",
+       "near": "tourist"
+      }
+     ],
+     "silence_before": "the smell of a hundred",
+     "camera": "push_in"
+    },
+    {
+     "narration": "The whole town was having a street party. The baker waved her over, the fisherman pulled out a seat, and the driver found her a warm dinner.",
+     "world": "night",
+     "stage": "street",
+     "tone": "joyful",
+     "actors": [
+      {
+       "who": "baker",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "beckon"
+      },
+      {
+       "who": "fisherman",
+       "at": "ground_mid",
+       "mood": "happy",
+       "action": "wave"
+      },
+      {
+       "who": "tourist",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "stand"
+      }
+     ],
+     "camera": "push_in"
+    },
+    {
+     "narration": "The famous view, they told her, was best seen in the morning. Tonight she was a guest, and guests never needed directions.",
+     "world": "night",
+     "stage": "street",
+     "tone": "tender",
+     "actors": [
+      {
+       "who": "fisherman",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "talk"
+      },
+      {
+       "who": "tourist",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "laugh"
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "She stayed three days. She never saw the hill, but she wrote home that it was the most serene trip of her life.",
+     "world": "day",
+     "stage": "park",
+     "tone": "joyful",
+     "actors": [
+      {
+       "who": "tourist",
+       "at": "ground_mid",
+       "mood": "happy",
+       "action": "cheer"
+      },
+      {
+       "who": "baker",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "wave"
+      },
+      {
+       "who": "taxi driver",
+       "at": "ground_right",
+       "mood": "happy",
+       "action": "wave"
+      }
+     ],
+     "camera": "pan_right"
+    }
+   ]
+  }
+ ]
+}
