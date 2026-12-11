@@ -261,3 +261,17 @@ def test_hands_rest_unless_the_narration_says_the_gesture():
     hs = {t["id"]: t for t in scr["scenes"][0]["things"] if t.get("type") == "human"}
     assert hs["judge"]["action"] == "stand"                                              # the narration never says he clasps anything
     assert hs["baker"]["action"] == "stand" or (isinstance(hs["baker"]["action"], dict) and hs["baker"]["action"]["step"][0][1] == "stand")   # no cheering the whole scene
+
+
+def test_noir_frame_draws_and_captions_have_a_gold_word():
+    from puppet import noir, engine as E
+    from PIL import Image
+    E.set_look("noir")
+    img = Image.new("RGB", (E.W, E.H))
+    ctx = type("C", (), {"nt": staticmethod(lambda i, p: 0.5)})()
+    sc = {"_i": 0, "_start": 0.0, "noir": {"set": "pit", "cast": [{"k": "man", "act": "dig"}, {"k": "crowd", "n": 5}, {"k": "eye"}, {"k": "ring", "face": True}],
+                                          "card": {"kind": "counter", "seq": ["DAY 1", "DAY 2"]}}}
+    noir.draw_scene(img, sc, 1.0, 3.0, ctx)
+    assert img.getbbox() is not None
+    assert noir.keyword(["THE", "SPECK", "OF"], set()) == 1
+    assert noir.keyword(["THE", "HOLE"], {"the"}) == 0

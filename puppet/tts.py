@@ -72,6 +72,8 @@ PROFILES = {
     "fiction":   dict(blend=CHANNEL_BLEND, speed=0.82, pitch=-0.5, bass=3.0, presence=2.5, sent_gap=0.50, short_gap=0.70, clause_gap=0.14),   # the channel's own voice
     "comic":     dict(blend=(("bm_lewis", 0.4), ("am_michael", 0.4), ("am_puck", 0.2)), speed=0.90, pitch=0.3, bass=2.0, presence=3.5, sent_gap=0.38, short_gap=0.50, clause_gap=0.10),
     "fairytale": dict(blend=(("bm_fable", 0.6), ("bm_george", 0.4)), speed=0.80, pitch=-0.2, bass=2.5, presence=1.5, sent_gap=0.50, short_gap=0.70, clause_gap=0.16),
+    "sweet":     dict(blend=(("bm_fable", 0.45), ("am_michael", 0.35), ("af_heart", 0.20)), speed=0.84, pitch=0.4, bass=1.0, presence=0.5, sent_gap=0.42, short_gap=0.55, clause_gap=0.14),   # gentle, warm, a little brighter: parables
+    "sweet_f":   dict(blend=(("af_heart", 0.6), ("bf_emma", 0.4)), speed=0.86, pitch=-0.3, bass=1.5, presence=0.5, sent_gap=0.42, short_gap=0.55, clause_gap=0.14),
     "drama":     dict(blend=(("bm_daniel", 0.5), ("bm_lewis", 0.5)), speed=0.80, pitch=-1.4, bass=4.5, presence=2.0, sent_gap=0.50, short_gap=0.80, clause_gap=0.16),
 }
 GENRES = tuple(PROFILES)

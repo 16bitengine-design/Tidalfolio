@@ -1,0 +1,667 @@
+{
+ "engine": "puppet",
+ "look": "noir",
+ "slug": "041-the-hole-that-would-not-end",
+ "title": "The Hole That Would Not End",
+ "short_title": "The Hole That Would Not End",
+ "series_part": {
+  "story": "The Hole That Would Not End",
+  "part": 1,
+  "of": 1
+ },
+ "thumbnail_scene": 11,
+ "thumbnail_hook": "WHY WE KEEP DIGGING",
+ "voice": {
+  "kokoro": "tidal",
+  "profile": "sweet"
+ },
+ "theme": "nursery",
+ "genre": "sweet",
+ "scenes": [
+  {
+   "narration": "Every dawn, a miner dug the same hole.",
+   "noir": {
+    "set": "pit",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "dig"
+     }
+    ],
+    "key": [
+     "dug"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "On the first day, he found one speck of gold.",
+   "noir": {
+    "set": "pit",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "reach"
+     },
+     {
+      "k": "coin",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "speck"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Just a speck. But his heart raced.",
+   "noir": {
+    "set": "pit",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "heart"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "So he dug a little deeper.",
+   "noir": {
+    "set": "pit",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "dig"
+     }
+    ],
+    "key": [
+     "deeper"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Day twenty. Another speck.",
+   "noir": {
+    "set": "pit",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "reach"
+     },
+     {
+      "k": "coin",
+      "x": 0.72
+     }
+    ],
+    "key": [
+     "speck"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Never enough to leave.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "enough"
+    ],
+    "cam": "pull",
+    "card": {
+     "kind": "big",
+     "text": "ALMOST",
+     "size": 170
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Always enough to stay.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "dig"
+     }
+    ],
+    "key": [
+     "stay"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Then a stranger passed with a map.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "dig"
+     },
+     {
+      "k": "woman",
+      "x": 0.78,
+      "act": "talk",
+      "face": -1,
+      "col": "teal"
+     }
+    ],
+    "key": [
+     "stranger"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Richer ground. One mile east.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "stand"
+     },
+     {
+      "k": "woman",
+      "x": 0.76,
+      "act": "point",
+      "face": 1,
+      "col": "teal"
+     }
+    ],
+    "key": [
+     "east"
+    ],
+    "cam": "push",
+    "card": {
+     "kind": "big",
+     "text": "1 MILE EAST",
+     "size": 120
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He laughed. Leave? After all this digging?",
+   "noir": {
+    "set": "pit",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "shove",
+      "mood": "grim"
+     }
+    ],
+    "key": [
+     "laughed"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "That is the trap. Not greed. Pride.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "ring",
+      "x": 0.5,
+      "face": true
+     }
+    ],
+    "key": [
+     "pride"
+    ],
+    "cam": "push",
+    "card": {
+     "kind": "big",
+     "text": "PRIDE",
+     "size": 190
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Every day he stayed, leaving cost more.",
+   "noir": {
+    "set": "pit",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "dig"
+     }
+    ],
+    "key": [
+     "leaving"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Month six. His back ached. His savings were gone.",
+   "noir": {
+    "set": "pit",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "savings"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "A mile east, the neighbours struck gold.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "crowd",
+      "n": 7,
+      "act": "cheer",
+      "y": 1500,
+      "s": 1.0
+     },
+     {
+      "k": "coin",
+      "x": 0.5,
+      "y": 520
+     }
+    ],
+    "key": [
+     "gold"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He heard the cheering. He dug faster.",
+   "noir": {
+    "set": "pit",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "dig",
+      "mood": "grim"
+     }
+    ],
+    "key": [
+     "faster"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Because stopping meant admitting something unbearable.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "cower",
+      "mood": "shock"
+     }
+    ],
+    "key": [
+     "unbearable"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "That all those days were wasted.",
+   "noir": {
+    "set": "void",
+    "cast": [],
+    "key": [
+     "wasted"
+    ],
+    "cam": "hold",
+    "card": {
+     "kind": "big",
+     "text": "WASTED?",
+     "size": 170
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Year three. The hole was deep. His eyes had gone cold.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "eye",
+      "x": 0.5,
+      "s": 1.0
+     }
+    ],
+    "key": [
+     "cold"
+    ],
+    "cam": "push",
+    "card": {
+     "kind": "counter",
+     "big": "YEAR 3",
+     "small": "THE HOLE"
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Psychologists call it the sunk cost trap.",
+   "noir": {
+    "set": "void",
+    "cast": [],
+    "key": [
+     "sunk"
+    ],
+    "cam": "hold",
+    "card": {
+     "kind": "big",
+     "text": "SUNK COST",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "We do not weigh the future. We defend the past.",
+   "noir": {
+    "set": "board",
+    "cast": [
+     {
+      "k": "crown",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "defend",
+     "future"
+    ],
+    "cam": "pull",
+    "card": {
+     "kind": "split",
+     "a": "PAST",
+     "b": "FUTURE"
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "A relationship you keep, for the years already spent.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "talk"
+     },
+     {
+      "k": "woman",
+      "x": 0.7,
+      "act": "stand",
+      "face": -1,
+      "col": "purple"
+     }
+    ],
+    "key": [
+     "relationship"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "A job that drains you, because you gave it a decade.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "drains"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "A plan you would never start today, but cannot quit.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "reach"
+     }
+    ],
+    "key": [
+     "quit"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "So ask one question.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "point"
+     }
+    ],
+    "key": [
+     "question"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "If I began today, would I begin this?",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "window",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "begin"
+    ],
+    "cam": "push",
+    "card": {
+     "kind": "big",
+     "text": "BEGIN AGAIN?",
+     "size": 120
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "If the answer is no, the hole is not a prize.",
+   "noir": {
+    "set": "pit",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "stand",
+      "mood": "grim"
+     }
+    ],
+    "key": [
+     "prize"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "It is a grave you keep digging.",
+   "noir": {
+    "set": "pit",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "dig"
+     }
+    ],
+    "key": [
+     "grave"
+    ],
+    "cam": "pull",
+    "card": {
+     "kind": "big",
+     "text": "A GRAVE",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The gold was never down there.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "coin",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "never"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "It was always one mile east.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "point"
+     },
+     {
+      "k": "crowd",
+      "n": 4,
+      "x": 0.74,
+      "act": "cheer",
+      "y": 1500,
+      "s": 0.8
+     }
+    ],
+    "key": [
+     "east"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "So tell me. What are you still digging?",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "ring",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "digging"
+    ],
+    "cam": "push",
+    "card": {
+     "kind": "big",
+     "text": "STILL DIGGING?",
+     "size": 120
+    }
+   },
+   "tone": "tense"
+  }
+ ],
+ "youtube": {
+  "title": "The Psychology of the Hole You Won't Leave",
+  "description": "A miner digs the same hole for years. Why we defend what we have already spent: the sunk cost trap.",
+  "tags": [
+   "psychology",
+   "sunk cost",
+   "parable",
+   "mindset",
+   "story"
+  ],
+  "pinned_comment": "What are you still digging?"
+ },
+ "tiktok": {
+  "caption": "What are you still digging?",
+  "hashtags": [
+   "#psychology",
+   "#sunkcost",
+   "#mindset",
+   "#parable",
+   "#tidalfolio"
+  ]
+ }
+}

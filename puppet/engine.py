@@ -17,6 +17,8 @@ def set_look(name):
     LOOK.clear()
     if name == "vector":      # modern flat-vector cartoon (puppet/vector.py): drawn with skia, no outlines
         LOOK.update(toon=True, vector=True, lw=1.0, sat=1.0, eye=1.0, head=1.0, grain=0.2)
+    elif name == "noir":      # dark one-colour parables (puppet/noir.py): captions use the bold toon font
+        LOOK.update(toon=True, noir=True, lw=1.0, sat=1.0, eye=1.0, head=1.0, grain=0.0)
     elif name == "toon":
         LOOK.update(toon=True, lw=1.8, sat=1.5, eye=1.5, head=1.22, grain=0.35)
     else:

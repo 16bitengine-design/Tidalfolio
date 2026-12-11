@@ -24,6 +24,8 @@ def off_script(path):
     from puppet.audit import audit_script
     from puppet.sync import autodirect
     script = json.loads(Path(path).read_text())
+    if script.get("look") == "noir":                         # symbolic pictures: nothing to cross-check against the narration
+        return []
     if autodirect(script):                                     # show what the narrator says (motion, time of day, people, held things) before anything renders
         Path(path).write_text(json.dumps(script, indent=1))
     return audit_script(script)
