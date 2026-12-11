@@ -1,13 +1,13 @@
 # Parables: the dark, one-colour "psychology" style
 
 Modelled on the reference reel the owner shared (a spotlit alley, yellow-faced figures, counter cards, a moral aimed at the viewer).
-Look: `"look": "noir"` (puppet/noir.py). Voice: `"genre": "drama"`. Example: `scripts/041-the-hole-that-would-not-end.json`.
+Look: `"look": "noir"` (puppet/noir.py). Voice: the `sweet` profile (`"voice": {"profile": "sweet"}`): gentle, warm, a little brighter than the drama voice. `sweet_f` is a soft female alternative. Example: `scripts/041-the-hole-that-would-not-end.json`.
 
 ## How the story is told (what the writer must do)
 1. **Hook in the first line**: one concrete person or number and a promise, no scene-setting ("Every dawn, a miner dug the same hole.").
 2. **A parable first, the psychology second.** About 60% is a small story of one person doing one repeated thing; the human parallel comes after the turn.
 3. **One short sentence per picture.** 4 to 10 words. A new picture every 2 to 4 seconds (about 28 to 34 scenes for 100 to 120 s). No filler, no adjectives that the picture can carry.
-4. **Escalation with the clock**: counter cards (DAY 9, MONTH 6, YEAR 3) show time passing and cost growing.
+4. **Escalate with what happens, not with a calendar.** Counter cards (DAY 9, YEAR 3) are used ONLY when the story itself is about time passing (waiting, ageing, a streak); otherwise use big-word cards, figures and props.
 5. **A turn** the viewer did not expect (the neighbour finds gold; the dog stops running; the rival is the helper).
 6. **Name the idea once** ("Psychologists call it the sunk cost trap."), then show it in 2 to 3 ordinary lives (a relationship, a job, a plan).
 7. **Close on the viewer**: one question or one line addressed to "you" ("What are you still digging?"). No sign-off, no "follow for more".

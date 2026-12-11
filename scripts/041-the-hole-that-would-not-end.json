@@ -13,10 +13,10 @@
  "thumbnail_hook": "WHY WE KEEP DIGGING",
  "voice": {
   "kokoro": "tidal",
-  "profile": "drama"
+  "profile": "sweet"
  },
  "theme": "nursery",
- "genre": "drama",
+ "genre": "sweet",
  "scenes": [
   {
    "narration": "Every dawn, a miner dug the same hole.",
@@ -32,12 +32,7 @@
     "key": [
      "dug"
     ],
-    "cam": "push",
-    "card": {
-     "kind": "counter",
-     "big": "DAY 1",
-     "small": "THE HOLE"
-    }
+    "cam": "push"
    },
    "tone": "tense"
   },
@@ -95,12 +90,7 @@
     "key": [
      "deeper"
     ],
-    "cam": "push",
-    "card": {
-     "kind": "counter",
-     "big": "DAY 9",
-     "small": "NOTHING"
-    }
+    "cam": "push"
    },
    "tone": "tense"
   },
@@ -122,12 +112,7 @@
     "key": [
      "speck"
     ],
-    "cam": "push",
-    "card": {
-     "kind": "counter",
-     "big": "DAY 20",
-     "small": "A SPECK"
-    }
+    "cam": "push"
    },
    "tone": "tense"
   },
@@ -283,17 +268,7 @@
     "key": [
      "leaving"
     ],
-    "cam": "push",
-    "card": {
-     "kind": "counter",
-     "small": "STILL DIGGING",
-     "seq": [
-      "DAY 40",
-      "DAY 80",
-      "DAY 120"
-     ],
-     "each": 1.2
-    }
+    "cam": "push"
    },
    "tone": "tense"
   },
@@ -311,12 +286,7 @@
     "key": [
      "savings"
     ],
-    "cam": "push",
-    "card": {
-     "kind": "counter",
-     "big": "MONTH 6",
-     "small": "SAVINGS: 0"
-    }
+    "cam": "push"
    },
    "tone": "tense"
   },
@@ -502,17 +472,7 @@
     "key": [
      "drains"
     ],
-    "cam": "push",
-    "card": {
-     "kind": "counter",
-     "small": "STILL HERE",
-     "seq": [
-      "YEAR 3",
-      "YEAR 7",
-      "YEAR 10"
-     ],
-     "each": 1.1
-    }
+    "cam": "push"
    },
    "tone": "tense"
   },
