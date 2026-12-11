@@ -804,6 +804,8 @@ def _direct_clothes(script, changes):
 
 def autodirect(script):
     """fix, in place, what can be fixed without a writer: motion, time of day, a missing person. Returns the list of changes made."""
+    if script.get("look") == "noir":
+        return False
     changes = []
     if script.get("engine") != "puppet":
         return changes

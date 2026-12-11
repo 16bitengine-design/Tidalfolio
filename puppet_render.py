@@ -24,6 +24,8 @@ def off_script(path):
     from puppet.audit import audit_script
     from puppet.sync import autodirect
     script = json.loads(Path(path).read_text())
+    if script.get("look") == "noir":                         # symbolic pictures: nothing to cross-check against the narration
+        return []
     if autodirect(script):                                     # show what the narrator says (motion, time of day, people, held things) before anything renders
         Path(path).write_text(json.dumps(script, indent=1))
     return audit_script(script)
@@ -67,7 +69,7 @@ def main():
     elif a.script:
         p = Path(a.script)
         p = p if p.exists() else ROOT / "scripts" / a.script
-        problems = [] if (a.allow_off_script or '"look": "noir"' in p.read_text()[:400].replace('"look":"noir"','"look": "noir"')) else off_script(p)
+        problems = [] if a.allow_off_script else off_script(p)
         if problems:
             print(f"OFF SCRIPT {p.name}: the narration names things the picture does not show:\n  - " + "\n  - ".join(problems) +
                   "\nFix the script (python -m puppet.audit shows each scene) or pass --allow-off-script.")
