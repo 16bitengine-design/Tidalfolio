@@ -22,7 +22,7 @@ def main():
     ap.add_argument("--idea")
     ap.add_argument("--parts", type=int, choices=[1, 2, 3, 4], help="how many parts (default: 1, a single video; repository variable STORY_PARTS=auto gives 2 to 4)")
     ap.add_argument("--series", choices=["Funny People", "Bird Banter", "Funny Animals"])
-    ap.add_argument("--classic", action="store_true", help="write the older comedy storyboards instead of the dark psychology parables (the channel's format now)")
+    ap.add_argument("--noir", action="store_true", help="write a dark psychology parable instead (an experiment, not the channel's format)")
     ap.add_argument("--parable", help="skip the AI: check this parable JSON (title, hook, scenes with a noir picture each), compile and queue it")
     ap.add_argument("--storyboard", help="skip the AI: validate this storyboard JSON file and queue it")
     a = ap.parse_args()
@@ -62,11 +62,11 @@ def main():
     for _ in range(max(1, count)):
         idea = a.idea or W.take_idea()          # a human idea from ideas.txt always beats the model's own
         try:
-            if a.classic:
-                W.write_story(idea, a.series, a.parts)
-            else:
+            if a.noir:
                 from puppet import parable as P
                 P.write(idea)
+            else:
+                W.write_story(idea, a.series, a.parts)
         except BaseException:
             if idea and not a.idea:
                 W.give_back_idea(idea)

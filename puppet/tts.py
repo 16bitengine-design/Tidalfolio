@@ -76,12 +76,14 @@ PROFILES = {
     "sweet_f":   dict(blend=(("af_heart", 0.6), ("bf_emma", 0.4)), speed=0.86, pitch=-0.3, bass=1.5, presence=0.5, sent_gap=0.42, short_gap=0.55, clause_gap=0.14),
     "drama":     dict(blend=(("bm_daniel", 0.5), ("bm_lewis", 0.5)), speed=0.80, pitch=-1.4, bass=4.5, presence=2.0, sent_gap=0.50, short_gap=0.80, clause_gap=0.16),
 }
+for _g, _sp in (("fiction", 0.84), ("comic", 0.90), ("fairytale", 0.82), ("drama", 0.82)):    # every genre keeps the channel's sweet voice; only the pace differs
+    PROFILES[_g] = dict(PROFILES["sweet"], speed=_sp, pitch=PROFILES["sweet"]["pitch"] + {"comic": 0.4, "drama": -0.6}.get(_g, 0.0))
 GENRES = tuple(PROFILES)
 _styles = {}
 
 
 def profile(name):
-    return PROFILES.get(name) or PROFILES["fiction"]
+    return PROFILES.get(name) or PROFILES["sweet"]
 
 
 def profile_style(name):
