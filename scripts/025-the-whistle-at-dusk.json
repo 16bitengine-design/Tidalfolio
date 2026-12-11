@@ -80,7 +80,7 @@
       6
      ],
      "mood": "smug",
-     "action": "point",
+     "action": "stand",
      "seed": 26,
      "carry": {
       "step": [
@@ -258,7 +258,7 @@
       6
      ],
      "mood": "smug",
-     "action": "hips",
+     "action": "stand",
      "seed": 26,
      "carry": "whistle",
      "bounce": {
@@ -652,7 +652,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "hugself",
+     "action": "stand",
      "seed": 26,
      "carry": "none",
      "tear": {
@@ -815,7 +815,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "cheer",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@cheered,",
+        "cheer"
+       ]
+      ]
+     },
      "seed": 36,
      "carry": "none",
      "bounce": {
@@ -960,7 +971,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "laugh",
+     "action": "stand",
      "seed": 36,
      "carry": "none",
      "bounce": {
@@ -1105,7 +1116,7 @@
       -4
      ],
      "mood": "scared",
-     "action": "hugself",
+     "action": "stand",
      "seed": 36,
      "carry": "none",
      "bounce": {
@@ -1578,7 +1589,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "wipe",
+     "action": "stand",
      "seed": 36,
      "carry": "none",
      "tear": {
@@ -1904,7 +1915,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "wave",
+     "action": "stand",
      "seed": 26,
      "carry": "whistle",
      "bounce": {
@@ -1972,7 +1983,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "cheer",
+     "action": "stand",
      "seed": 38,
      "carry": "none",
      "bounce": {
@@ -2198,7 +2209,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "laugh",
+     "action": "stand",
      "seed": 38,
      "carry": "none",
      "bounce": {

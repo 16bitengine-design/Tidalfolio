@@ -175,7 +175,18 @@
       -8
      ],
      "mood": "shocked",
-     "action": "facepalm",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@opened",
+        "reach"
+       ]
+      ]
+     },
      "seed": 9,
      "bounce": {
       "sin": {
@@ -592,7 +603,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "cheer",
+     "action": "stand",
      "seed": 2,
      "carry": "baguette",
      "bounce": {
@@ -1166,7 +1177,7 @@
       -8
      ],
      "mood": "shocked",
-     "action": "hop",
+     "action": "stand",
      "seed": 10,
      "bounce": {
       "sin": {
@@ -1500,7 +1511,7 @@
       -8
      ],
      "mood": "shocked",
-     "action": "hugself",
+     "action": "stand",
      "seed": 9,
      "bounce": {
       "sin": {
@@ -1772,7 +1783,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "shrug",
+     "action": "stand",
      "seed": 2,
      "bounce": {
       "sin": {
@@ -1840,7 +1851,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "wave",
+     "action": "stand",
      "seed": 9,
      "bounce": {
       "sin": {
@@ -2142,7 +2153,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "clasp",
+     "action": "stand",
      "seed": 9,
      "tear": {
       "kf": [
@@ -2844,7 +2855,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "cheer",
+     "action": "stand",
      "seed": 10,
      "bounce": {
       "sin": {
@@ -3012,7 +3023,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "offer",
+     "action": "stand",
      "seed": 9,
      "carry": "baguette",
      "bounce": {

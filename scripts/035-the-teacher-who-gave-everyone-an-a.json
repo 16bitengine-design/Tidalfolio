@@ -925,7 +925,18 @@
       -8
      ],
      "mood": "shocked",
-     "action": "think",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@gave",
+        "offer"
+       ]
+      ]
+     },
      "seed": 39,
      "bounce": {
       "sin": {
@@ -994,7 +1005,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "offer",
+     "action": "stand",
      "seed": 31,
      "bounce": {
       "sin": {
@@ -1745,7 +1756,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "think",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@opened",
+        "reach"
+       ]
+      ]
+     },
      "seed": 39,
      "carry": {
       "step": [
@@ -2215,7 +2237,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "clasp",
+     "action": "stand",
      "seed": 3,
      "bounce": {
       "sin": {
@@ -2282,7 +2304,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "wave",
+     "action": "stand",
      "seed": 31,
      "bounce": {
       "sin": {
@@ -2434,7 +2456,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "cheer",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@clapped.",
+        "cheer"
+       ]
+      ]
+     },
      "seed": 39,
      "carry": "book",
      "bounce": {
@@ -2504,7 +2537,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "cheer",
+     "action": "stand",
      "seed": 31,
      "bounce": {
       "sin": {
@@ -2571,7 +2604,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "wave",
+     "action": "stand",
      "seed": 3,
      "bounce": {
       "sin": {

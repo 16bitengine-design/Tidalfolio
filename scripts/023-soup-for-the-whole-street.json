@@ -115,7 +115,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "clasp",
+     "action": "stand",
      "seed": 11,
      "carry": "none",
      "tear": {
@@ -326,7 +326,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "clasp",
+     "action": "stand",
      "seed": 38,
      "carry": "none",
      "tear": {
@@ -492,7 +492,7 @@
       6
      ],
      "mood": "smug",
-     "action": "hips",
+     "action": "stand",
      "seed": 14,
      "carry": "none",
      "bounce": {
@@ -949,7 +949,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "offer",
+     "action": "stand",
      "seed": 11,
      "carry": "none",
      "bounce": {
@@ -1016,7 +1016,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "offer",
+     "action": "stand",
      "seed": 39,
      "carry": "none",
      "bounce": {
@@ -1084,7 +1084,7 @@
       6
      ],
      "mood": "smug",
-     "action": "offer",
+     "action": "stand",
      "seed": 38,
      "carry": "none",
      "bounce": {
@@ -2458,7 +2458,18 @@
       -8
      ],
      "mood": "shocked",
-     "action": "wipe",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@wrapped",
+        "wrap"
+       ]
+      ]
+     },
      "seed": 14,
      "carry": "none",
      "bounce": {
@@ -2958,7 +2969,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "wave",
+     "action": "stand",
      "seed": 14,
      "carry": "none",
      "bounce": {

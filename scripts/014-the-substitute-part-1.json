@@ -81,7 +81,7 @@
       6
      ],
      "mood": "smug",
-     "action": "hips",
+     "action": "stand",
      "seed": 31,
      "bounce": {
       "sin": {
@@ -147,7 +147,7 @@
       -8
      ],
      "mood": "shocked",
-     "action": "cower",
+     "action": "stand",
      "seed": 38,
      "bounce": {
       "sin": {
@@ -311,7 +311,7 @@
       6
      ],
      "mood": "smug",
-     "action": "point",
+     "action": "stand",
      "seed": 38,
      "bounce": {
       "sin": {
@@ -766,7 +766,7 @@
       0
      ],
      "mood": "neutral",
-     "action": "hips",
+     "action": "stand",
      "seed": 31,
      "bounce": {
       "sin": {
@@ -911,7 +911,7 @@
       6
      ],
      "mood": "smug",
-     "action": "shrug",
+     "action": "stand",
      "seed": 38,
      "bounce": {
       "sin": {
@@ -1055,7 +1055,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "clasp",
+     "action": "stand",
      "seed": 36,
      "tear": {
       "kf": [

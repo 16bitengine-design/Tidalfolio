@@ -659,7 +659,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "shrug",
+     "action": "stand",
      "seed": 2,
      "tear": {
       "kf": [
@@ -1243,7 +1243,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "facepalm",
+     "action": "stand",
      "seed": 2,
      "carry": "brush",
      "tear": {
@@ -1632,7 +1632,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "offer",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@held",
+        "offer"
+       ]
+      ]
+     },
      "seed": 36,
      "bounce": {
       "sin": {
@@ -2173,7 +2184,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "cheer",
+     "action": "stand",
      "seed": 36,
      "bounce": {
       "sin": {
@@ -2480,7 +2491,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "cheer",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@painted",
+        "place"
+       ]
+      ]
+     },
      "seed": 38,
      "carry": {
       "step": [
@@ -2559,7 +2581,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "hop",
+     "action": "stand",
      "seed": 36,
      "carry": {
       "step": [
@@ -3023,7 +3045,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "cheer",
+     "action": "stand",
      "seed": 2,
      "bounce": {
       "sin": {
@@ -3304,7 +3326,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "think",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@understood.",
+        "think"
+       ]
+      ]
+     },
      "seed": 2,
      "carry": "brush",
      "bounce": {
@@ -3547,7 +3580,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "talk",
+     "action": "stand",
      "seed": 2,
      "talk": {
       "sin": {
@@ -3623,7 +3656,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "wave",
+     "action": "stand",
      "seed": 38,
      "bounce": {
       "sin": {

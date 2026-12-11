@@ -412,7 +412,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "shrug",
+     "action": "stand",
      "seed": 45,
      "carry": "none",
      "tear": {
@@ -904,7 +904,7 @@
       -8
      ],
      "mood": "shocked",
-     "action": "shrug",
+     "action": "stand",
      "seed": 45,
      "carry": "none",
      "bounce": {
@@ -1302,7 +1302,7 @@
       0
      ],
      "mood": "neutral",
-     "action": "shrug",
+     "action": "stand",
      "seed": 38,
      "carry": "none",
      "bounce": {
@@ -1447,7 +1447,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "hop",
+     "action": "stand",
      "seed": 38,
      "carry": {
       "step": [
@@ -1699,7 +1699,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "laugh",
+     "action": "stand",
      "seed": 38,
      "carry": "none",
      "bounce": {
@@ -1767,7 +1767,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "cheer",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@laughed,",
+        "laugh"
+       ]
+      ]
+     },
      "seed": 36,
      "carry": {
       "step": [
@@ -1925,7 +1936,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "clasp",
+     "action": "stand",
      "seed": 45,
      "carry": "none",
      "bounce": {
@@ -2082,7 +2093,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "clasp",
+     "action": "stand",
      "seed": 45,
      "carry": "none",
      "bounce": {
@@ -2224,7 +2235,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "cheer",
+     "action": "stand",
      "seed": 38,
      "carry": "fish",
      "bounce": {
@@ -2292,7 +2303,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "cheer",
+     "action": "stand",
      "seed": 36,
      "carry": "fish",
      "bounce": {
@@ -2362,7 +2373,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "wave",
+     "action": "stand",
      "seed": 45,
      "carry": "none",
      "bounce": {
@@ -2815,7 +2826,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "wave",
+     "action": "stand",
      "seed": 45,
      "carry": "none",
      "bounce": {

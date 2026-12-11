@@ -473,7 +473,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "offer",
+     "action": "stand",
      "seed": 6,
      "carry": "cup",
      "bounce": {
@@ -722,7 +722,7 @@
       6
      ],
      "mood": "sleepy",
-     "action": "hugself",
+     "action": "stand",
      "seed": 12,
      "carry": "cup",
      "bounce": {
@@ -1052,7 +1052,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "point",
+     "action": "stand",
      "seed": 39,
      "bounce": {
       "sin": {
@@ -1133,7 +1133,7 @@
       6
      ],
      "mood": "smug",
-     "action": "place",
+     "action": "stand",
      "seed": 6,
      "carry": {
       "step": [
@@ -1401,7 +1401,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "think",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@remembered",
+        "think"
+       ]
+      ]
+     },
      "seed": 39,
      "carry": {
       "step": [
@@ -1482,7 +1493,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "wave",
+     "action": "stand",
      "seed": 6,
      "bounce": {
       "sin": {
@@ -2076,7 +2087,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "clasp",
+     "action": "stand",
      "seed": 11,
      "tear": {
       "kf": [
@@ -2523,7 +2534,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "offer",
+     "action": "stand",
      "seed": 6,
      "bounce": {
       "sin": {
@@ -2689,7 +2700,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "wave",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@gave",
+        "offer"
+       ]
+      ]
+     },
      "seed": 11,
      "bounce": {
       "sin": {
@@ -2757,7 +2779,7 @@
       -8
      ],
      "mood": "shocked",
-     "action": "cheer",
+     "action": "stand",
      "seed": 6,
      "carry": "tray",
      "bounce": {
@@ -2937,7 +2959,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "cheer",
+     "action": "stand",
      "seed": 6,
      "bounce": {
       "sin": {

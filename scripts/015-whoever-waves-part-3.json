@@ -277,7 +277,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "talk",
+     "action": "stand",
      "seed": 2,
      "carry": "letter",
      "tear": {
@@ -447,7 +447,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "hugself",
+     "action": "stand",
      "seed": 2,
      "tear": {
       "kf": [
@@ -985,7 +985,7 @@
       6
      ],
      "mood": "smug",
-     "action": "talk",
+     "action": "stand",
      "seed": 37,
      "talk": {
       "sin": {
@@ -1070,7 +1070,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "laugh",
+     "action": "stand",
      "seed": 2,
      "bounce": {
       "sin": {
@@ -1306,7 +1306,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "wave",
+     "action": "stand",
      "seed": 37,
      "bounce": {
       "sin": {

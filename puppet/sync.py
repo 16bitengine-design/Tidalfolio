@@ -461,6 +461,56 @@ def _direct_gestures(sc, si, changes):
         done.add(id(h))
         changes.append(f"scene {si + 1}: the {h.get('role')} now '{g}' where the narration says '{m.group(0)}' (nobody stands idle)")
 
+
+# ------------------------------------------------------------------------------------------ CALM HANDS: A GESTURE ONLY WHEN THE NARRATION GIVES ONE
+# a story file often carries a pose per person for the whole scene (cheer, clasp, shrug, hips...). A body that does something the narration never says
+# looks like nervous fidgeting, so every such pose is kept only where the narration has a cue for it, and then only from the word that says it.
+CUES = {
+    "cheer": r"cheer\w*|celebrat\w*|applaud\w*|clapp?\w*|hooray|triumph\w*|victor\w*|danc\w*|won\b|rejoic\w*",
+    "wave": r"wav\w+|greet\w*|hello|goodbye|farewell|called out|beckon\w*",
+    "beckon": r"beckon\w*|waved (?:her|him|them) over|invited|called (?:her|him|them) over",
+    "point": r"point\w*|showed|gestur\w*",
+    "offer": r"handed|gave|offer\w*|passed|held out|shared|presented|broke it in half",
+    "think": r"thought|wonder\w*|puzzl\w*|decid\w*|rememb\w*|consider\w*|pondered|realis\w*|realiz\w*|understood|worked out",
+    "shrug": r"shrug\w*|no idea|did not know|could not tell|did not care",
+    "laugh": r"laugh\w*|giggl\w*|chuckl\w*|cackl\w*|snicker\w*",
+    "wipe": r"cri(?:ed|es)|wept|tears|sobb\w*|wiped",
+    "hop": r"jump\w*|hopp\w*|leap\w*|leapt|bounc\w*|skipp\w*",
+    "reach": r"reach\w*|grab\w*|took|snatch\w*|pulled|picked",
+    "place": r"put|placed|dropped|poured|set down|laid",
+    "cower": r"cower\w*|afraid|trembl\w*|hid\b|frighten\w*",
+    "facepalm": r"groan\w*|regret\w*|forgot|mistake",
+    "talk": r"said|asked|replied|whisper\w*|answered|told|spoke|cried out|shout\w*|announc\w*",
+}
+_CUE_RX = {k: re.compile(r"\b(?:" + v + r")", re.I) for k, v in CUES.items()}
+FIDGETS = ("cheer", "clasp", "hips", "hugself", "think", "shrug", "wave", "point", "offer", "wipe", "laugh", "hop", "beckon", "facepalm", "talk", "reach", "place", "cower")
+
+
+def _direct_calm(sc, si, changes):
+    nar = sc.get("narration", "")
+    quoted = nar                                   # a spoken line is a cue for "talk"; everything else is read outside the quotes
+    text = _blank_quotes(nar)
+    hs = _humans(sc)
+    for h in hs:
+        a = h.get("action")
+        if not isinstance(a, str) or a not in FIDGETS or _moving(h) or h.get("run"):
+            continue
+        rx = _CUE_RX.get(a)
+        hit = None
+        if rx is not None:
+            for m in rx.finditer(quoted if a == "talk" else text):
+                who = _subject(sc, text, m.start()) if a != "talk" else None
+                if a == "talk" or who is h or (who is None and len(hs) == 1):
+                    hit = m
+                    break
+        if hit is None:
+            h["action"] = "stand"
+            changes.append(f"scene {si + 1}: the {h.get('role') or h.get('name')} no longer '{a}' (the narration never says it): hands rest")
+        elif a != "talk" and hit.start() >= 20:
+            h["action"] = {"step": [[0, "stand"], ["@" + _uniq(nar, hit.start()), a]]}
+            changes.append(f"scene {si + 1}: the {h.get('role') or h.get('name')} now '{a}' only on the word '{hit.group(0)}'")
+
+
 # ------------------------------------------------------------------------------------------ TIMING
 # what the narrator names appears ON the word that names it, and a gesture happens on its verb (not from the start of the scene)
 LATE = 14                                              # a mention in the first few characters is visible from the first frame
@@ -766,6 +816,7 @@ def autodirect(script):
         _direct_people(sc, si, changes)
         _direct_motion(sc, si, changes)
         _direct_objects(sc, si, changes)
+        _direct_calm(sc, si, changes)
         _direct_gestures(sc, si, changes)
         _direct_timing(sc, si, changes)
     _direct_cast(script, changes)

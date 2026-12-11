@@ -439,7 +439,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "cheer",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@waved",
+        "wave"
+       ]
+      ]
+     },
      "seed": 36,
      "bounce": {
       "sin": {
@@ -682,7 +693,7 @@
       6
      ],
      "mood": "smug",
-     "action": "hips",
+     "action": "stand",
      "seed": 12,
      "carry": "letter",
      "bounce": {
@@ -825,7 +836,7 @@
       -8
      ],
      "mood": "shocked",
-     "action": "think",
+     "action": "stand",
      "seed": 12,
      "carry": "letter",
      "bounce": {

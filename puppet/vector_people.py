@@ -121,7 +121,7 @@ def resolve_pose(action, mood, walk, talk=0.0):
     if action == "stand" and walk <= 0.3:
         if talk > 0.05 and mood not in ("sad", "scared"):                 # someone who is speaking keeps the hands calm and lifts one on the beat of the speech
             return "talk"
-        return {"shocked": "up", "scared": "up", "angry": "hips", "sad": "limp", "smug": "hips"}.get(mood, "stand")
+        return {"angry": "hips", "sad": "limp", "smug": "hips"}.get(mood, "stand")      # shock and fear show on the face; arms held up for a whole scene read as fidgeting
     return action
 
 

@@ -249,7 +249,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "point",
+     "action": "stand",
      "seed": 9,
      "carry": "none",
      "bounce": {
@@ -746,7 +746,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "laugh",
+     "action": "stand",
      "seed": 22,
      "carry": {
       "step": [
@@ -825,7 +825,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "talk",
+     "action": "stand",
      "seed": 31,
      "carry": {
       "step": [
@@ -915,7 +915,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "offer",
+     "action": "stand",
      "seed": 9,
      "carry": "tray",
      "bounce": {
@@ -1295,7 +1295,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "cheer",
+     "action": "stand",
      "seed": 22,
      "carry": "none",
      "bounce": {
@@ -1363,7 +1363,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "talk",
+     "action": "stand",
      "seed": 31,
      "carry": "none",
      "talk": {
@@ -1519,7 +1519,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "hugself",
+     "action": "stand",
      "seed": 9,
      "carry": "none",
      "tear": {
@@ -1673,7 +1673,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "wipe",
+     "action": "stand",
      "seed": 9,
      "carry": "none",
      "tear": {
@@ -2225,7 +2225,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "clasp",
+     "action": "stand",
      "seed": 9,
      "carry": "none",
      "tear": {
@@ -2542,7 +2542,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "wipe",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@wept",
+        "wipe"
+       ]
+      ]
+     },
      "seed": 9,
      "carry": "none",
      "bounce": {
@@ -2610,7 +2621,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "offer",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@poured",
+        "place"
+       ]
+      ]
+     },
      "seed": 22,
      "carry": {
       "step": [
@@ -2902,7 +2924,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "cheer",
+     "action": "stand",
      "seed": 9,
      "carry": "none",
      "bounce": {

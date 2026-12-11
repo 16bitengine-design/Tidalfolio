@@ -242,7 +242,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "talk",
+     "action": "stand",
      "seed": 46,
      "carry": "none",
      "talk": {
@@ -736,7 +736,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "hugself",
+     "action": "stand",
      "seed": 6,
      "carry": "none",
      "tear": {
@@ -890,7 +890,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "think",
+     "action": "stand",
      "seed": 6,
      "carry": "none",
      "tear": {
@@ -1299,7 +1299,7 @@
       -8
      ],
      "mood": "shocked",
-     "action": "reach",
+     "action": "stand",
      "seed": 6,
      "carry": "none",
      "bounce": {
@@ -1614,7 +1614,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "wipe",
+     "action": "stand",
      "seed": 6,
      "carry": {
       "step": [
@@ -1780,7 +1780,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "clasp",
+     "action": "stand",
      "seed": 6,
      "carry": "none",
      "tear": {
@@ -2093,7 +2093,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "laugh",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@laugh",
+        "laugh"
+       ]
+      ]
+     },
      "seed": 6,
      "carry": "none",
      "bounce": {

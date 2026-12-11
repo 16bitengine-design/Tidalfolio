@@ -1466,7 +1466,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "point",
+     "action": "stand",
      "seed": 48,
      "bounce": {
       "sin": {
@@ -1763,7 +1763,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "wave",
+     "action": "stand",
      "seed": 26,
      "bounce": {
       "sin": {
@@ -1830,7 +1830,18 @@
       0
      ],
      "mood": "dizzy",
-     "action": "hugself",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@dropped",
+        "place"
+       ]
+      ]
+     },
      "seed": 48,
      "bounce": {
       "sin": {
@@ -2126,7 +2137,18 @@
       -6
      ],
      "mood": "sad",
-     "action": "clasp",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@pointed",
+        "point"
+       ]
+      ]
+     },
      "seed": 48,
      "tear": {
       "kf": [
@@ -2483,7 +2505,7 @@
       -8
      ],
      "mood": "shocked",
-     "action": "think",
+     "action": "stand",
      "seed": 48,
      "bounce": {
       "sin": {
@@ -2673,7 +2695,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "beckon",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@waved",
+        "beckon"
+       ]
+      ]
+     },
      "seed": 9,
      "bounce": {
       "sin": {
@@ -2740,7 +2773,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "wave",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@pulled",
+        "reach"
+       ]
+      ]
+     },
      "seed": 45,
      "bounce": {
       "sin": {
@@ -3067,7 +3111,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "laugh",
+     "action": "stand",
      "seed": 48,
      "bounce": {
       "sin": {
@@ -3299,7 +3343,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "cheer",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@wrote",
+        "place"
+       ]
+      ]
+     },
      "seed": 48,
      "bounce": {
       "sin": {
@@ -3366,7 +3421,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "wave",
+     "action": "stand",
      "seed": 9,
      "bounce": {
       "sin": {

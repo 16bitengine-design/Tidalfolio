@@ -691,7 +691,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "hugself",
+     "action": "stand",
      "seed": 38,
      "carry": {
       "step": [
@@ -2069,7 +2069,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "wipe",
+     "action": "stand",
      "seed": 11,
      "carry": {
       "step": [
@@ -2797,7 +2797,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "clasp",
+     "action": "stand",
      "seed": 38,
      "carry": "none",
      "tear": {
@@ -3504,7 +3504,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "wave",
+     "action": "stand",
      "seed": 11,
      "carry": "none",
      "bounce": {
@@ -3571,7 +3571,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "cheer",
+     "action": "stand",
      "seed": 38,
      "carry": "none",
      "bounce": {
