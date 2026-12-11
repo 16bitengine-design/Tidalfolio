@@ -60,55 +60,40 @@
  },
  "parts": [
   {
-   "thumbnail_scene": 7,
+   "thumbnail_scene": 6,
    "thumbnail_hook": "IT GREW!",
    "scenes": [
     {
-     "narration": "On the hill above the village lived Bram, who was old and wise, and who never answered a question without asking one back.",
-     "world": "dawn",
+     "narration": "Answer Bram's riddle before sunset, and learn the secret of courage. Nobody ever had.",
+     "world": "day",
      "stage": "park",
-     "tone": "tender",
+     "tone": "tense",
      "actors": [
       {
        "who": "bram",
-       "at": "ground_mid",
+       "at": "ground_right",
        "mood": "happy",
+       "action": "stand"
+      },
+      {
+       "who": "mara",
+       "at": "ground_left",
+       "mood": "neutral",
        "action": "stand"
       }
      ],
      "popups": [
       {
-       "text": "A RIDDLER!",
-       "kind": "bubble",
-       "at": "never answered a question",
+       "text": "BEFORE SUNSET!",
+       "kind": "burst",
+       "at": "before sunset",
        "near": "bram"
       }
      ],
      "camera": "push_in"
     },
     {
-     "narration": "One morning Mara climbed the hill. She was tired of being laughed at, and she wanted to know how to be brave.",
-     "world": "day",
-     "stage": "park",
-     "tone": "sad",
-     "actors": [
-      {
-       "who": "mara",
-       "at": "ground_left",
-       "mood": "sad",
-       "action": "clasp"
-      },
-      {
-       "who": "bram",
-       "at": "ground_right",
-       "mood": "happy",
-       "action": "stand"
-      }
-     ],
-     "camera": "hold"
-    },
-    {
-     "narration": "Bram smiled. \"I will tell you,\" he said, \"if you can tell me this. What grows when you give it away?\"",
+     "narration": "\"What grows when you give it away?\" asked Bram. Mara had no idea. Tomas, the trickster, claimed he knew.",
      "world": "day",
      "stage": "park",
      "tone": "playful",
@@ -117,13 +102,19 @@
        "who": "bram",
        "at": "ground_right",
        "mood": "happy",
-       "action": "talk"
+       "action": "stand"
       },
       {
        "who": "mara",
        "at": "ground_left",
        "mood": "shocked",
-       "action": "think"
+       "action": "stand"
+      },
+      {
+       "who": "tomas",
+       "at": "ground_mid",
+       "mood": "smug",
+       "action": "stand"
       }
      ],
      "popups": [
@@ -134,11 +125,10 @@
        "near": "bram"
       }
      ],
-     "silence_before": "What grows when you give it away",
-     "camera": "pan_right"
+     "camera": "hold"
     },
     {
-     "narration": "So Mara went down to the village and asked Tomas, who was the cleverest trickster for miles. He grinned and said the answer was gold, and offered to sell it to her.",
+     "narration": "Tomas offered to sell her the answer. It was a lie, and it cost her half the morning.",
      "world": "day",
      "stage": "street",
      "tone": "playful",
@@ -147,27 +137,27 @@
        "who": "tomas",
        "at": "ground_right",
        "mood": "smug",
-       "action": "hips"
+       "action": "stand"
       },
       {
        "who": "mara",
        "at": "ground_left",
-       "mood": "neutral",
-       "action": "shrug"
+       "mood": "angry",
+       "action": "stand"
       }
      ],
      "popups": [
       {
        "text": "FOR SALE!",
        "kind": "burst",
-       "at": "offered to sell it",
+       "at": "sell her the answer",
        "near": "tomas"
       }
      ],
-     "camera": "pull_back"
+     "camera": "pan_right"
     },
     {
-     "narration": "She asked Ines, who was proud and elegant, and who looked down her nose. \"A good name,\" said Ines, \"and I would never give mine away.\"",
+     "narration": "Ines, proud and elegant, guessed a good name. Wrong again.",
      "world": "dusk",
      "stage": "street",
      "tone": "tense",
@@ -176,7 +166,7 @@
        "who": "ines",
        "at": "ground_right",
        "mood": "smug",
-       "action": "hips"
+       "action": "stand"
       },
       {
        "who": "mara",
@@ -185,10 +175,10 @@
        "action": "stand"
       }
      ],
-     "camera": "pan_left"
+     "camera": "pull_back"
     },
     {
-     "narration": "Mara sat down on the steps, and her stomach rumbled. A little boy called Pip stopped in front of her with a slice of cake.",
+     "narration": "The sun was nearly gone when Pip found Mara on the steps, hopeless. He held out a slice of cake.",
      "world": "sunset",
      "stage": "street",
      "tone": "tender",
@@ -197,14 +187,14 @@
        "who": "pip",
        "at": "ground_right",
        "mood": "happy",
-       "action": "offer",
+       "action": "stand",
        "carry": "cake"
       },
       {
        "who": "mara",
        "at": "ground_left",
        "mood": "sad",
-       "action": "hugself"
+       "action": "stand"
       }
      ],
      "popups": [
@@ -215,10 +205,10 @@
        "near": "pip"
       }
      ],
-     "camera": "hold"
+     "camera": "pan_left"
     },
     {
-     "narration": "\"I do not know the answer,\" said Pip, \"but I think this tastes better when two people eat it.\" He broke it in half, and handed her the bigger piece.",
+     "narration": "\"Cake tastes better in two,\" said Pip. He broke it in half, and handed her the bigger piece.",
      "world": "sunset",
      "stage": "street",
      "tone": "tender",
@@ -227,21 +217,21 @@
        "who": "pip",
        "at": "ground_right",
        "mood": "happy",
-       "action": "offer",
+       "action": "stand",
        "carry": "cake"
       },
       {
        "who": "mara",
        "at": "ground_left",
        "mood": "shocked",
-       "action": "reach"
+       "action": "stand"
       }
      ],
-     "camera": "push_in"
+     "camera": "hold"
     },
     {
-     "narration": "Mara laughed. It was the first time in days, and her laugh grew, and it grew, until she had to hold her sides.",
-     "world": "night",
+     "narration": "Mara laughed, her first laugh that day, and it grew until her sides hurt.",
+     "world": "sunset",
      "stage": "street",
      "tone": "joyful",
      "actors": [
@@ -249,13 +239,13 @@
        "who": "mara",
        "at": "ground_left",
        "mood": "happy",
-       "action": "laugh"
+       "action": "stand"
       },
       {
        "who": "pip",
        "at": "ground_right",
        "mood": "happy",
-       "action": "hop"
+       "action": "stand"
       }
      ],
      "popups": [
@@ -269,8 +259,8 @@
      "camera": "push_in"
     },
     {
-     "narration": "She ran back up the hill. \"Kindness!\" she cried. \"It grows when you give it away, and a child just showed me.\" Bram clapped his old hands.",
-     "world": "dawn",
+     "narration": "She ran up the hill as the last light faded. \"Kindness!\" she cried, just in time. \"It grows when you give it away!\"",
+     "world": "dusk",
      "stage": "park",
      "tone": "joyful",
      "actors": [
@@ -278,20 +268,20 @@
        "who": "mara",
        "at": "ground_left",
        "mood": "happy",
-       "action": "cheer"
+       "action": "stand"
       },
       {
        "who": "bram",
        "at": "ground_right",
        "mood": "happy",
-       "action": "cheer"
+       "action": "stand"
       }
      ],
-     "camera": "hold"
+     "camera": "push_in"
     },
     {
-     "narration": "\"Bravery is only kindness that stood up,\" said Bram. Mara looked down at the village, and she knew exactly where to go next.",
-     "world": "sunset",
+     "narration": "Bram clapped. \"Bravery is only kindness that stood up.\" Tomas and Ines, behind a tree, looked at their shoes.",
+     "world": "night",
      "stage": "park",
      "tone": "tender",
      "actors": [
@@ -299,43 +289,52 @@
        "who": "bram",
        "at": "ground_right",
        "mood": "happy",
-       "action": "talk"
+       "action": "stand"
+      },
+      {
+       "who": "tomas",
+       "at": "ground_left",
+       "mood": "sad",
+       "action": "stand"
+      },
+      {
+       "who": "ines",
+       "at": "ground_mid",
+       "mood": "sad",
+       "action": "stand"
+      }
+     ],
+     "popups": [
+      {
+       "text": "OH.",
+       "kind": "bubble",
+       "at": "looked at their shoes",
+       "near": "tomas"
+      }
+     ],
+     "camera": "hold"
+    },
+    {
+     "narration": "Pip shared the rest of the cake with everyone. It was the most benevolent evening the village had ever known.",
+     "world": "dusk",
+     "stage": "street",
+     "tone": "joyful",
+     "actors": [
+      {
+       "who": "pip",
+       "at": "ground_left",
+       "mood": "happy",
+       "action": "stand",
+       "carry": "cake"
       },
       {
        "who": "mara",
-       "at": "ground_left",
+       "at": "ground_right",
        "mood": "happy",
        "action": "stand"
       }
      ],
      "camera": "pan_right"
-    },
-    {
-     "narration": "That evening the whole village sat together, and nobody could say who had given most. It was a benevolent kind of evening, and nobody wanted it to end.",
-     "world": "night",
-     "stage": "street",
-     "tone": "joyful",
-     "actors": [
-      {
-       "who": "mara",
-       "at": "ground_left",
-       "mood": "happy",
-       "action": "cheer"
-      },
-      {
-       "who": "tomas",
-       "at": "ground_mid",
-       "mood": "happy",
-       "action": "wave"
-      },
-      {
-       "who": "ines",
-       "at": "ground_right",
-       "mood": "happy",
-       "action": "wave"
-      }
-     ],
-     "camera": "pull_back"
     }
    ]
   }
