@@ -257,6 +257,9 @@ def render_stills(script_path, times, outdir):
     make_narration(script, scenes, outdir / "narration", True)
     plan_timing(scenes)
     E.set_look(script.get("look", "ink"))
+    if script.get("look") == "noir":
+        from . import noir
+        noir.set_palette(script.get("palette", "teal"))
     from . import design as _DZ
     _DZ.PROPS = _DZ.with_builtins(script.get("props"))      # built-in props plus the objects the story's writer designed
     V_.STYLE = script.get("style", "classic"); VP.set_character_look(script.get("character_look", "classic"))        # "classic": soft shading, squash and stretch, painterly backgrounds; "flat": the earlier plain vector look
@@ -294,6 +297,9 @@ def render_script(script_path, dry=False, workers=None):
     nt = narration_time(scenes)
     print("[2/5] painting the worlds", flush=True)
     E.set_look(script.get("look", "ink"))
+    if script.get("look") == "noir":
+        from . import noir
+        noir.set_palette(script.get("palette", "teal"))
     from . import design as _DZ
     _DZ.PROPS = _DZ.with_builtins(script.get("props"))      # built-in props plus the objects the story's writer designed
     V_.STYLE = script.get("style", "classic"); VP.set_character_look(script.get("character_look", "classic"))        # "classic": soft shading, squash and stretch, painterly backgrounds; "flat": the earlier plain vector look

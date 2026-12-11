@@ -14,20 +14,24 @@ SCENES_LO, SCENES_HI = 24, 36
 WORDS_LO, WORDS_HI = 190, 270
 SCENE_WORDS_MAX = 14
 VOICE = "sweet"
-CONCEPTS = ("sunk cost", "learned helplessness", "crab mentality", "intermittent reward", "the spotlight effect", "confirmation bias", "the bystander effect",
-            "hedonic adaptation", "the planning fallacy", "social proof", "scarcity mindset", "the Dunning-Kruger effect", "loss aversion", "the halo effect",
-            "self-sabotage", "people pleasing", "comparison", "perfectionism and procrastination", "the comfort zone", "the Ben Franklin effect", "the Zeigarnik effect",
-            "cognitive dissonance", "the endowment effect", "the IKEA effect", "the pygmalion effect", "decision fatigue", "the foot-in-the-door effect")
+PALETTE = "teal"
+PREMISES = ("a baker who tries to bottle the moon", "a lighthouse keeper whose lamp is stolen by a mischievous cloud", "two rival gardeners who share one magic seed",
+            "a boy who sells echoes at the market", "a tailor who sews a coat for the wind", "a clockmaker whose clocks start telling jokes",
+            "a village that lost its laughter and a girl who finds it in a well", "a sleepy dragon who is afraid of the dark", "a mail carrier delivering a letter to the sea",
+            "a night-market cook whose soup makes people tell the truth", "a king who swaps places with his cook for one day", "a ghost who is too polite to haunt anyone",
+            "a robot learning to tell a bedtime story", "a thief who steals a lullaby and cannot stop humming it", "a snowman who wants to see summer")
+GENRE_LIST = ("comic", "fairytale", "drama", "fiction")
 
-SYSTEM = """You write short dark "psychology parables" for the channel Tidal Folio: a small story about one person that turns into a truth about the viewer. Plain, warm, gentle voice (a sweet, soft narrator), never preachy, never cruel.
+
+SYSTEM = """You write short, enjoyable, entertaining stories for the channel Tidal Folio: a comic, a fairytale, a drama or a piece of fiction, told like a gripping reel. Plain, warm, gentle voice (a sweet, soft narrator). NEVER a lesson, a lecture or a talk about psychology: the viewer is here to be delighted, moved or amused.
 
 HOW THE STORY GOES
-1. HOOK in the first line: one concrete person (or number) doing one repeated thing. No scene-setting, no "once upon a time".
-2. About 60% is the parable: one person, one repeated action, a small reward, a cost that grows.
-3. A TURN the viewer does not expect (the neighbour strikes gold, the helper was the rival, the door was never locked).
-4. Name the real psychological effect ONCE in a short sentence ("Psychologists call it the sunk cost trap."), then show it in 2 or 3 ordinary adult lives (a relationship, a job, a plan, a habit).
-5. CLOSE on the viewer: one question or one line to "you". No sign-off, no "follow", no "like and subscribe".
-6. Only real, well-known effects. No invented statistics, no expert quotes, no medical or legal advice.
+1. HOOK in the first line: one concrete person doing or wanting one odd thing, or a startling fact about them. No scene-setting, no "once upon a time".
+2. Characters with a want and a funny or tender flaw; specific, surprising details; things people say.
+3. Stakes grow with what HAPPENS (an obstacle, a rival, a mistake, a promise), not with a calendar.
+4. A TURN the viewer did not see coming, about two thirds in, that recasts an early detail.
+5. The LAST line lands the feeling (a laugh, a wink, a lump in the throat) or leaves one question in the viewer's head. No moral stated aloud, no sign-off, no "follow".
+6. Give the story a "genre": comic (quick, bright, funny) | fairytale (warm, wonder) | drama (tense, tender) | fiction (steady, wry).
 
 HOW IT IS WRITTEN
 - {lo} to {hi} scenes. ONE short sentence per scene, 3 to {mx} words. About {wlo} to {whi} words in all (it is spoken slowly: about 100 to 125 seconds).
@@ -46,13 +50,12 @@ PICTURES (the "noir" block of every scene)
 Use a big-word card on about one scene in four, never two in a row. Vary the set and the camera. Every sentence's key word should be something you can SEE or the idea itself.
 
 Reply with ONE JSON object only:
-{{"title": "...", "concept": "the effect named", "needs_time": false, "hook": "2 to 4 capital words for the thumbnail",
-  "description": "one sentence for YouTube", "tags": ["psychology", "..."], "hashtags": ["#psychology", "..."], "pinned_comment": "the closing question",
+{{"title": "...", "genre": "fairytale", "needs_time": false, "hook": "2 to 4 capital words for the thumbnail",
+  "description": "one sentence for YouTube", "tags": ["story", "..."], "hashtags": ["#story", "..."], "pinned_comment": "a friendly question about the story",
   "scenes": [{{"narration": "...", "set": "pit", "cast": [{{"k": "man", "x": 0.5, "act": "dig"}}], "card": null, "key": ["dug"], "cam": "push"}}, ...]}}"""
 
-EXAMPLE = ("Example opening of a good parable (sunk cost): 'Every dawn, a miner dug the same hole.' / 'On the first day, he found one speck of gold.' / "
-           "'Just a speck. But his heart raced.' / 'So he dug a little deeper.' ... turn: 'A mile east, the neighbours struck gold.' ... "
-           "close: 'So tell me. What are you still digging?'")
+EXAMPLE = ("Example opening of a good one: 'The baker decided to bottle the moon.' / 'Every night it sat above his shop, far too round to ignore.' / "
+           "'He built a jar the size of a barn.' ... turn: 'The moon had been watching him bake for years.' ... close: 'And the bread rose a little brighter every night.'")
 
 
 def system_prompt():
@@ -117,9 +120,10 @@ def problems(spec):
                 big_run = 0
         else:
             big_run = 0
-    last = sc[-1].get("narration", "")
-    if "?" not in last and not re.search(r"\byou\b", last, re.I):
-        bad.append("the last line must speak to the viewer (a question, or a line with 'you').")
+    if spec.get("genre") not in GENRE_LIST:
+        bad.append(f"'genre' must be one of {GENRE_LIST}.")
+    if re.search(r"psycholog|the moral|lesson", " ".join(s.get("narration", "") for s in sc), re.I):
+        bad.append("no lessons, morals or psychology talk: tell an enjoyable story.")
     if re.search(r"subscribe|follow (me|us|for)|like and|part 2|next time", " ".join(s.get("narration", "") for s in sc), re.I):
         bad.append("no sign-off, no calls to subscribe or follow, no 'part 2'.")
     return bad
@@ -138,8 +142,8 @@ def compile_parable(spec, number):
     tags = list(spec.get("tags") or ["psychology", "story"])
     return {"engine": "puppet", "look": "noir", "slug": slug, "title": title, "short_title": title,
             "series_part": {"story": title, "part": 1, "of": 1}, "thumbnail_scene": min(len(scenes), 3), "thumbnail_hook": str(spec.get("hook", title))[:28].upper(),
-            "voice": {"kokoro": "tidal", "profile": VOICE}, "theme": "nursery", "genre": VOICE, "scenes": scenes,
-            "story": {"concept": spec.get("concept", "")},
+            "voice": {"kokoro": "tidal", "profile": VOICE}, "theme": "nursery", "genre": spec.get("genre", "fiction"), "palette": PALETTE, "scenes": scenes,
+            
             "youtube": {"title": title[:100], "description": spec.get("description", ""), "tags": tags, "pinned_comment": spec.get("pinned_comment", "")},
             "tiktok": {"caption": spec.get("pinned_comment") or title, "hashtags": list(spec.get("hashtags") or ["#psychology", "#story"]) + ["#tidalfolio"]}}
 
@@ -167,8 +171,8 @@ def write(idea=None, log=print, tries=4):
     import random
     import generate_script as G
     number = G.next_number()
-    concept = idea or random.choice(CONCEPTS)
-    brief = (f"Write one parable about: {concept}. Pick a fresh, concrete person and situation (not a miner digging a hole, not a dog with a collar). "
+    concept = idea or random.choice(PREMISES)
+    brief = (f"Write one enjoyable story about: {concept}. Make it fresh and concrete, with your own twist. "
              f"Titles already used, do not repeat their idea: {'; '.join(_used_titles()) or 'none yet'}.")
     msgs = [{"role": "system", "content": system_prompt()}, {"role": "user", "content": brief}]
     last_bad = []

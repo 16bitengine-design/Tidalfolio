@@ -34,6 +34,35 @@ NAVY = (26, 34, 70)
 CROWD = [(52, 86, 190), (190, 52, 60), (60, 160, 90), (150, 90, 200), (236, 120, 40), (40, 150, 170), (110, 76, 58)]
 COLS = {"gold": GOLD, "blue": CROWD[0], "red": CROWD[1], "green": CROWD[2], "purple": CROWD[3], "orange": CROWD[4], "teal": CROWD[5], "brown": CROWD[6],
         "white": (236, 232, 224), "grey": (120, 118, 126), "dark": (46, 40, 52)}
+PALETTES = {                      # the one light colour of the frame (accent), its highlight, and the hue the walls and earth are tinted with
+    "gold": ((255, 176, 28), (255, 214, 96)),
+    "teal": ((38, 214, 190), (150, 248, 232)),
+    "violet": ((176, 128, 255), (222, 200, 255)),
+    "coral": ((255, 112, 96), (255, 182, 168)),
+    "sky": ((80, 170, 255), (178, 218, 255)),
+}
+_PAL = {"name": "gold"}
+
+
+def set_palette(name):
+    """switch the accent colour of the whole look (the figures, light, cards and the caption keyword)"""
+    global GOLD, GOLD_HI
+    name = name if name in PALETTES else "teal"
+    GOLD, GOLD_HI = PALETTES[name]
+    COLS["gold"] = GOLD
+    _PAL["name"] = name
+
+
+def tn(c):
+    """a warm brown of the original look re-tinted to the palette's hue, same lightness"""
+    import colorsys
+    if _PAL["name"] == "gold":
+        return c
+    h, sat, _ = colorsys.rgb_to_hsv(*[v / 255 for v in GOLD])
+    r, g, b = colorsys.hsv_to_rgb(h, 0.55, max(c) / 255 * 1.05)
+    return (int(r * 255), int(g * 255), int(b * 255))
+
+
 SETS = ("alley", "void", "pit", "tower", "board", "office")
 CAMS = ("push", "pull", "hold", "left", "right")
 CARDS = ("counter", "big", "split", "stat")
@@ -83,18 +112,18 @@ GROUND_Y = 1500
 
 
 def place(kind, t, seed):
-    V.rect(0, 0, W, H, V.paint(shader=V.lin(0, 0, 0, H, [(0, (6, 5, 10)), (0.6, (16, 10, 12)), (1, (4, 3, 6))])))
+    V.rect(0, 0, W, H, V.paint(shader=V.lin(0, 0, 0, H, [(0, (6, 5, 10)), (0.6, tn((16, 10, 12))), (1, (4, 3, 6))])))
     if kind == "alley":
-        V.rect(0, 120, W, GROUND_Y, V.paint(shader=V.lin(0, 0, 0, GROUND_Y, [(0, (28, 14, 10)), (1, (70, 34, 20))])))
+        V.rect(0, 120, W, GROUND_Y, V.paint(shader=V.lin(0, 0, 0, GROUND_Y, [(0, tn((28, 14, 10))), (1, tn((70, 34, 20)))])))
         r = _rng(seed)
         for row in range(14):
             y = 130 + row * 90
-            V.line(0, y, W, y, (20, 10, 8), 4, 120)
+            V.line(0, y, W, y, tn((20, 10, 8)), 4, 120)
             for c in range(-1, 9):
                 x = c * 150 + (75 if row % 2 else 0)
-                V.line(x, y, x, y + 90, (20, 10, 8), 4, 120)
-        V.rrect(430, 560, 650, GROUND_Y - 10, 8, V.paint((16, 10, 12)))          # a door
-        V.rrect(448, 580, 632, GROUND_Y - 10, 6, V.paint((30, 18, 16)))
+                V.line(x, y, x, y + 90, tn((20, 10, 8)), 4, 120)
+        V.rrect(430, 560, 650, GROUND_Y - 10, 8, V.paint(tn((16, 10, 12))))          # a door
+        V.rrect(448, 580, 632, GROUND_Y - 10, 6, V.paint(tn((30, 18, 16))))
         V.rect(0, GROUND_Y, W, H, V.paint((10, 8, 10)))
         for x in (110, 880):                                                     # bins
             V.rrect(x, GROUND_Y - 150, x + 100, GROUND_Y, 8, V.paint((22, 20, 26)))
@@ -103,13 +132,13 @@ def place(kind, t, seed):
     elif kind == "pit":
         for i in range(12):
             y = 220 + i * 120
-            c = V.mixc((84, 52, 30), (26, 17, 12), i / 11)
+            c = V.mixc(tn((84, 52, 30)), tn((26, 17, 12)), i / 11)
             V.rect(0, y, W, y + 124, V.paint(c))
             r = _rng(seed + i)
             for _ in range(9):
                 V.oval(r.uniform(0, W), y + r.uniform(10, 110), r.uniform(6, 22), r.uniform(4, 12), V.paint(V.mixc(c, (0, 0, 0), 0.35), 200))
         V.rect(0, 0, W, 220, V.paint((8, 6, 12)))
-        V.rect(0, 190, W, 230, V.paint((70, 44, 22)))
+        V.rect(0, 190, W, 230, V.paint(tn((70, 44, 22))))
         spot(540, 300, 1100, 300, t, 90)
     elif kind == "tower":
         x0, x1, top = 300, 780, 330
@@ -154,8 +183,9 @@ def eyes(x, y, s, look=0.0, wide=1.0, blink=False):
             V.oval(x + dx * s, y, 19 * s, 19 * s, V.paint(GOLD))
 
 
-def person(x, y, s, t, act="stand", col=GOLD, face=1, seed=0, mood="calm", pointing=None):
+def person(x, y, s, t, act="stand", col=None, face=1, seed=0, mood="calm", pointing=None):
     """a yellow-faced figure: round head, big eyes, a plain coat, navy legs. y = the ground under the feet"""
+    col = col or GOLD
     ph = t * 2.6 + seed * 1.7
     bob = 4 * math.sin(ph * 0.7) + (7 * max(0.0, math.sin(ph)) ** 6 if act == "talk" else 0)
     slump = 26 if act in ("slump", "cower") else 0
@@ -216,7 +246,8 @@ def person(x, y, s, t, act="stand", col=GOLD, face=1, seed=0, mood="calm", point
     cv.restore()
 
 
-def ring(x, y, r, t, face=False, crown=False, col=GOLD):
+def ring(x, y, r, t, face=False, crown=False, col=None):
+    col = col or GOLD
     V.glow(x, y, r * 1.5, col, 90)
     V.oval(x, y, r, r, V.paint(col, 255, stroke=r * 0.16))
     V.oval(x, y, r * 0.86, r * 0.86, V.paint(V.lite(col, 0.4), 160, stroke=4))
@@ -227,7 +258,8 @@ def ring(x, y, r, t, face=False, crown=False, col=GOLD):
         V.poly([(x - 80 * s, y - 70 * s), (x - 80 * s, y - 130 * s), (x - 40 * s, y - 95 * s), (x, y - 140 * s), (x + 40 * s, y - 95 * s), (x + 80 * s, y - 130 * s), (x + 80 * s, y - 70 * s)], V.paint(col))
 
 
-def person_head(x, y, s, col=GOLD):
+def person_head(x, y, s, col=None):
+    col = col or GOLD
     V.oval(x, y, 78 * s, 82 * s, V.paint(col))
     eyes(x, y - 6 * s, s)
     V.curve([(x - 24 * s, y + 34 * s), (x, y + 46 * s), (x + 24 * s, y + 34 * s)], V.paint((90, 40, 10), stroke=7 * s))
