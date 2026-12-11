@@ -280,19 +280,19 @@ def test_noir_frame_draws_and_captions_have_a_gold_word():
 def test_parable_rules_and_compile():
     import json, glob
     from puppet import parable as P
-    s = json.load(open(glob.glob("scripts/041-*.json")[0]))
-    spec = {"title": "T", "hook": "H", "description": "d", "scenes": [
+    s = json.load(open(glob.glob("scripts/045-*.json")[0]))
+    spec = {"title": "T", "hook": "H", "description": "d", "genre": "fairytale", "scenes": [
         {"narration": sc["narration"], "set": sc["noir"]["set"], "cast": sc["noir"]["cast"], "card": sc["noir"].get("card"), "key": sc["noir"]["key"], "cam": sc["noir"]["cam"]}
         for sc in s["scenes"]]}
-    spec["needs_time"] = True
-    spec["scenes"][2]["narration"] = "Just a speck. But he wanted more."
     assert P.problems(spec) == []
     out = P.compile_parable(spec, 99)
-    assert out["look"] == "noir" and out["voice"]["profile"] == "sweet" and out["slug"].startswith("099-")
+    assert out["look"] == "noir" and out["voice"]["profile"] == "sweet" and out["slug"].startswith("099-") and out["palette"] == "teal"
+    spec["scenes"][3]["card"] = {"kind": "counter", "big": "DAY 9"}
     spec["needs_time"] = False
     assert any("counter" in b for b in P.problems(spec))
     spec["needs_time"] = True
-    spec["scenes"][3]["card"] = {"kind": "counter", "big": "DAY 9"}
+    assert not any("counter" in b for b in P.problems(spec))
+    spec["scenes"][3]["card"] = None
     spec["scenes"][3]["card"] = None
     spec["scenes"][5]["cast"] = [{"k": "dragon"}]
     assert any("dragon" in b for b in P.problems(spec))
