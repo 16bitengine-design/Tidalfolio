@@ -1,0 +1,591 @@
+{
+ "engine": "puppet",
+ "look": "noir",
+ "slug": "044-the-chalk-circle",
+ "title": "The Chalk Circle",
+ "short_title": "The Chalk Circle",
+ "series_part": {
+  "story": "The Chalk Circle",
+  "part": 1,
+  "of": 1
+ },
+ "thumbnail_scene": 3,
+ "thumbnail_hook": "THE LINE WAS GONE",
+ "voice": {
+  "kokoro": "tidal",
+  "profile": "sweet"
+ },
+ "theme": "nursery",
+ "genre": "sweet",
+ "scenes": [
+  {
+   "narration": "A teacher once drew a chalk circle around a boy.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "stand"
+     },
+     {
+      "k": "kid",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "circle"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Stay inside it, she said. Just for today.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "point",
+      "col": "purple"
+     },
+     {
+      "k": "kid",
+      "x": 0.7,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "stay"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The boy stayed. He was a good boy.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "good"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The next day, the circle was still there.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "circle"
+    ],
+    "cam": "push",
+    "card": {
+     "kind": "big",
+     "text": "STAY",
+     "size": 170
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "So he stayed inside it again.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "again"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Once, he put one foot out.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.5,
+      "act": "reach"
+     }
+    ],
+    "key": [
+     "foot"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The teacher frowned. He pulled it back.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.5,
+      "act": "cower"
+     },
+     {
+      "k": "woman",
+      "x": 0.8,
+      "act": "point",
+      "col": "purple"
+     }
+    ],
+    "key": [
+     "frowned"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "That is all it took.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.5,
+      "act": "cower"
+     }
+    ],
+    "key": [
+     "all"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Rain came. The chalk began to fade.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "rain"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The teacher moved to another town.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "stand",
+      "col": "purple"
+     }
+    ],
+    "key": [
+     "moved"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Years passed. The line washed away.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "washed"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The boy grew tall. He grew into a man.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "tall"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "But he never stepped out of the place the circle had been.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "cower"
+     }
+    ],
+    "key": [
+     "never"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Nothing was holding him. No chalk. No teacher.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "nothing"
+    ],
+    "cam": "hold",
+    "card": {
+     "kind": "big",
+     "text": "NOTHING",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Only a memory of what happened when he tried.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "eye"
+     }
+    ],
+    "key": [
+     "memory"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Psychologists call it learned helplessness.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "ring",
+      "face": true
+     }
+    ],
+    "key": [
+     "helplessness"
+    ],
+    "cam": "hold",
+    "card": {
+     "kind": "big",
+     "text": "LEARNED LIMITS",
+     "size": 110
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "When we are stopped enough times, we stop ourselves.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "stop"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The job you never apply for.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "reach"
+     }
+    ],
+    "key": [
+     "job"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The person you never ask.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "reach"
+     },
+     {
+      "k": "woman",
+      "x": 0.7,
+      "act": "stand",
+      "col": "teal"
+     }
+    ],
+    "key": [
+     "ask"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The idea you decided was not for people like you.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "idea"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Somewhere, someone once frowned.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "point",
+      "col": "purple"
+     }
+    ],
+    "key": [
+     "frowned"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "And you have been standing still ever since.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "still"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The circle is gone. It has been gone for years.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "gone"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The only thing left is the habit of staying.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "cower"
+     }
+    ],
+    "key": [
+     "habit"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "So take one small step.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "reach"
+     }
+    ],
+    "key": [
+     "step"
+    ],
+    "cam": "left",
+    "card": {
+     "kind": "big",
+     "text": "ONE STEP",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Then another. Watch what does not happen.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "another"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "No one is going to stop you.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "ring"
+     }
+    ],
+    "key": [
+     "stop"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "So tell me. Where is your chalk circle?",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "circle"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  }
+ ],
+ "story": {
+  "concept": "learned helplessness and self-imposed limits"
+ },
+ "youtube": {
+  "title": "The Chalk Circle",
+  "description": "A teacher draws a chalk circle around a boy. Years later the chalk is gone, but he never steps out. Learned limits.",
+  "tags": [
+   "psychology",
+   "learned helplessness",
+   "limiting beliefs",
+   "mindset",
+   "story"
+  ],
+  "pinned_comment": "What is your chalk circle?"
+ },
+ "tiktok": {
+  "caption": "What is your chalk circle?",
+  "hashtags": [
+   "#psychology",
+   "#mindset",
+   "#limitingbeliefs",
+   "#parable",
+   "#tidalfolio"
+  ]
+ }
+}

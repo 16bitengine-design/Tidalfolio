@@ -1,0 +1,589 @@
+{
+ "engine": "puppet",
+ "look": "noir",
+ "slug": "042-the-stain-nobody-saw",
+ "title": "The Stain Nobody Saw",
+ "short_title": "The Stain Nobody Saw",
+ "series_part": {
+  "story": "The Stain Nobody Saw",
+  "part": 1,
+  "of": 1
+ },
+ "thumbnail_scene": 3,
+ "thumbnail_hook": "NOBODY WAS LOOKING",
+ "voice": {
+  "kokoro": "tidal",
+  "profile": "sweet"
+ },
+ "theme": "nursery",
+ "genre": "sweet",
+ "scenes": [
+  {
+   "narration": "Leo woke up with one tiny stain on his shirt.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "stain"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Just a small brown stain. Right on the chest.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "reach"
+     }
+    ],
+    "key": [
+     "chest"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He was sure the whole world would see it.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "eye"
+     }
+    ],
+    "key": [
+     "world"
+    ],
+    "cam": "push",
+    "card": {
+     "kind": "big",
+     "text": "SEEN?",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "So he walked to school with his arm across it.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "cower"
+     }
+    ],
+    "key": [
+     "arm"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "A girl smiled at him. He froze.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "cower"
+     },
+     {
+      "k": "woman",
+      "x": 0.7,
+      "act": "stand",
+      "col": "teal"
+     }
+    ],
+    "key": [
+     "froze"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "She knows, he thought. She must know.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "cower"
+     }
+    ],
+    "key": [
+     "knows"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Two boys laughed by the gate.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "n": 2,
+      "act": "talk",
+      "x": 0.5,
+      "y": 1500
+     }
+    ],
+    "key": [
+     "laughed"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "They are laughing at me, he thought.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "laughing"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Every glance felt like a spotlight.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "cower"
+     },
+     {
+      "k": "eye"
+     }
+    ],
+    "key": [
+     "spotlight"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "His face burned all morning.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "burned"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "In class, he never raised his hand.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "never"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He ate lunch alone, hunched over.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "alone"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "All day, he carried a weight no one could see.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "weight"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Then the bell rang, and he looked up.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "looked"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The girl was reading. The boys were arguing about a game.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "stand",
+      "col": "teal"
+     },
+     {
+      "k": "crowd",
+      "n": 2,
+      "act": "talk",
+      "x": 0.7,
+      "y": 1500
+     }
+    ],
+    "key": [
+     "reading"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Nobody was looking at him. Nobody ever had.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "nobody"
+    ],
+    "cam": "pull",
+    "card": {
+     "kind": "big",
+     "text": "NOBODY",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Everyone was busy being the star of their own worry.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "crowd",
+      "n": 6,
+      "act": "cower",
+      "x": 0.5,
+      "y": 1500
+     }
+    ],
+    "key": [
+     "worry"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Psychologists call it the spotlight effect.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "ring",
+      "face": true
+     }
+    ],
+    "key": [
+     "spotlight"
+    ],
+    "cam": "hold",
+    "card": {
+     "kind": "big",
+     "text": "SPOTLIGHT",
+     "size": 140
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "We think we are watched far more than we are.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "eye"
+     }
+    ],
+    "key": [
+     "watched"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The word you stumbled on last week.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "talk"
+     }
+    ],
+    "key": [
+     "stumbled"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The photo you hate. The shirt you regret.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "cower"
+     }
+    ],
+    "key": [
+     "photo"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Most people forgot it by lunch.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "crowd",
+      "n": 5,
+      "act": "stand",
+      "x": 0.5,
+      "y": 1500
+     }
+    ],
+    "key": [
+     "forgot"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "They were too busy wondering what you thought of them.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "crowd",
+      "n": 6,
+      "act": "cower",
+      "x": 0.5,
+      "y": 1500
+     }
+    ],
+    "key": [
+     "wondering"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "So wear the stain.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "stain"
+    ],
+    "cam": "pull",
+    "card": {
+     "kind": "big",
+     "text": "WEAR IT",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Raise your hand. Say the clumsy thing.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "reach"
+     }
+    ],
+    "key": [
+     "hand"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The spotlight was never on you.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "ring"
+     }
+    ],
+    "key": [
+     "never"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "It was only ever in your head.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "head"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "So tell me. Who are you hiding from?",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "hiding"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  }
+ ],
+ "story": {
+  "concept": "the spotlight effect"
+ },
+ "youtube": {
+  "title": "The Stain Nobody Saw",
+  "description": "A boy hides a tiny stain all day. The spotlight effect: we think we are watched far more than we are.",
+  "tags": [
+   "psychology",
+   "spotlight effect",
+   "anxiety",
+   "mindset",
+   "story"
+  ],
+  "pinned_comment": "Who are you hiding from?"
+ },
+ "tiktok": {
+  "caption": "Who are you hiding from?",
+  "hashtags": [
+   "#psychology",
+   "#mindset",
+   "#spotlighteffect",
+   "#parable",
+   "#tidalfolio"
+  ]
+ }
+}
