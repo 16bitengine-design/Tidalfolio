@@ -251,3 +251,13 @@ def test_every_colour_in_the_wardrobe_and_the_lead_cast_is_one_the_designer_know
         for k in ("top", "bottom", "shoes", "accent", "hat_color"):
             assert st["design"].get(k) is None or st["design"][k] in DZ.NAMES, (name, k)
     assert [n for n in CA.STARS] == list(CA.NAMES) and len(CA.NAMES) == 5
+
+
+def test_hands_rest_unless_the_narration_says_the_gesture():
+    scr = {"engine": "puppet", "scenes": [{"narration": "The baker stood in the shop. Later she waved at the judge.", "world": "toon_day_shop", "popups": [], "things": [
+        {"type": "human", "id": "baker", "role": "baker", "gender": "female", "x": 130.0, "y": 1240.0, "action": "cheer", "mood": "happy"},
+        {"type": "human", "id": "judge", "role": "judge", "gender": "male", "x": 400.0, "y": 1240.0, "action": "clasp", "mood": "neutral"}]}]}
+    SY.autodirect(scr)
+    hs = {t["id"]: t for t in scr["scenes"][0]["things"] if t.get("type") == "human"}
+    assert hs["judge"]["action"] == "stand"                                              # the narration never says he clasps anything
+    assert hs["baker"]["action"] == "stand" or (isinstance(hs["baker"]["action"], dict) and hs["baker"]["action"]["step"][0][1] == "stand")   # no cheering the whole scene

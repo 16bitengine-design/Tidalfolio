@@ -506,7 +506,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "offer",
+     "action": "stand",
      "seed": 38,
      "bounce": {
       "sin": {
@@ -871,7 +871,7 @@
       0
      ],
      "mood": "neutral",
-     "action": "hips",
+     "action": "stand",
      "seed": 1,
      "carry": "hammer",
      "bounce": {
@@ -939,7 +939,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "clasp",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@folded",
+        "reach"
+       ]
+      ]
+     },
      "seed": 38,
      "bounce": {
       "sin": {
@@ -1215,7 +1226,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "wave",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@dropped",
+        "place"
+       ]
+      ]
+     },
      "seed": 1,
      "carry": "hammer",
      "bounce": {
@@ -1899,7 +1921,18 @@
       10
      ],
      "mood": "angry",
-     "action": "point",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@pushed",
+        "reach"
+       ]
+      ]
+     },
      "seed": 6,
      "carry": {
       "step": [
@@ -2215,7 +2248,7 @@
       6
      ],
      "mood": "sleepy",
-     "action": "think",
+     "action": "stand",
      "seed": 6,
      "bounce": {
       "sin": {
@@ -2593,7 +2626,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "offer",
+     "action": "stand",
      "seed": 11,
      "bounce": {
       "sin": {
@@ -3261,7 +3294,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "talk",
+     "action": "stand",
      "seed": 38,
      "talk": {
       "sin": {
@@ -3337,7 +3370,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "clasp",
+     "action": "stand",
      "seed": 11,
      "bounce": {
       "sin": {

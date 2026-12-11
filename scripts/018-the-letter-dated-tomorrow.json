@@ -78,7 +78,7 @@
       -8
      ],
      "mood": "shocked",
-     "action": "think",
+     "action": "stand",
      "seed": 12,
      "carry": {
       "step": [
@@ -253,7 +253,7 @@
       -4
      ],
      "mood": "scared",
-     "action": "think",
+     "action": "stand",
      "seed": 12,
      "carry": "letter",
      "bounce": {
@@ -476,7 +476,18 @@
       -8
      ],
      "mood": "shocked",
-     "action": "think",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@read",
+        "hold"
+       ]
+      ]
+     },
      "seed": 2,
      "carry": "letter",
      "bounce": {
@@ -963,7 +974,18 @@
       -6
      ],
      "mood": "sad",
-     "action": "wipe",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@knelt",
+        "cower"
+       ]
+      ]
+     },
      "seed": 36,
      "carry": "none",
      "tear": {
@@ -1357,7 +1379,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "wave",
+     "action": "stand",
      "seed": 2,
      "carry": "none",
      "bounce": {
@@ -1580,7 +1602,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "wave",
+     "action": "stand",
      "seed": 12,
      "carry": "letter",
      "bounce": {
@@ -1646,7 +1668,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "cheer",
+     "action": "stand",
      "seed": 36,
      "carry": "none",
      "bounce": {
@@ -1868,7 +1890,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "laugh",
+     "action": "stand",
      "seed": 36,
      "carry": "none",
      "bounce": {
@@ -2169,7 +2191,18 @@
       -6
      ],
      "mood": "sad",
-     "action": "clasp",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@held",
+        "hold"
+       ]
+      ]
+     },
      "seed": 12,
      "carry": "letter",
      "tear": {
@@ -2474,7 +2507,18 @@
       -6
      ],
      "mood": "sad",
-     "action": "hugself",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@read",
+        "hold"
+       ]
+      ]
+     },
      "seed": 12,
      "carry": "none",
      "tear": {

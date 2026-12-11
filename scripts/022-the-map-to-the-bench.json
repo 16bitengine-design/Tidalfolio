@@ -157,7 +157,7 @@
       -8
      ],
      "mood": "shocked",
-     "action": "reach",
+     "action": "stand",
      "seed": 38,
      "carry": "none",
      "bounce": {
@@ -322,7 +322,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "think",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@opened",
+        "reach"
+       ]
+      ]
+     },
      "seed": 38,
      "carry": "map",
      "bounce": {
@@ -2570,7 +2581,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "hugself",
+     "action": "stand",
      "seed": 38,
      "carry": {
       "step": [
@@ -3527,7 +3538,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "clasp",
+     "action": "stand",
      "seed": 38,
      "carry": "map",
      "tear": {

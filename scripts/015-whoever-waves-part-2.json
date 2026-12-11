@@ -343,7 +343,18 @@
       -4
      ],
      "mood": "happy",
-     "action": "laugh",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@giggled.",
+        "laugh"
+       ]
+      ]
+     },
      "seed": 36,
      "bounce": {
       "sin": {
@@ -508,7 +519,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "shrug",
+     "action": "stand",
      "seed": 37,
      "tear": {
       "kf": [
@@ -665,7 +676,7 @@
       -6
      ],
      "mood": "sad",
-     "action": "hugself",
+     "action": "stand",
      "seed": 2,
      "tear": {
       "kf": [
@@ -744,7 +755,7 @@
       0
      ],
      "mood": "neutral",
-     "action": "offer",
+     "action": "stand",
      "seed": 12,
      "carry": {
       "step": [
@@ -905,7 +916,18 @@
       0
      ],
      "mood": "neutral",
-     "action": "talk",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@read",
+        "hold"
+       ]
+      ]
+     },
      "seed": 12,
      "carry": "letter",
      "talk": {

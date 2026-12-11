@@ -79,7 +79,7 @@
       6
      ],
      "mood": "smug",
-     "action": "think",
+     "action": "stand",
      "seed": 20,
      "carry": "none",
      "bounce": {
@@ -390,7 +390,7 @@
       6
      ],
      "mood": "smug",
-     "action": "think",
+     "action": "stand",
      "seed": 20,
      "carry": {
       "step": [
@@ -546,7 +546,7 @@
       6
      ],
      "mood": "smug",
-     "action": "hips",
+     "action": "stand",
      "seed": 20,
      "carry": "none",
      "bounce": {
@@ -770,7 +770,7 @@
       -8
      ],
      "mood": "shocked",
-     "action": "facepalm",
+     "action": "stand",
      "seed": 20,
      "carry": "none",
      "bounce": {
@@ -937,7 +937,18 @@
       -4
      ],
      "mood": "scared",
-     "action": "think",
+     "action": {
+      "step": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        "@remember",
+        "think"
+       ]
+      ]
+     },
      "seed": 20,
      "carry": "none",
      "bounce": {
@@ -1461,7 +1472,7 @@
       0
      ],
      "mood": "neutral",
-     "action": "reach",
+     "action": "stand",
      "seed": 20,
      "carry": "none",
      "bounce": {
@@ -1527,7 +1538,7 @@
       -4
      ],
      "mood": "happy",
-     "action": "beckon",
+     "action": "stand",
      "seed": 36,
      "carry": "none",
      "bounce": {
@@ -2388,7 +2399,7 @@
       6
      ],
      "mood": "sleepy",
-     "action": "hugself",
+     "action": "stand",
      "seed": 20,
      "carry": "none",
      "bounce": {
