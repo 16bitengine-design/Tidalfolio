@@ -31,9 +31,9 @@ QUEUE = ROOT / "queue-puppet.txt"
 DONE = ROOT / "done-puppet.txt"
 MIN_LEN, MAX_LEN = 90.0, 210.0
 CHECK_ROUNDS = 5       # check-and-rewrite rounds before a story is dropped (3 was too few when a rewrite fixed the editor notes but broke the length)
-AIM = "aim for 120 to 170 seconds"
-WORDS_LO, WORDS_HI = 220, 300      # narration words per part that land on 50 to 57 s with the real narrator (measured on published videos: 94 to 99 words ran 50.7 to 57 s)
-WORDS_MIN, WORDS_MAX = 170, 360    # outside this a part is sent back at once, before the slow real-voice measurement
+AIM = "aim for 95 to 125 seconds: long enough to be told well, short enough that nothing drags"
+WORDS_LO, WORDS_HI = 170, 215      # narration words per part that land on 50 to 57 s with the real narrator (measured on published videos: 94 to 99 words ran 50.7 to 57 s)
+WORDS_MIN, WORDS_MAX = 140, 260    # outside this a part is sent back at once, before the slow real-voice measurement
 SEC_PER_WORD, SCENE_OVERHEAD, END_CARD = 0.55, 0.3, 3.5     # measured on the real narrator; used only when the voice model is absent
 
 SERIES = {"Funny People": "ordinary people in extraordinary little crises: a baker, a boss, a mechanic, a grandmother, a teacher ... pride, rivalry, secrets, misunderstandings"}
@@ -653,7 +653,7 @@ def _part_problems(part, cast, k, word, uw_part, n=None):
             bad.append(f"part {k}: the tone must be clear and must change as the story turns: use at least two different tones, and at most two calm scenes (tones now: {', '.join(tones)}).")
         nwords = sum(len(re.findall(r"[A-Za-z0-9']+", str(x.get("narration", "")))) for x in scenes)
         if not WORDS_MIN <= nwords <= WORDS_MAX:
-            bad.append(f"part {k}: the narration has {nwords} words; every part needs {WORDS_LO} to {WORDS_HI} words in total to run 120 to 170 seconds. "
+            bad.append(f"part {k}: the narration has {nwords} words; every part needs {WORDS_LO} to {WORDS_HI} words in total to run 95 to 125 seconds. "
                        f"{'Add' if nwords < WORDS_MIN else 'Cut'} about {abs(int((WORDS_LO + WORDS_HI) / 2) - nwords)} words (longer or sharper lines, not filler scenes).")
         first = scenes[0]
         _open_hook(first)                      # a missing opening mood or popup is a mechanical slip: add it rather than loop on it

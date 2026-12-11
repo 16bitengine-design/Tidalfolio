@@ -71,8 +71,8 @@ def channel_style():
 PROFILES = {
     "fiction":   dict(blend=CHANNEL_BLEND, speed=0.82, pitch=-0.5, bass=3.0, presence=2.5, sent_gap=0.50, short_gap=0.70, clause_gap=0.14),   # the channel's own voice
     "comic":     dict(blend=(("bm_lewis", 0.4), ("am_michael", 0.4), ("am_puck", 0.2)), speed=0.90, pitch=0.3, bass=2.0, presence=3.5, sent_gap=0.38, short_gap=0.50, clause_gap=0.10),
-    "fairytale": dict(blend=(("bm_fable", 0.6), ("bm_george", 0.4)), speed=0.76, pitch=-0.2, bass=2.5, presence=1.5, sent_gap=0.65, short_gap=0.90, clause_gap=0.20),
-    "drama":     dict(blend=(("bm_daniel", 0.5), ("bm_lewis", 0.5)), speed=0.78, pitch=-1.4, bass=4.5, presence=2.0, sent_gap=0.60, short_gap=0.95, clause_gap=0.18),
+    "fairytale": dict(blend=(("bm_fable", 0.6), ("bm_george", 0.4)), speed=0.80, pitch=-0.2, bass=2.5, presence=1.5, sent_gap=0.50, short_gap=0.70, clause_gap=0.16),
+    "drama":     dict(blend=(("bm_daniel", 0.5), ("bm_lewis", 0.5)), speed=0.80, pitch=-1.4, bass=4.5, presence=2.0, sent_gap=0.50, short_gap=0.80, clause_gap=0.16),
 }
 GENRES = tuple(PROFILES)
 _styles = {}
