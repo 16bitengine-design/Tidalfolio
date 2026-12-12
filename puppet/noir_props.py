@@ -10,7 +10,7 @@ import re
 from . import vector as V
 
 PROPS = ("ladder", "roof", "loaf", "dog", "jar", "net", "hill", "tree", "cloud", "star", "sun", "moon", "door", "chair", "table", "cake", "key", "lantern",
-         "book", "letter", "flower", "heart", "bird", "cat", "fish", "boat", "bell", "bed", "clock", "well", "bucket", "sack")
+         "book", "letter", "flower", "heart", "bird", "cat", "fish", "boat", "bell", "bed", "clock", "well", "bucket", "sack", "ghost")
 
 # word (singular or plural, lower case) -> the cast kinds that satisfy it
 NEEDS = {
@@ -23,7 +23,7 @@ NEEDS = {
     "book": ("book",), "books": ("book",), "letter": ("letter",), "letters": ("letter",), "flower": ("flower",), "flowers": ("flower",), 
     "heart": ("heart",), "bird": ("bird",), "birds": ("bird",), "cat": ("cat",), "fish": ("fish",), "boat": ("boat",), "ship": ("boat",), 
     "bell": ("bell",), "bells": ("bell",), "bed": ("bed",), "clock": ("clock",), "clocks": ("clock",), "well": ("well",), "bucket": ("bucket",), "sack": ("sack",), "bag": ("sack",),
-    "window": ("window",), "coin": ("coin",), "coins": ("coin",), "crown": ("crown",), "king": ("crown",), "queen": ("crown",),
+    "window": ("window",), "ghost": ("ghost",), "ghosts": ("ghost",), "coin": ("coin",), "coins": ("coin",), "crown": ("crown",), "king": ("crown",), "queen": ("crown",),
     "crowd": ("crowd",), "town": ("crowd",), "village": ("crowd",), "villagers": ("crowd",), "everyone": ("crowd",), "neighbours": ("crowd",), "people": ("crowd",), "children": ("crowd",),
     "eye": ("eye",), "eyes": ("eye",), "pickaxe": ("pick",),
 }
@@ -375,6 +375,39 @@ def draw_bucket(t, c):
 def draw_sack(t, c):
     solid([(-110, 0), (-130, -140), (-70, -250), (-30, -270), (30, -270), (70, -250), (130, -140), (110, 0)], 8)
     ln(-40, -255, 40, -255, 12, True)
+
+
+def draw_ghost(t, c):
+    """a floating sheet-ghost: round top, wavy hem, big eyes; the act changes the arms and the mood"""
+    g, hi = pal()
+    act = c.get("act", "stand")
+    hov = 18 * math.sin(t * 1.8) - 60
+    sh = 8 * math.sin(t * 30) if act == "cower" else 0
+    droop = 50 if act in ("slump", "cower") else 0
+    top = -520 + droop
+    pts = [(-150 + sh, hov - 40)]
+    pts += [(-150 + sh, hov + top * 0.0 - 330 + droop), (-110, hov + top + 50), (0, hov + top), (110, hov + top + 50), (150 + sh, hov - 330 + droop), (150 + sh, hov - 40)]
+    for i in range(7):                                                                  # the wavy hem
+        x = 150 - i * 50
+        pts.append((x, hov - 40 + (30 if i % 2 == 0 else -10) + 10 * math.sin(t * 4 + i)))
+    solid(pts, 8, a=235)
+    for dx in (-48, 48):
+        V.oval(dx, hov - 290 + droop, 24, 30 if act != "cower" else 36, V.paint((255, 252, 240)))
+        V.oval(dx + 6, hov - 286 + droop, 11, 13, V.paint((20, 14, 20)))
+    if act == "talk":
+        V.oval(0, hov - 220 + droop, 22, 10 + 14 * abs(math.sin(t * 7)), V.paint((20, 14, 20)))
+    elif act in ("cower", "slump"):
+        V.curve([(-30, hov - 205 + droop), (0, hov - 225 + droop), (30, hov - 205 + droop)], V.paint((20, 14, 20), 255, stroke=7))
+    else:
+        V.curve([(-30, hov - 225 + droop), (0, hov - 205 + droop), (30, hov - 225 + droop)], V.paint((20, 14, 20), 255, stroke=7))
+    arm = {"cheer": [(-150, hov - 260), (-230, hov - 420), (-170, hov - 470)], "reach": [(150, hov - 230), (260, hov - 250), (320, hov - 230)],
+           "shove": [(150, hov - 230), (250, hov - 200), (330, hov - 200)], "point": [(150, hov - 230), (260, hov - 270), (330, hov - 300)]}.get(act)
+    if act == "cheer":
+        V.curve(arm, V.paint(g, 255, stroke=12))
+        V.curve([(150, hov - 260), (230, hov - 420), (170, hov - 470)], V.paint(g, 255, stroke=12))
+    elif arm:
+        V.curve(arm, V.paint(g, 255, stroke=12))
+    V.glow(0, hov - 250, 340, g, 40)
 
 
 DRAW = {k: globals()["draw_" + k] for k in PROPS}

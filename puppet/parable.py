@@ -18,12 +18,20 @@ PALETTE = "teal"
 PREMISES = ("a lighthouse keeper whose lamp is stolen by a mischievous cloud", "two rival gardeners who share one magic seed",
             "a boy who sells echoes at the market", "a tailor who sews a coat for the wind", "a clockmaker whose clocks start telling jokes",
             "a village that lost its laughter and a girl who finds it in a well", "a sleepy dragon who is afraid of the dark", "a mail carrier delivering a letter to the sea",
-            "a night-market cook whose soup makes people tell the truth", "a king who swaps places with his cook for one day", "a ghost who is too polite to haunt anyone",
+            "a night-market cook whose soup makes people tell the truth", "a king who swaps places with his cook for one day", "a ghost who is far too polite to haunt anyone",
             "a robot learning to tell a bedtime story", "a thief who steals a lullaby and cannot stop humming it", "a snowman who wants to see summer")
 GENRE_LIST = ("comic", "fairytale", "drama", "fiction")
 
 
 SYSTEM = """You write short, enjoyable, entertaining stories for the channel Tidal Folio: a comic, a fairytale, a drama or a piece of fiction, told like a gripping reel. Plain, warm, gentle voice (a sweet, soft narrator). NEVER a lesson, a lecture or a talk about psychology: the viewer is here to be delighted, moved or amused.
+
+WHAT MAKES IT ENTERTAINING (the most important part)
+- A hero with ONE clear want and ONE funny flaw, shown in the first three lines.
+- THREE attempts that escalate, each failing in a new and surprising way; the third is the funniest (rule of three). Show the fails, never summarise them.
+- At least 6 lines of dialogue in the plain form: the father said, it is just the wind. Give each speaker a distinct voice. Funny small details beat big vague wonder.
+- A running gag that returns in the last scene.
+- A REVERSAL that turns the flaw into the hero's strength, and a last image that pays off the first line.
+- Never explain feelings or morals; show them. No quiet nothing-happens stories: something must go wrong in every scene.
 
 HOW THE STORY GOES
 1. HOOK in the first line: one concrete person doing or wanting one odd thing, or a startling fact about them. No scene-setting, no "once upon a time".
@@ -44,7 +52,7 @@ PICTURES (the "noir" block of every scene)
   "set":  alley | void | pit | tower | board | office     (the place: alley = brick wall and lamp; pit = digging, strata; tower = a lit building; board = chess floor; office = desks; void = black)
   "cast": a list of at most 3 things, each {{"k": ..., "x": 0.0 to 1.0, "act": ..., "col": ...}}
       k:   man | woman | kid | crowd (add "n": 3 to 9) | ring (add "face": true or "crown": true) | eye | coin | window | pick |
-           props: ladder roof loaf dog jar net hill tree cloud star sun moon door chair table cake key lantern book letter flower heart bird cat fish boat bell bed clock well bucket sack  (moon and ring take "face": true; a prop may take "s": size 0.5 to 2)
+           props: ladder roof loaf dog jar net hill tree cloud star sun moon door chair table cake key lantern book letter flower heart bird cat fish boat bell bed clock well bucket sack ghost  (moon and ring take "face": true; a prop may take "s": size 0.5 to 2)
       act: stand | talk | point | dig | slump | cheer | reach | cower | shove | climb | lean | run          col: gold | blue | red | green | purple | orange | teal | brown | white
       "on": "roof" puts a thing or a person on top of the roof (also table, hill, chair, bed, boat) in the same scene. "sleeper": true on a bed shows someone asleep in it.
       a person needs "x" (0.3 left, 0.5 middle, 0.7 right); two people share a scene at x 0.3 and 0.7.
@@ -130,7 +138,7 @@ def problems(spec):
             bad.append(f"scene {i}: {m}. Draw what you say, or say what you can draw.")
     if spec.get("genre") not in GENRE_LIST:
         bad.append(f"'genre' must be one of {GENRE_LIST}.")
-    if re.search(r"psycholog|the moral|lesson", " ".join(s.get("narration", "") for s in sc), re.I):
+    if re.search(r"psycholog|the moral|moral of|learn(ed)? (a|that|to)\b", " ".join(s.get("narration", "") for s in sc), re.I):
         bad.append("no lessons, morals or psychology talk: tell an enjoyable story.")
     if re.search(r"subscribe|follow (me|us|for)|like and|part 2|next time", " ".join(s.get("narration", "") for s in sc), re.I):
         bad.append("no sign-off, no calls to subscribe or follow, no 'part 2'.")
@@ -204,6 +212,24 @@ def _used_titles():
     return [t for t in out if t][-60:]
 
 
+def punch_up(G, spec, log=print):
+    """one tough-editor pass: score it for laughs, surprise and heart, and rewrite it if any score is weak (kept only if it still passes every rule)"""
+    msgs = [{"role": "system", "content": system_prompt()},
+            {"role": "user", "content": "You are a tough comedy editor. Here is a story:\n" + json.dumps(spec) +
+             "\nScore it 1 to 10 for LAUGHS, SURPRISE and HEART. If any score is below 8, rewrite the story to fix the weakest part (sharper fails, funnier dialogue, a stronger reversal) "
+             "while keeping every rule and the same JSON shape. Reply with ONE JSON object: {\"scores\": {\"laughs\": n, \"surprise\": n, \"heart\": n}, \"story\": <the whole story object, rewritten or unchanged>}."}]
+    try:
+        raw = G.call_openai(msgs, 0.9)
+        out = json.loads(G._json_only(raw)) if hasattr(G, "_json_only") else json.loads(raw)
+        new = out.get("story") or {}
+        log(f"Editor scores: {out.get('scores')}")
+        if new and not problems(new):
+            return new
+    except Exception as e:
+        log(f"(the editing pass was skipped: {e})")
+    return spec
+
+
 def write(idea=None, log=print, tries=4):
     sys.path.insert(0, str(ROOT))
     import random
@@ -224,6 +250,7 @@ def write(idea=None, log=print, tries=4):
             continue
         last_bad = problems(spec)
         if not last_bad:
+            spec = punch_up(G, spec, log)
             name = save(compile_parable(spec, number))
             log(f"Queued {name}")
             return [name]
