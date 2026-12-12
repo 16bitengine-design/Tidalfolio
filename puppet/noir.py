@@ -211,7 +211,8 @@ def person(x, y, s, t, act="stand", col=None, face=1, seed=0, mood="calm", point
     body_top = -430 + slump - bob
     V.rrect(-74, body_top, 74, -180, 40, V.paint(col))
     V.rrect(-74, body_top, 74, -180, 40, V.paint(V.lite(col, 0.4), 120, stroke=6))
-    V.rrect(-34, body_top + 120, 34, body_top + 170, 12, V.paint(V.dark(col, 0.25)))
+    if act != "climb":
+        V.rrect(-34, body_top + 120, 34, body_top + 170, 12, V.paint(V.dark(col, 0.25)))           # (no front pocket when seen from behind)
     arm = V.paint(col, stroke=34)
     sh_y = body_top + 44
     if act == "point" or pointing:
@@ -254,6 +255,12 @@ def person(x, y, s, t, act="stand", col=None, face=1, seed=0, mood="calm", point
     V.oval(0, hy, 78, 82, V.paint(col))                                                # head
     V.oval(0, hy, 78, 82, V.paint(V.lite(col, 0.45), 130, stroke=6))
     V.oval(0, hy - 62, 66, 30, V.paint(V.dark(col, 0.4)))                              # hair
+    if act == "climb":                                                                  # seen from behind: all hair, no face
+        V.oval(0, hy - 4, 80, 84, V.paint(V.dark(col, 0.4)))
+        for sx in (-1, 1):
+            V.oval(sx * 130, sh_y - 90 + sx * 40 * math.sin(t * 3.2 + seed), 20, 20, V.paint(V.lite(col, 0.3)))     # hands on the rungs
+        cv.restore()
+        return
     wide = 1.0 + (0.45 if mood == "shock" else 0)
     eyes(0, hy - 6, 1.0, 0.7 if act not in ("slump",) else 0.0, wide, blink=(int(t * 2 + seed * 3) % 9 == 0 and (t * 2 + seed * 3) % 1 < 0.12))
     if mood == "grim" or act in ("slump", "shove"):
@@ -435,6 +442,27 @@ def _time(sc, v, ctx, default):
     return float(v)
 
 
+ANCHORS = {"roof": (-125, -410, 125), "table": (0, -190, 0), "hill": (0, -270, 0), "chair": (0, -190, 0), "bed": (0, -120, 0), "boat": (0, -120, 0)}
+
+
+def stack(cast):
+    """things with "on": "roof" (etc.) are placed on top of that thing in the same scene; people stand on its other side"""
+    out = []
+    for c in cast:
+        base = next((b for b in cast if b.get("k") == c.get("on")), None) if c.get("on") else None
+        if base is None:
+            out.append(c)
+            continue
+        dx, dy, pdx = ANCHORS.get(base["k"], (0, -200, 0))
+        bs = base.get("s", 1.0)
+        by = base.get("y", GROUND_Y + 30)
+        c = dict(c)
+        c["x"] = base.get("x", 0.5) + ((pdx if c.get("k") in ("man", "woman", "kid") else dx) * bs) / W
+        c["y"] = by + dy * bs
+        out.append(c)
+    return out
+
+
 def draw_scene(img, sc, u, D, ctx):
     nr = sc.get("noir") or {}
     seed = int(sc.get("_i", 0)) * 11 + 3
@@ -451,7 +479,7 @@ def draw_scene(img, sc, u, D, ctx):
     cvs.scale(z, z)
     cvs.translate(-W / 2, -H / 2)
     place(nr.get("set", "void"), t, seed)
-    for c in sorted(nr.get("cast", []), key=lambda c: c.get("k") not in NP.PROPS):          # props behind the people
+    for c in sorted(stack(nr.get("cast", [])), key=lambda c: c.get("k") not in NP.PROPS):          # props behind the people
         at = _time(sc, c.get("at"), ctx, 0.0)
         figure(c, t, u - at)
     cvs.resetMatrix()

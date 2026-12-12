@@ -45,6 +45,7 @@ PICTURES (the "noir" block of every scene)
       k:   man | woman | kid | crowd (add "n": 3 to 9) | ring (add "face": true or "crown": true) | eye | coin | window | pick |
            props: ladder roof loaf dog jar net hill tree cloud star sun moon door chair table cake key lantern book letter flower heart bird cat fish boat bell bed clock well bucket sack  (moon and ring take "face": true; a prop may take "s": size 0.5 to 2)
       act: stand | talk | point | dig | slump | cheer | reach | cower | shove | climb | lean | run          col: gold | blue | red | green | purple | orange | teal | brown | white
+      "on": "roof" puts a thing or a person on top of the roof (also table, hill, chair, bed, boat) in the same scene. "sleeper": true on a bed shows someone asleep in it.
       a person needs "x" (0.3 left, 0.5 middle, 0.7 right); two people share a scene at x 0.3 and 0.7.
   "card": optional. {{"kind": "big", "text": "PRIDE", "size": 150}} (one or two capital words, the idea of the line) | {{"kind": "split", "a": "PAST", "b": "FUTURE"}}
       A timeline counter {{"kind": "counter", "big": "YEAR 3", "small": "THE HOLE"}} is allowed ONLY if the story is truly about time passing (waiting, ageing, a streak): then set "needs_time": true at the top. Otherwise never use counters or day/month/year cards.
@@ -134,6 +135,35 @@ def problems(spec):
     return bad
 
 
+def autotime(scenes):
+    """a thing that the narrator names is not on screen before the word: unless it was already there in the scene before, it comes in on its word"""
+    prev = set()
+    for sc in scenes:
+        words = [re.sub(r"[^a-z']", "", w.lower()) for w in sc["narration"].split()]
+        for c in sc["noir"]["cast"]:
+            if "at" in c:
+                continue
+            hit = next((w for w in words if c.get("k") in (noir_props.NEEDS.get(w) or ())), None)
+            if hit and c.get("k") not in prev:
+                c["at"] = "@" + hit
+        cast = sc["noir"]["cast"]
+        for c in cast:                                       # a thing resting on another one arrives with it
+            base = next((b for b in cast if c.get("on") and b.get("k") == c["on"]), None)
+            if base is not None:
+                if "at" in base:
+                    c["at"] = base["at"]
+                else:
+                    c.pop("at", None)
+        if cast and all("at" in c for c in cast):            # never open on an empty picture: the first thing named is there from the start
+            first = min(cast, key=lambda c: words.index(c["at"][1:]) if c["at"][1:] in words else 99)
+            gone = first["at"]
+            for c in cast:
+                if c.get("at") == gone:
+                    c.pop("at", None)
+        prev = {c.get("k") for c in sc["noir"]["cast"]}
+    return scenes
+
+
 def compile_parable(spec, number):
     """a checked parable spec -> a puppet script (look noir, the sweet narrator)"""
     scenes = []
@@ -142,6 +172,7 @@ def compile_parable(spec, number):
         if s.get("card"):
             nr["card"] = s["card"]
         scenes.append({"narration": s["narration"].strip(), "noir": nr, "tone": "tense"})
+    autotime(scenes)
     title = spec["title"].strip()
     slug = f"{number:03}-" + re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:48].strip("-")
     tags = list(spec.get("tags") or ["psychology", "story"])

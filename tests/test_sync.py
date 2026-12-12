@@ -297,3 +297,13 @@ def test_parable_rules_and_compile():
     spec["scenes"][3]["card"] = None
     spec["scenes"][5]["cast"] = [{"k": "dragon"}]
     assert any("dragon" in b for b in P.problems(spec))
+
+
+def test_a_named_thing_comes_in_on_its_word_and_no_picture_opens_empty():
+    from puppet import parable as P
+    sc = [{"narration": "The moon stayed still. The dogs all joined in.", "noir": {"cast": [{"k": "moon", "x": 0.5}, {"k": "dog", "x": 0.3}]}},
+          {"narration": "Then he went to bed.", "noir": {"cast": [{"k": "bed", "x": 0.5}]}}]
+    P.autotime(sc)
+    assert sc[0]["noir"]["cast"][1]["at"] == "@dogs"
+    assert "at" not in sc[0]["noir"]["cast"][0]
+    assert "at" not in sc[1]["noir"]["cast"][0]

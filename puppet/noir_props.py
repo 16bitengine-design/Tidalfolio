@@ -336,6 +336,15 @@ def draw_bed(t, c):
     box(-220, -120, 220, -60, 10)
     box(-220, -200, -150, -60, 8)
     box(-190, -150, -60, -120, 14)
+    if c.get("sleeper"):                                           # someone asleep under a blanket, head on the pillow
+        g, hi = pal()
+        V.rrect(-150, -190, 215, -118, 36, V.paint(g, 255))
+        V.oval(-130, -190, 66, 62, V.paint(V.mixc(g, (255, 255, 255), 0.25)))
+        V.curve([(-160, -200), (-130, -190), (-100, -200)], V.paint((40, 30, 20), 255, stroke=7))
+        V.curve([(-150, -150), (-120, -138), (-90, -150)], V.paint((60, 40, 20), 255, stroke=0.1))
+        for i in range(3):
+            tt = (t * 0.6 + i * 0.33) % 1
+            V.oval(-40 + 30 * tt, -270 - 150 * tt, 10 + 14 * tt, 10 + 14 * tt, V.paint(hi, 220 * (1 - tt), stroke=4))
     ln(-210, -60, -210, 0, 14)
     ln(210, -60, 210, 0, 14)
 

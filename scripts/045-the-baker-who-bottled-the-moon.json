@@ -32,11 +32,13 @@
      {
       "k": "jar",
       "x": 0.5,
-      "s": 0.8
+      "s": 0.8,
+      "at": "@bottle"
      },
      {
       "k": "moon",
-      "x": 0.8
+      "x": 0.8,
+      "at": "@moon"
      }
     ],
     "key": [
@@ -80,7 +82,8 @@
      {
       "k": "loaf",
       "x": 0.3,
-      "s": 1.5
+      "s": 1.5,
+      "at": "@loaf"
      },
      {
       "k": "moon",
@@ -107,7 +110,8 @@
      {
       "k": "jar",
       "x": 0.7,
-      "s": 1.7
+      "s": 1.7,
+      "at": "@jar"
      }
     ],
     "key": [
@@ -135,7 +139,8 @@
      },
      {
       "k": "window",
-      "x": 0.3
+      "x": 0.3,
+      "at": "@window"
      }
     ],
     "key": [
@@ -159,7 +164,8 @@
      {
       "k": "jar",
       "x": 0.7,
-      "s": 1.2
+      "s": 1.2,
+      "at": "@jar"
      }
     ],
     "key": [
@@ -199,16 +205,19 @@
      {
       "k": "hill",
       "x": 0.5,
-      "s": 1.4
+      "s": 1.4,
+      "at": "@hill"
      },
      {
       "k": "man",
       "x": 0.5,
-      "act": "climb"
+      "act": "climb",
+      "s": 0.7
      },
      {
       "k": "net",
-      "x": 0.8
+      "x": 0.8,
+      "at": "@net"
      }
     ],
     "key": [
@@ -230,12 +239,14 @@
      },
      {
       "k": "moon",
-      "x": 0.6
+      "x": 0.6,
+      "at": "@moon"
      },
      {
       "k": "cloud",
       "x": 0.8,
-      "y": 1380
+      "y": 1380,
+      "at": "@cloud"
      }
     ],
     "key": [
@@ -253,12 +264,14 @@
      {
       "k": "ladder",
       "x": 0.5,
-      "s": 2.0
+      "s": 2.0,
+      "at": "@ladder"
      },
      {
       "k": "man",
       "x": 0.5,
-      "act": "climb"
+      "act": "climb",
+      "s": 0.6
      },
      {
       "k": "moon",
@@ -308,12 +321,14 @@
      {
       "k": "dog",
       "x": 0.2,
-      "act": "talk"
+      "act": "talk",
+      "at": "@dogs"
      },
      {
       "k": "dog",
       "x": 0.8,
-      "act": "talk"
+      "act": "talk",
+      "at": "@dogs"
      }
     ],
     "key": [
@@ -333,7 +348,8 @@
       "n": 7,
       "act": "cheer",
       "x": 0.5,
-      "y": 1500
+      "y": 1500,
+      "at": "@town"
      },
      {
       "k": "moon",
@@ -361,7 +377,8 @@
      },
      {
       "k": "chair",
-      "x": 0.3
+      "x": 0.3,
+      "at": "@chairs"
      },
      {
       "k": "cake",
@@ -382,13 +399,20 @@
     "cast": [
      {
       "k": "roof",
-      "x": 0.5,
-      "s": 1.2
+      "x": 0.6,
+      "s": 1.2,
+      "at": "@roof"
+     },
+     {
+      "k": "ladder",
+      "x": 0.2,
+      "s": 1.6
      },
      {
       "k": "man",
-      "x": 0.5,
-      "act": "climb"
+      "x": 0.2,
+      "act": "climb",
+      "s": 0.6
      }
     ],
     "key": [
@@ -406,7 +430,8 @@
      {
       "k": "jar",
       "x": 0.5,
-      "s": 1.4
+      "s": 1.4,
+      "at": "@jar"
      },
      {
       "k": "man",
@@ -458,7 +483,8 @@
      {
       "k": "loaf",
       "x": 0.3,
-      "s": 1.2
+      "s": 1.2,
+      "at": "@bread"
      },
      {
       "k": "man",
@@ -509,7 +535,8 @@
      {
       "k": "loaf",
       "x": 0.3,
-      "s": 1.5
+      "s": 1.5,
+      "at": "@slice"
      }
     ],
     "key": [
@@ -536,8 +563,10 @@
      },
      {
       "k": "man",
-      "x": 0.5,
-      "act": "cheer"
+      "on": "roof",
+      "act": "cheer",
+      "s": 0.5,
+      "x": 0.5
      }
     ],
     "key": [
@@ -560,11 +589,13 @@
      {
       "k": "loaf",
       "x": 0.6,
-      "s": 1.5
+      "s": 1.5,
+      "at": "@loaf"
      },
      {
       "k": "moon",
-      "x": 0.8
+      "x": 0.8,
+      "at": "@moon"
      }
     ],
     "key": [
@@ -575,29 +606,51 @@
    "tone": "tense"
   },
   {
-   "narration": "He set it on the roof and went to bed.",
+   "narration": "He set it on the roof.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "roof",
+      "x": 0.5,
+      "s": 1.2,
+      "at": "@roof"
+     },
+     {
+      "k": "loaf",
+      "on": "roof",
+      "s": 0.9,
+      "at": "@roof"
+     },
+     {
+      "k": "man",
+      "x": 0.2,
+      "act": "reach"
+     }
+    ],
+    "key": [
+     "roof"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Then he went to bed.",
    "noir": {
     "set": "office",
     "cast": [
      {
-      "k": "roof",
-      "x": 0.2,
-      "s": 0.8
-     },
-     {
       "k": "bed",
-      "x": 0.7
-     },
-     {
-      "k": "man",
       "x": 0.5,
-      "act": "stand"
+      "sleeper": true,
+      "s": 1.4
      }
     ],
     "key": [
      "bed"
     ],
-    "cam": "pull"
+    "cam": "push"
    },
    "tone": "tense"
   },
@@ -650,7 +703,8 @@
      {
       "k": "jar",
       "x": 0.7,
-      "s": 0.6
+      "s": 0.6,
+      "at": "@jar"
      }
     ],
     "key": [
@@ -667,16 +721,20 @@
     "cast": [
      {
       "k": "roof",
-      "x": 0.3,
-      "s": 1.0
+      "x": 0.4,
+      "s": 1.4,
+      "at": "@roof"
      },
      {
       "k": "loaf",
-      "x": 0.7
+      "on": "roof",
+      "s": 0.9,
+      "at": "@roof"
      },
      {
       "k": "moon",
-      "x": 0.5
+      "x": 0.8,
+      "s": 1.0
      }
     ],
     "key": [
