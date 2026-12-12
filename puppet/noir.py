@@ -475,7 +475,10 @@ def draw_scene(img, sc, u, D, ctx):
     dx = {"left": 36 * (0.5 - k) * 2, "right": -36 * (0.5 - k) * 2}.get(cam, 0.0)
     if sc.get("_i", 0) == 0:
         z *= 1.0 + 0.12 * (1 - ease(u / 1.0))
-    cvs.translate(W / 2 + dx, H / 2 + 6 * math.sin(t * 0.7))
+    hit = float(sc.get("_hit", 0.0))                      # 1 as a caption run is spoken, back to 0 in a fraction of a second
+    z *= 1.0 + 0.045 * hit * hit
+    sh = 9 * hit
+    cvs.translate(W / 2 + dx + sh * math.sin(t * 61), H / 2 + 6 * math.sin(t * 0.7) + sh * math.cos(t * 53))
     cvs.scale(z, z)
     cvs.translate(-W / 2, -H / 2)
     place(nr.get("set", "void"), t, seed)
@@ -520,6 +523,17 @@ def keyword(run, keys):
     return -max(cand)[1] if cand else len(run) - 1
 
 
+def hit_at(timed, u, span=0.2):
+    """punch strength 1..0 since the narrator last began a caption run"""
+    if not timed:
+        return 0.0
+    groups = E.caption_groups([w for w, _ in timed])
+    ts = [timed[g[0]][1] for g in groups if timed[g[0]][1] <= u]
+    if not ts:
+        return 0.0
+    return max(0.0, 1 - (u - ts[-1]) / span)
+
+
 def captions(img, timed, u, keys=(), y=1030, size=76):
     """two or three words at a time, centred in the frame, white with one gold keyword; the run appears when its first word is spoken"""
     if not timed:
@@ -547,7 +561,12 @@ def captions(img, timed, u, keys=(), y=1030, size=76):
     if len(run) > 2 and sum(ws) + sp * (len(run) - 1) > W - 160:
         pass
     pop = ease((u - timed[g[0]][1]) / 0.12)
+    big = 1 + 0.22 * max(0.0, 1 - (u - timed[g[0]][1]) / 0.18)
     xx = (W - (sum(ws) + sp * (len(run) - 1))) / 2
     for i, (w, ww) in enumerate(zip(run, ws)):
-        d.text((xx, y - size * 0.6 - (1 - pop) * 10), w, font=f, fill=GOLD if i == gi else (255, 255, 255), stroke_width=8, stroke_fill=(6, 4, 8))
+        if i == gi and big > 1.01:
+            fk = E.tfont(int(size * big))
+            d.text((xx - (d.textlength(w, font=fk) - ww) / 2, y - size * 0.6 - (1 - pop) * 10 - size * (big - 1) * 0.5), w, font=fk, fill=GOLD, stroke_width=8, stroke_fill=(6, 4, 8))
+        else:
+            d.text((xx, y - size * 0.6 - (1 - pop) * 10), w, font=f, fill=GOLD if i == gi else (255, 255, 255), stroke_width=8, stroke_fill=(6, 4, 8))
         xx += ww + sp

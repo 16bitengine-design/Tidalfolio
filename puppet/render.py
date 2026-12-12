@@ -129,8 +129,9 @@ def frame(gt, with_text=True):
     img = Image.new("RGB", (E.W, E.H), (0, 0, 0))
     if E.LOOK.get("noir"):
         from . import noir
-        noir.draw_scene(img, sc, u, D, ctx)
         i = scenes.index(sc)
+        sc["_hit"] = noir.hit_at(spoken_words(scenes, i), u) if with_text else 0.0
+        noir.draw_scene(img, sc, u, D, ctx)
         if with_text and u < _lead(sc) + sc["_au"] + 0.5:
             noir.captions(img, spoken_words(scenes, i), u, (sc.get("noir") or {}).get("key", []))
         img = img.resize((OUT_W, OUT_H), Image.LANCZOS)
