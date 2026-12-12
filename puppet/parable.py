@@ -11,9 +11,9 @@ from . import noir, noir_props, storyboard as SB, storywriter as W
 
 ROOT = Path(__file__).resolve().parent.parent
 SCENES_LO, SCENES_HI = 28, 42
-WORDS_LO, WORDS_HI = 250, 340
+WORDS_LO, WORDS_HI = 280, 360
 SCENE_WORDS_MAX = 14
-VOICE = "preacher"
+VOICE = "thunder"
 PALETTE = "teal"
 PREMISES = ("a lighthouse keeper whose lamp is stolen by a mischievous cloud", "two rival gardeners who share one magic seed",
             "a boy who sells echoes at the market", "a tailor who sews a coat for the wind", "a clockmaker whose clocks start telling jokes",
@@ -33,6 +33,7 @@ WHAT MAKES IT ENTERTAINING (the most important part)
 - At least 6 lines of dialogue in the plain form: the father said, it is just the wind. Give each speaker a distinct voice. Funny small details beat big vague wonder.
 - A running gag that returns in the last scene.
 - A REVERSAL that turns the flaw into the hero's strength, and a last image that pays off the first line.
+- HIGH ENERGY: every line is an EVENT, never a thought. Use verbs of force (slam, leap, crash, bolt, snatch, tumble) and a figure ACTING in every picture (run, climb, shove, cower, cheer, point), never just standing. Give the story a CHASE, a RACE or a COUNTDOWN. Open with the hook at full volume. Every 3rd or 4th line is a one or two word shout ('Run!', 'Too late!', 'Crash!') that gets a big-word card. Keep sentences short and punchy so the narrator can hit every word.
 - Never explain feelings or morals; show them. No quiet nothing-happens stories: something must go wrong in every scene.
 
 HOW THE STORY GOES
