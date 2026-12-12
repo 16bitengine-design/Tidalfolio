@@ -11,9 +11,9 @@ from . import noir, noir_props, storyboard as SB, storywriter as W
 
 ROOT = Path(__file__).resolve().parent.parent
 SCENES_LO, SCENES_HI = 28, 42
-WORDS_LO, WORDS_HI = 250, 340
+WORDS_LO, WORDS_HI = 280, 360
 SCENE_WORDS_MAX = 14
-VOICE = "preacher"
+VOICE = "thunder"
 PALETTE = "teal"
 PREMISES = ("a lighthouse keeper whose lamp is stolen by a mischievous cloud", "two rival gardeners who share one magic seed",
             "a boy who sells echoes at the market", "a tailor who sews a coat for the wind", "a clockmaker whose clocks start telling jokes",

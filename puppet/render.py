@@ -51,7 +51,7 @@ def make_narration(script, scenes, narr_dir, dry):
     prof = prof if prof in tts.PROFILES else None                      # the narrator's colour for this kind of story (comic, fairytale, drama, fiction)
     narr_dir.mkdir(parents=True, exist_ok=True)
     for i, sc in enumerate(scenes):
-        key = hashlib.sha1(f"{voice}|{sc['narration']}|{dry}|w3radio{'|' + prof if prof else ''}".encode()).hexdigest()[:12]
+        key = hashlib.sha1(f"{voice}|{sc['narration']}|{dry}|w3radio{'|' + prof + str(sorted(tts.PROFILES[prof].items(), key=str)) if prof else ''}".encode()).hexdigest()[:12]
         wav, meta = narr_dir / f"narr_{i:02}.wav", narr_dir / f"narr_{i:02}.json"
         if not (wav.exists() and meta.exists() and json.loads(meta.read_text()).get("key") == key):
             audio, marks = tts.speak(sc["narration"], voice, dry, prof)
