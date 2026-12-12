@@ -1,0 +1,841 @@
+{
+ "engine": "puppet",
+ "look": "noir",
+ "slug": "046-gerald-the-ghost-who-said-sorry",
+ "title": "Gerald the Ghost Who Said Sorry",
+ "short_title": "Gerald the Ghost Who Said Sorry",
+ "series_part": {
+  "story": "Gerald the Ghost Who Said Sorry",
+  "part": 1,
+  "of": 1
+ },
+ "thumbnail_scene": 3,
+ "thumbnail_hook": "TERRIBLE AT HAUNTING",
+ "voice": {
+  "kokoro": "tidal",
+  "profile": "preacher"
+ },
+ "theme": "nursery",
+ "genre": "comic",
+ "palette": "teal",
+ "scenes": [
+  {
+   "narration": "Listen to me! Gerald the ghost was terrible at haunting.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.5,
+      "act": "talk"
+     }
+    ],
+    "key": [
+     "terrible"
+    ],
+    "cam": "push",
+    "card": {
+     "kind": "big",
+     "text": "GERALD",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He moved into a creaky old house.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "roof",
+      "x": 0.5,
+      "s": 1.2,
+      "at": "@house"
+     },
+     {
+      "k": "ghost",
+      "x": 0.5,
+      "act": "reach",
+      "s": 0.8
+     }
+    ],
+    "key": [
+     "creaky"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "A family lived there. And a very large cat.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "crowd",
+      "n": 3,
+      "act": "stand",
+      "x": 0.3,
+      "y": 1500
+     },
+     {
+      "k": "cat",
+      "x": 0.8,
+      "at": "@cat"
+     },
+     {
+      "k": "ghost",
+      "x": 0.6,
+      "act": "stand",
+      "s": 0.6
+     }
+    ],
+    "key": [
+     "cat"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Night one. Gerald floated up and moaned.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.5,
+      "act": "talk"
+     }
+    ],
+    "key": [
+     "moaned"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Ooooh. Ooooh. So sorry to bother you.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.5,
+      "act": "talk"
+     },
+     {
+      "k": "man",
+      "x": 0.2,
+      "act": "cower"
+     }
+    ],
+    "key": [
+     "sorry"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The father said, it is just the wind.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "talk"
+     }
+    ],
+    "key": [
+     "wind"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Night two. He flickered the lantern.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "lantern",
+      "x": 0.3,
+      "at": "@lantern"
+     },
+     {
+      "k": "ghost",
+      "x": 0.7,
+      "act": "reach"
+     }
+    ],
+    "key": [
+     "lantern"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The mother said, time to change the bulbs.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "talk",
+      "col": "purple"
+     },
+     {
+      "k": "lantern",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "bulbs"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Night three. He rattled a chair.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "chair",
+      "x": 0.3,
+      "at": "@chair"
+     },
+     {
+      "k": "ghost",
+      "x": 0.7,
+      "act": "shove"
+     }
+    ],
+    "key": [
+     "rattled"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "It tipped over. He caught it before it landed.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "chair",
+      "x": 0.4
+     },
+     {
+      "k": "ghost",
+      "x": 0.6,
+      "act": "reach"
+     }
+    ],
+    "key": [
+     "caught"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Then he set it down and apologised to the chair.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "chair",
+      "x": 0.4
+     },
+     {
+      "k": "ghost",
+      "x": 0.6,
+      "act": "talk"
+     }
+    ],
+    "key": [
+     "apologised"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The cat watched all of this. The cat was unimpressed.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "cat",
+      "x": 0.4,
+      "at": "@cat"
+     },
+     {
+      "k": "ghost",
+      "x": 0.7,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "unimpressed"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Gerald tried once more. He whispered, boo. The cat yawned.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "cat",
+      "x": 0.4
+     },
+     {
+      "k": "ghost",
+      "x": 0.7,
+      "act": "talk"
+     }
+    ],
+    "key": [
+     "yawned"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Gerald sat on the stairs and sighed.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "sighed"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "A small voice said, you are really bad at this.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.3,
+      "act": "talk",
+      "col": "orange"
+     },
+     {
+      "k": "ghost",
+      "x": 0.7,
+      "act": "cower"
+     }
+    ],
+    "key": [
+     "bad"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "It was the girl. She could see him.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.5,
+      "act": "point",
+      "col": "orange"
+     },
+     {
+      "k": "ghost",
+      "x": 0.5,
+      "act": "cower",
+      "s": 0.8
+     }
+    ],
+    "key": [
+     "girl"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Gerald nearly fainted. Which is hard for a ghost.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.5,
+      "act": "cower"
+     }
+    ],
+    "key": [
+     "fainted"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "I am Mina, she said. I will teach you.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.4,
+      "act": "talk",
+      "col": "orange"
+     },
+     {
+      "k": "ghost",
+      "x": 0.7,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "teach"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Lesson one. Stop saying sorry.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.3,
+      "act": "point",
+      "col": "orange"
+     },
+     {
+      "k": "ghost",
+      "x": 0.7,
+      "act": "talk"
+     }
+    ],
+    "key": [
+     "sorry"
+    ],
+    "cam": "hold",
+    "card": {
+     "kind": "big",
+     "text": "NO SORRY",
+     "size": 130
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Lesson two. Make your voice go low.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.3,
+      "act": "talk",
+      "col": "orange"
+     },
+     {
+      "k": "ghost",
+      "x": 0.7,
+      "act": "talk"
+     }
+    ],
+    "key": [
+     "low"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Lesson three. Look scary. Think of Mondays.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.3,
+      "act": "talk",
+      "col": "orange"
+     },
+     {
+      "k": "ghost",
+      "x": 0.7,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "Mondays"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Mina made him practise on the cat. The cat left.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.3,
+      "act": "point",
+      "col": "orange"
+     },
+     {
+      "k": "cat",
+      "x": 0.7,
+      "at": "@cat"
+     },
+     {
+      "k": "ghost",
+      "x": 0.5,
+      "act": "shove",
+      "s": 0.8
+     }
+    ],
+    "key": [
+     "left"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Gerald even read a book on being scary. It was mostly pictures.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "book",
+      "x": 0.3,
+      "at": "@book"
+     },
+     {
+      "k": "ghost",
+      "x": 0.7,
+      "act": "reach"
+     }
+    ],
+    "key": [
+     "book"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Gerald practised all week. Even the cat came to watch.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.4,
+      "act": "cheer"
+     },
+     {
+      "k": "cat",
+      "x": 0.7,
+      "at": "@cat"
+     },
+     {
+      "k": "kid",
+      "x": 0.6,
+      "act": "stand",
+      "col": "orange"
+     }
+    ],
+    "key": [
+     "practised"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Then, one stormy night, someone pounded on the door!",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "door",
+      "x": 0.5,
+      "s": 1.2
+     }
+    ],
+    "key": [
+     "door"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "It was the landlord. He wanted the house back.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "roof",
+      "x": 0.3,
+      "s": 0.9,
+      "at": "@house"
+     },
+     {
+      "k": "man",
+      "x": 0.7,
+      "act": "point",
+      "col": "red"
+     }
+    ],
+    "key": [
+     "landlord"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The family froze! Mina looked at Gerald.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "crowd",
+      "n": 3,
+      "act": "cower",
+      "x": 0.3,
+      "y": 1500
+     },
+     {
+      "k": "kid",
+      "x": 0.5,
+      "act": "stand",
+      "col": "orange"
+     },
+     {
+      "k": "ghost",
+      "x": 0.8,
+      "act": "stand",
+      "s": 0.8
+     }
+    ],
+    "key": [
+     "froze"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Gerald rose up, tall and pale.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.5,
+      "act": "cheer",
+      "s": 1.4
+     }
+    ],
+    "key": [
+     "tall"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "BOO, said Gerald. Very low. No sorry.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.5,
+      "act": "shove",
+      "s": 1.4
+     }
+    ],
+    "key": [
+     "BOO"
+    ],
+    "cam": "push",
+    "card": {
+     "kind": "big",
+     "text": "BOO!",
+     "size": 190
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The landlord ran so fast he lost a shoe.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "run",
+      "col": "red"
+     }
+    ],
+    "key": [
+     "ran"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The family cheered. The cat nodded once.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "crowd",
+      "n": 3,
+      "act": "cheer",
+      "x": 0.3,
+      "y": 1500
+     },
+     {
+      "k": "cat",
+      "x": 0.8,
+      "at": "@cat"
+     },
+     {
+      "k": "ghost",
+      "x": 0.6,
+      "act": "cheer",
+      "s": 0.8
+     }
+    ],
+    "key": [
+     "cheered"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The cat is still not scared. The cat is never scared.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "cat",
+      "x": 0.5
+     },
+     {
+      "k": "ghost",
+      "x": 0.3,
+      "act": "cower",
+      "s": 0.8
+     }
+    ],
+    "key": [
+     "scared"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Now Gerald haunts only on request.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "request"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Mostly at bedtime. Mostly to say goodnight.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "bed",
+      "x": 0.5
+     },
+     {
+      "k": "ghost",
+      "x": 0.3,
+      "act": "talk",
+      "s": 0.8
+     }
+    ],
+    "key": [
+     "goodnight"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  }
+ ],
+ "youtube": {
+  "title": "Gerald the Ghost Who Said Sorry",
+  "description": "Gerald is a ghost who is far too polite to haunt anyone, until a girl who can see him gives him three lessons.",
+  "tags": [
+   "story",
+   "comedy",
+   "ghost",
+   "funny",
+   "cartoon"
+  ],
+  "pinned_comment": "What would your ghost be bad at?"
+ },
+ "tiktok": {
+  "caption": "What would your ghost be bad at?",
+  "hashtags": [
+   "#story",
+   "#comedy",
+   "#ghost",
+   "#funnystory",
+   "#tidalfolio"
+  ]
+ }
+}

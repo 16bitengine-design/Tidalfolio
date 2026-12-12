@@ -1,4 +1,4 @@
-# One puppet script file name per line, rendered top to bottom by `python puppet_render.py --next`.
+# parked: older comedy stories (own skin) and the three psychology parables 042-044; not rendered
 014-the-substitute-part-2.json
 014-the-substitute-part-3.json
 015-whoever-waves-part-1.json
@@ -29,3 +29,6 @@
 038-the-painter-who-only-had-grey.json
 039-the-tourist-who-lost-her-map.json
 040-mara-and-the-riddle-that-grew.json
+042-the-stain-nobody-saw.json
+043-the-shortcut-to-the-well.json
+044-the-chalk-circle.json

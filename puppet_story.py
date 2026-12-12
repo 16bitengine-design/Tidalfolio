@@ -22,7 +22,7 @@ def main():
     ap.add_argument("--idea")
     ap.add_argument("--parts", type=int, choices=[1, 2, 3, 4], help="how many parts (default: 1, a single video; repository variable STORY_PARTS=auto gives 2 to 4)")
     ap.add_argument("--series", choices=["Funny People", "Bird Banter", "Funny Animals"])
-    ap.add_argument("--classic", action="store_true", help="write the older comedy storyboards instead of the dark psychology parables (the channel's format now)")
+    ap.add_argument("--classic", action="store_true", help="write the older comedy storyboards (our own puppet skin) instead of the channel's parable-style stories")
     ap.add_argument("--parable", help="skip the AI: check this parable JSON (title, hook, scenes with a noir picture each), compile and queue it")
     ap.add_argument("--storyboard", help="skip the AI: validate this storyboard JSON file and queue it")
     a = ap.parse_args()

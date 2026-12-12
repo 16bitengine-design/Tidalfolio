@@ -106,8 +106,9 @@ def test_the_render_gate_runs_the_sync_check():
 
 def test_every_story_that_has_not_gone_out_shows_what_it_says():
     done = set((ROOT / "done-puppet.txt").read_text().split())
+    queued = set((ROOT / "queue-puppet.txt").read_text().split())            # parked stories are not rendered, so they are not checked
     for f in sorted((ROOT / "scripts").glob("*.json")):
-        if f.name in done or not f.name[:3].isdigit() or int(f.name[:3]) < 14:
+        if f.name in done or f.name not in queued or not f.name[:3].isdigit() or int(f.name[:3]) < 14:
             continue
         s = json.loads(f.read_text())
         t = copy.deepcopy(s)
@@ -280,19 +281,29 @@ def test_noir_frame_draws_and_captions_have_a_gold_word():
 def test_parable_rules_and_compile():
     import json, glob
     from puppet import parable as P
-    s = json.load(open(glob.glob("scripts/041-*.json")[0]))
-    spec = {"title": "T", "hook": "H", "description": "d", "scenes": [
+    s = json.load(open(glob.glob("scripts/045-*.json")[0]))
+    spec = {"title": "T", "hook": "H", "description": "d", "genre": "fairytale", "scenes": [
         {"narration": sc["narration"], "set": sc["noir"]["set"], "cast": sc["noir"]["cast"], "card": sc["noir"].get("card"), "key": sc["noir"]["key"], "cam": sc["noir"]["cam"]}
         for sc in s["scenes"]]}
-    spec["needs_time"] = True
-    spec["scenes"][2]["narration"] = "Just a speck. But he wanted more."
     assert P.problems(spec) == []
     out = P.compile_parable(spec, 99)
-    assert out["look"] == "noir" and out["voice"]["profile"] == "sweet" and out["slug"].startswith("099-")
+    assert out["look"] == "noir" and out["voice"]["profile"] == "preacher" and out["slug"].startswith("099-") and out["palette"] == "teal"
+    spec["scenes"][3]["card"] = {"kind": "counter", "big": "DAY 9"}
     spec["needs_time"] = False
     assert any("counter" in b for b in P.problems(spec))
     spec["needs_time"] = True
-    spec["scenes"][3]["card"] = {"kind": "counter", "big": "DAY 9"}
+    assert not any("counter" in b for b in P.problems(spec))
+    spec["scenes"][3]["card"] = None
     spec["scenes"][3]["card"] = None
     spec["scenes"][5]["cast"] = [{"k": "dragon"}]
     assert any("dragon" in b for b in P.problems(spec))
+
+
+def test_a_named_thing_comes_in_on_its_word_and_no_picture_opens_empty():
+    from puppet import parable as P
+    sc = [{"narration": "The moon stayed still. The dogs all joined in.", "noir": {"cast": [{"k": "moon", "x": 0.5}, {"k": "dog", "x": 0.3}]}},
+          {"narration": "Then he went to bed.", "noir": {"cast": [{"k": "bed", "x": 0.5}]}}]
+    P.autotime(sc)
+    assert sc[0]["noir"]["cast"][1]["at"] == "@dogs"
+    assert "at" not in sc[0]["noir"]["cast"][0]
+    assert "at" not in sc[1]["noir"]["cast"][0]

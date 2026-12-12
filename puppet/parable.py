@@ -7,38 +7,56 @@ import re
 import sys
 from pathlib import Path
 
-from . import noir, storyboard as SB, storywriter as W
+from . import noir, noir_props, storyboard as SB, storywriter as W
 
 ROOT = Path(__file__).resolve().parent.parent
-SCENES_LO, SCENES_HI = 24, 36
-WORDS_LO, WORDS_HI = 190, 270
+SCENES_LO, SCENES_HI = 28, 42
+WORDS_LO, WORDS_HI = 250, 340
 SCENE_WORDS_MAX = 14
-VOICE = "sweet"
-CONCEPTS = ("sunk cost", "learned helplessness", "crab mentality", "intermittent reward", "the spotlight effect", "confirmation bias", "the bystander effect",
-            "hedonic adaptation", "the planning fallacy", "social proof", "scarcity mindset", "the Dunning-Kruger effect", "loss aversion", "the halo effect",
-            "self-sabotage", "people pleasing", "comparison", "perfectionism and procrastination", "the comfort zone", "the Ben Franklin effect", "the Zeigarnik effect",
-            "cognitive dissonance", "the endowment effect", "the IKEA effect", "the pygmalion effect", "decision fatigue", "the foot-in-the-door effect")
+VOICE = "preacher"
+PALETTE = "teal"
+PREMISES = ("a lighthouse keeper whose lamp is stolen by a mischievous cloud", "two rival gardeners who share one magic seed",
+            "a boy who sells echoes at the market", "a tailor who sews a coat for the wind", "a clockmaker whose clocks start telling jokes",
+            "a village that lost its laughter and a girl who finds it in a well", "a sleepy dragon who is afraid of the dark", "a mail carrier delivering a letter to the sea",
+            "a night-market cook whose soup makes people tell the truth", "a king who swaps places with his cook for one day", "a ghost who is far too polite to haunt anyone",
+            "a robot learning to tell a bedtime story", "a thief who steals a lullaby and cannot stop humming it", "a snowman who wants to see summer")
+GENRE_LIST = ("comic", "fairytale", "drama", "fiction")
 
-SYSTEM = """You write short dark "psychology parables" for the channel Tidal Folio: a small story about one person that turns into a truth about the viewer. Plain, warm, gentle voice (a sweet, soft narrator), never preachy, never cruel.
+
+SYSTEM = """You write short, enjoyable, entertaining stories for the channel Tidal Folio: a comic, a fairytale, a drama or a piece of fiction, told like a gripping reel. The narrator is a FIERY, COMMANDING storyteller, like a street preacher or a drill sergeant at the top of his voice: short imperatives, exclamations, direct address to the viewer. NEVER a lesson, a lecture or a talk about psychology: the viewer is here to be delighted, moved or amused.
+
+DELIVERY: write it to be SHOUTED. Narrator lines can be commands and warnings to the viewer: 'Listen!', 'Do NOT open that door!', 'Mark my words!', 'And what happened next? Disaster!'. Use exclamation marks freely. Build dread, then pay it off. Cautionary tales are welcome (what greed, lying, laziness or cruelty costs), told as entertainment: comic, fairytale or drama, never gory, never hateful.
+
+WHAT MAKES IT ENTERTAINING (the most important part)
+- A hero with ONE clear want and ONE funny flaw, shown in the first three lines.
+- THREE attempts that escalate, each failing in a new and surprising way; the third is the funniest (rule of three). Show the fails, never summarise them.
+- At least 6 lines of dialogue in the plain form: the father said, it is just the wind. Give each speaker a distinct voice. Funny small details beat big vague wonder.
+- A running gag that returns in the last scene.
+- A REVERSAL that turns the flaw into the hero's strength, and a last image that pays off the first line.
+- Never explain feelings or morals; show them. No quiet nothing-happens stories: something must go wrong in every scene.
 
 HOW THE STORY GOES
-1. HOOK in the first line: one concrete person (or number) doing one repeated thing. No scene-setting, no "once upon a time".
-2. About 60% is the parable: one person, one repeated action, a small reward, a cost that grows.
-3. A TURN the viewer does not expect (the neighbour strikes gold, the helper was the rival, the door was never locked).
-4. Name the real psychological effect ONCE in a short sentence ("Psychologists call it the sunk cost trap."), then show it in 2 or 3 ordinary adult lives (a relationship, a job, a plan, a habit).
-5. CLOSE on the viewer: one question or one line to "you". No sign-off, no "follow", no "like and subscribe".
-6. Only real, well-known effects. No invented statistics, no expert quotes, no medical or legal advice.
+1. HOOK in the first line: one concrete person doing or wanting one odd thing, or a startling fact about them. No scene-setting, no "once upon a time".
+2. Characters with a want and a funny or tender flaw; specific, surprising details; things people say.
+3. Stakes grow with what HAPPENS (an obstacle, a rival, a mistake, a promise), not with a calendar.
+4. A TURN the viewer did not see coming, about two thirds in, that recasts an early detail.
+5. The LAST line lands the feeling (a laugh, a wink, a lump in the throat) or leaves one question in the viewer's head. No moral stated aloud, no sign-off, no "follow".
+6. VARIETY: the hero is a different kind of person (or creature) in every story: a child, a sailor, a gardener, a queen, a cat, a ghost, a clockmaker, a grandmother, a thief ... Do not default to bakers, bread or bakeries, and do not reuse the hero or setting of a title already used.
+7. Give the story a "genre": comic (quick, bright, funny) | fairytale (warm, wonder) | drama (tense, tender) | fiction (steady, wry).
 
 HOW IT IS WRITTEN
-- {lo} to {hi} scenes. ONE short sentence per scene, 3 to {mx} words. About {wlo} to {whi} words in all (it is spoken slowly: about 100 to 125 seconds).
+- {lo} to {hi} scenes. ONE short sentence per scene, 3 to {mx} words. About {wlo} to {whi} words in all (it is spoken fast and loud: about 100 to 125 seconds).
 - Plain words, concrete nouns. No dashes, no semicolons, no "suddenly", no "little did", no "in that moment". Gentle, never violent or gory (no blood, weapons, killing).
 - Each scene is a PICTURE of its sentence. Show the idea with a figure, a symbol or one big word.
 
+EVERYTHING YOU SAY MUST BE DRAWN. If a sentence names a thing or an action below, that scene's cast MUST contain it (a sentence that says dogs needs a dog in the cast; 'climbed' needs a figure with act climb). Never mention things you cannot draw.
 PICTURES (the "noir" block of every scene)
   "set":  alley | void | pit | tower | board | office     (the place: alley = brick wall and lamp; pit = digging, strata; tower = a lit building; board = chess floor; office = desks; void = black)
   "cast": a list of at most 3 things, each {{"k": ..., "x": 0.0 to 1.0, "act": ..., "col": ...}}
-      k:   man | woman | kid | crowd (add "n": 3 to 9) | ring (add "face": true or "crown": true) | eye | coin | window | pick
-      act: stand | talk | point | dig | slump | cheer | reach | cower | shove          col: gold | blue | red | green | purple | orange | teal | brown | white
+      k:   man | woman | kid | crowd (add "n": 3 to 9) | ring (add "face": true or "crown": true) | eye | coin | window | pick |
+           props: ladder roof loaf dog jar net hill tree cloud star sun moon door chair table cake key lantern book letter flower heart bird cat fish boat bell bed clock well bucket sack ghost  (moon and ring take "face": true; a prop may take "s": size 0.5 to 2)
+      act: stand | talk | point | dig | slump | cheer | reach | cower | shove | climb | lean | run          col: gold | blue | red | green | purple | orange | teal | brown | white
+      "on": "roof" puts a thing or a person on top of the roof (also table, hill, chair, bed, boat) in the same scene. "sleeper": true on a bed shows someone asleep in it.
       a person needs "x" (0.3 left, 0.5 middle, 0.7 right); two people share a scene at x 0.3 and 0.7.
   "card": optional. {{"kind": "big", "text": "PRIDE", "size": 150}} (one or two capital words, the idea of the line) | {{"kind": "split", "a": "PAST", "b": "FUTURE"}}
       A timeline counter {{"kind": "counter", "big": "YEAR 3", "small": "THE HOLE"}} is allowed ONLY if the story is truly about time passing (waiting, ageing, a streak): then set "needs_time": true at the top. Otherwise never use counters or day/month/year cards.
@@ -46,13 +64,13 @@ PICTURES (the "noir" block of every scene)
 Use a big-word card on about one scene in four, never two in a row. Vary the set and the camera. Every sentence's key word should be something you can SEE or the idea itself.
 
 Reply with ONE JSON object only:
-{{"title": "...", "concept": "the effect named", "needs_time": false, "hook": "2 to 4 capital words for the thumbnail",
-  "description": "one sentence for YouTube", "tags": ["psychology", "..."], "hashtags": ["#psychology", "..."], "pinned_comment": "the closing question",
+{{"title": "...", "genre": "fairytale", "needs_time": false, "hook": "2 to 4 capital words for the thumbnail",
+  "description": "one sentence for YouTube", "tags": ["story", "..."], "hashtags": ["#story", "..."], "pinned_comment": "a friendly question about the story",
   "scenes": [{{"narration": "...", "set": "pit", "cast": [{{"k": "man", "x": 0.5, "act": "dig"}}], "card": null, "key": ["dug"], "cam": "push"}}, ...]}}"""
 
-EXAMPLE = ("Example opening of a good parable (sunk cost): 'Every dawn, a miner dug the same hole.' / 'On the first day, he found one speck of gold.' / "
-           "'Just a speck. But his heart raced.' / 'So he dug a little deeper.' ... turn: 'A mile east, the neighbours struck gold.' ... "
-           "close: 'So tell me. What are you still digging?'")
+EXAMPLE = ("The example below only shows the RHYTHM (hook, short sentences, a turn, a last line that lands). Do NOT reuse its person, job or setting: "
+           "'The lamplighter decided to light the sea.' / 'Every dusk the waves came in, dark and rude.' / 'So he carried a ladder to the shore.' ... "
+           "turn: 'The sea had been waiting for someone to ask.' ... close: 'And the tide came in glowing.'")
 
 
 def system_prompt():
@@ -117,12 +135,45 @@ def problems(spec):
                 big_run = 0
         else:
             big_run = 0
-    last = sc[-1].get("narration", "")
-    if "?" not in last and not re.search(r"\byou\b", last, re.I):
-        bad.append("the last line must speak to the viewer (a question, or a line with 'you').")
+    for i, sc_ in enumerate(sc, 1):
+        for m in noir_props.audit_scene({"narration": sc_.get("narration", ""), "noir": {"cast": sc_.get("cast") or [], "set": sc_.get("set"), "card": sc_.get("card")}}):
+            bad.append(f"scene {i}: {m}. Draw what you say, or say what you can draw.")
+    if spec.get("genre") not in GENRE_LIST:
+        bad.append(f"'genre' must be one of {GENRE_LIST}.")
+    if re.search(r"psycholog|the moral|moral of|learn(ed)? (a|that|to)\b", " ".join(s.get("narration", "") for s in sc), re.I):
+        bad.append("no lessons, morals or psychology talk: tell an enjoyable story.")
     if re.search(r"subscribe|follow (me|us|for)|like and|part 2|next time", " ".join(s.get("narration", "") for s in sc), re.I):
         bad.append("no sign-off, no calls to subscribe or follow, no 'part 2'.")
     return bad
+
+
+def autotime(scenes):
+    """a thing that the narrator names is not on screen before the word: unless it was already there in the scene before, it comes in on its word"""
+    prev = set()
+    for sc in scenes:
+        words = [re.sub(r"[^a-z']", "", w.lower()) for w in sc["narration"].split()]
+        for c in sc["noir"]["cast"]:
+            if "at" in c:
+                continue
+            hit = next((w for w in words if c.get("k") in (noir_props.NEEDS.get(w) or ())), None)
+            if hit and c.get("k") not in prev:
+                c["at"] = "@" + hit
+        cast = sc["noir"]["cast"]
+        for c in cast:                                       # a thing resting on another one arrives with it
+            base = next((b for b in cast if c.get("on") and b.get("k") == c["on"]), None)
+            if base is not None:
+                if "at" in base:
+                    c["at"] = base["at"]
+                else:
+                    c.pop("at", None)
+        if cast and all("at" in c for c in cast):            # never open on an empty picture: the first thing named is there from the start
+            first = min(cast, key=lambda c: words.index(c["at"][1:]) if c["at"][1:] in words else 99)
+            gone = first["at"]
+            for c in cast:
+                if c.get("at") == gone:
+                    c.pop("at", None)
+        prev = {c.get("k") for c in sc["noir"]["cast"]}
+    return scenes
 
 
 def compile_parable(spec, number):
@@ -133,13 +184,14 @@ def compile_parable(spec, number):
         if s.get("card"):
             nr["card"] = s["card"]
         scenes.append({"narration": s["narration"].strip(), "noir": nr, "tone": "tense"})
+    autotime(scenes)
     title = spec["title"].strip()
     slug = f"{number:03}-" + re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:48].strip("-")
     tags = list(spec.get("tags") or ["psychology", "story"])
     return {"engine": "puppet", "look": "noir", "slug": slug, "title": title, "short_title": title,
             "series_part": {"story": title, "part": 1, "of": 1}, "thumbnail_scene": min(len(scenes), 3), "thumbnail_hook": str(spec.get("hook", title))[:28].upper(),
-            "voice": {"kokoro": "tidal", "profile": VOICE}, "theme": "nursery", "genre": VOICE, "scenes": scenes,
-            "story": {"concept": spec.get("concept", "")},
+            "voice": {"kokoro": "tidal", "profile": VOICE}, "theme": "nursery", "genre": spec.get("genre", "fiction"), "palette": PALETTE, "scenes": scenes,
+            
             "youtube": {"title": title[:100], "description": spec.get("description", ""), "tags": tags, "pinned_comment": spec.get("pinned_comment", "")},
             "tiktok": {"caption": spec.get("pinned_comment") or title, "hashtags": list(spec.get("hashtags") or ["#psychology", "#story"]) + ["#tidalfolio"]}}
 
@@ -162,13 +214,31 @@ def _used_titles():
     return [t for t in out if t][-60:]
 
 
+def punch_up(G, spec, log=print):
+    """one tough-editor pass: score it for laughs, surprise and heart, and rewrite it if any score is weak (kept only if it still passes every rule)"""
+    msgs = [{"role": "system", "content": system_prompt()},
+            {"role": "user", "content": "You are a tough comedy editor. Here is a story:\n" + json.dumps(spec) +
+             "\nScore it 1 to 10 for LAUGHS, SURPRISE and HEART. If any score is below 8, rewrite the story to fix the weakest part (sharper fails, funnier dialogue, a stronger reversal) "
+             "while keeping every rule and the same JSON shape. Reply with ONE JSON object: {\"scores\": {\"laughs\": n, \"surprise\": n, \"heart\": n}, \"story\": <the whole story object, rewritten or unchanged>}."}]
+    try:
+        raw = G.call_openai(msgs, 0.9)
+        out = json.loads(G._json_only(raw)) if hasattr(G, "_json_only") else json.loads(raw)
+        new = out.get("story") or {}
+        log(f"Editor scores: {out.get('scores')}")
+        if new and not problems(new):
+            return new
+    except Exception as e:
+        log(f"(the editing pass was skipped: {e})")
+    return spec
+
+
 def write(idea=None, log=print, tries=4):
     sys.path.insert(0, str(ROOT))
     import random
     import generate_script as G
     number = G.next_number()
-    concept = idea or random.choice(CONCEPTS)
-    brief = (f"Write one parable about: {concept}. Pick a fresh, concrete person and situation (not a miner digging a hole, not a dog with a collar). "
+    concept = idea or random.choice(PREMISES)
+    brief = (f"Write one enjoyable story about: {concept}. Make it fresh and concrete, with your own twist. "
              f"Titles already used, do not repeat their idea: {'; '.join(_used_titles()) or 'none yet'}.")
     msgs = [{"role": "system", "content": system_prompt()}, {"role": "user", "content": brief}]
     last_bad = []
@@ -182,6 +252,7 @@ def write(idea=None, log=print, tries=4):
             continue
         last_bad = problems(spec)
         if not last_bad:
+            spec = punch_up(G, spec, log)
             name = save(compile_parable(spec, number))
             log(f"Queued {name}")
             return [name]

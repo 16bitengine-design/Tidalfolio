@@ -1,6 +1,7 @@
 """Tidalfolio 2D engine v2 - "storybook ink & paper".
 Hand-inked outlines that gently 'boil', layered feathers with follow-through, painted parallax backdrops,
 paper grain, parchment pop-ups. Everything is code; characters are defined once and reused."""
+import re
 import colorsys
 import math
 import numpy as np
@@ -1223,6 +1224,16 @@ def caption_groups(words, size=CAPTION_WORDS):
     return [tuple(g) for g in groups]
 
 
+_STOP = set("a an the and or but of to in on at for with from by as is are was were be been it its this that these those he she they them his her their you your i we our my me so if then than not no".split())
+
+
+def key_index(run):
+    """the one word of a caption run that is lit gold: the longest word that is not a filler word (the last word if all are fillers)"""
+    low = [re.sub(r"[^\w']", "", w).lower() for w in run]
+    cand = [(len(w), -i) for i, w in enumerate(low) if w and w not in _STOP]
+    return -max(cand)[1] if cand else len(run) - 1
+
+
 def captions_by_speech(img, timed, u, D, y=1600, size=76):
     """the narrator's words, a few at a time, each lit on the moment it is spoken"""
     if not timed:
@@ -1245,7 +1256,7 @@ def captions_by_speech(img, timed, u, D, y=1600, size=76):
         size -= 4
     xx = (W - (sum(widths) + space * (len(run) - 1))) / 2
     for k, (w, ww) in enumerate(zip(run, widths)):
-        lit = g[0] + k == active and u >= timed[g[0] + k][1]
+        lit = k == key_index(run)
         col = (255, 220, 120) if lit else (250, 244, 228)
         if LOOK["toon"]:
             col = (255, 214, 30) if lit else (255, 255, 255)

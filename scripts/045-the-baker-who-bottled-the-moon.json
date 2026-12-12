@@ -1,0 +1,793 @@
+{
+ "engine": "puppet",
+ "look": "noir",
+ "slug": "045-the-baker-who-bottled-the-moon",
+ "title": "The Baker Who Bottled the Moon",
+ "short_title": "The Baker Who Bottled the Moon",
+ "series_part": {
+  "story": "The Baker Who Bottled the Moon",
+  "part": 1,
+  "of": 1
+ },
+ "thumbnail_scene": 3,
+ "thumbnail_hook": "THE MOON WAS WATCHING",
+ "voice": {
+  "kokoro": "tidal",
+  "profile": "preacher"
+ },
+ "theme": "nursery",
+ "genre": "fairytale",
+ "palette": "teal",
+ "scenes": [
+  {
+   "narration": "The baker decided to bottle the moon.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.2,
+      "act": "point"
+     },
+     {
+      "k": "jar",
+      "x": 0.5,
+      "s": 0.8,
+      "at": "@bottle"
+     },
+     {
+      "k": "moon",
+      "x": 0.8,
+      "at": "@moon"
+     }
+    ],
+    "key": [
+     "bottle"
+    ],
+    "cam": "push",
+    "card": {
+     "kind": "big",
+     "text": "THE MOON",
+     "size": 140
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Every night it hung above his shop, far too round to ignore.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "roof",
+      "x": 0.5
+     },
+     {
+      "k": "moon",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "round"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "It looked exactly like a loaf nobody had baked.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "loaf",
+      "x": 0.3,
+      "s": 1.5,
+      "at": "@loaf"
+     },
+     {
+      "k": "moon",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "loaf"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "So he built a jar the size of a barn.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.2,
+      "act": "reach"
+     },
+     {
+      "k": "jar",
+      "x": 0.7,
+      "s": 1.7,
+      "at": "@jar"
+     }
+    ],
+    "key": [
+     "jar"
+    ],
+    "cam": "pull",
+    "card": {
+     "kind": "big",
+     "text": "A BIG JAR",
+     "size": 130
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "His wife watched from the window and sighed.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.6,
+      "act": "stand",
+      "col": "purple"
+     },
+     {
+      "k": "window",
+      "x": 0.3,
+      "at": "@window"
+     }
+    ],
+    "key": [
+     "sighed"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "You cannot catch light in a jar, she said.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "talk",
+      "col": "purple"
+     },
+     {
+      "k": "jar",
+      "x": 0.7,
+      "s": 1.2,
+      "at": "@jar"
+     }
+    ],
+    "key": [
+     "light"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He said he caught it every night, at least in dreams.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "talk"
+     },
+     {
+      "k": "bed",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "dreams"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "On Monday he climbed the tallest hill with a net.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "hill",
+      "x": 0.5,
+      "s": 1.4,
+      "at": "@hill"
+     },
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "climb",
+      "s": 0.7
+     },
+     {
+      "k": "net",
+      "x": 0.8,
+      "at": "@net"
+     }
+    ],
+    "key": [
+     "net"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The moon rose. He swung. He caught a cloud.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "reach"
+     },
+     {
+      "k": "moon",
+      "x": 0.6,
+      "at": "@moon"
+     },
+     {
+      "k": "cloud",
+      "x": 0.8,
+      "y": 1380,
+      "at": "@cloud"
+     }
+    ],
+    "key": [
+     "cloud"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "On Tuesday he tried a ladder. It was far too short.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "ladder",
+      "x": 0.5,
+      "s": 2.0,
+      "at": "@ladder"
+     },
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "climb",
+      "s": 0.6
+     },
+     {
+      "k": "moon",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "ladder"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "On Wednesday he tried singing to it.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "talk"
+     },
+     {
+      "k": "moon",
+      "x": 0.7,
+      "face": true
+     }
+    ],
+    "key": [
+     "singing"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The moon stayed still. The dogs all joined in.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "moon",
+      "x": 0.5,
+      "face": true
+     },
+     {
+      "k": "dog",
+      "x": 0.2,
+      "act": "talk",
+      "at": "@dogs"
+     },
+     {
+      "k": "dog",
+      "x": 0.8,
+      "act": "talk",
+      "at": "@dogs"
+     }
+    ],
+    "key": [
+     "dogs"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "By Friday the whole town had come to watch.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "n": 7,
+      "act": "cheer",
+      "x": 0.5,
+      "y": 1500,
+      "at": "@town"
+     },
+     {
+      "k": "moon",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "town"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Some brought chairs. Some brought snacks.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "n": 3,
+      "act": "stand",
+      "x": 0.7,
+      "y": 1500
+     },
+     {
+      "k": "chair",
+      "x": 0.3,
+      "at": "@chairs"
+     },
+     {
+      "k": "cake",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "chairs"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The baker climbed onto the roof of his shop.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "roof",
+      "x": 0.6,
+      "s": 1.2,
+      "at": "@roof"
+     },
+     {
+      "k": "ladder",
+      "x": 0.2,
+      "s": 1.6
+     },
+     {
+      "k": "man",
+      "x": 0.2,
+      "act": "climb",
+      "s": 0.6
+     }
+    ],
+    "key": [
+     "roof"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He raised the giant jar high above his head.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "jar",
+      "x": 0.5,
+      "s": 1.4,
+      "at": "@jar"
+     },
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "jar"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "And the moon leaned down, just a little.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "moon",
+      "x": 0.5,
+      "act": "lean",
+      "face": true
+     }
+    ],
+    "key": [
+     "leaned"
+    ],
+    "cam": "pull",
+    "card": {
+     "kind": "big",
+     "text": "IT LEANED",
+     "size": 130
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "It smelled the bread on his apron.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "moon",
+      "x": 0.6,
+      "face": true
+     },
+     {
+      "k": "loaf",
+      "x": 0.3,
+      "s": 1.2,
+      "at": "@bread"
+     },
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "bread"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The moon had been watching him bake for years.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "moon",
+      "x": 0.6,
+      "face": true
+     },
+     {
+      "k": "man",
+      "x": 0.2,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "years"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "All it ever wanted was one warm slice.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "moon",
+      "x": 0.7,
+      "face": true
+     },
+     {
+      "k": "loaf",
+      "x": 0.3,
+      "s": 1.5,
+      "at": "@slice"
+     }
+    ],
+    "key": [
+     "slice"
+    ],
+    "cam": "push",
+    "card": {
+     "kind": "big",
+     "text": "ONE SLICE",
+     "size": 130
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The baker laughed so hard he nearly fell off the roof.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "roof",
+      "x": 0.5,
+      "s": 1.2
+     },
+     {
+      "k": "man",
+      "on": "roof",
+      "act": "cheer",
+      "s": 0.5,
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "laughed"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He baked a loaf as round as the moon itself.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "talk"
+     },
+     {
+      "k": "loaf",
+      "x": 0.6,
+      "s": 1.5,
+      "at": "@loaf"
+     },
+     {
+      "k": "moon",
+      "x": 0.8,
+      "at": "@moon"
+     }
+    ],
+    "key": [
+     "round"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He set it on the roof.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "roof",
+      "x": 0.5,
+      "s": 1.2,
+      "at": "@roof"
+     },
+     {
+      "k": "loaf",
+      "on": "roof",
+      "s": 0.9,
+      "at": "@roof"
+     },
+     {
+      "k": "man",
+      "x": 0.2,
+      "act": "reach"
+     }
+    ],
+    "key": [
+     "roof"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Then he went to bed.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "bed",
+      "x": 0.5,
+      "sleeper": true,
+      "s": 1.4
+     }
+    ],
+    "key": [
+     "bed"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "In the morning, one small bite was missing.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "loaf",
+      "x": 0.5,
+      "s": 1.8
+     }
+    ],
+    "key": [
+     "bite"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "And the moon looked a tiny bit fuller.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "moon",
+      "x": 0.5,
+      "face": true
+     }
+    ],
+    "key": [
+     "fuller"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He never bought a bigger jar again.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "stand"
+     },
+     {
+      "k": "jar",
+      "x": 0.7,
+      "s": 0.6,
+      "at": "@jar"
+     }
+    ],
+    "key": [
+     "never"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Now every night, a warm loaf waits on the roof.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "roof",
+      "x": 0.4,
+      "s": 1.4,
+      "at": "@roof"
+     },
+     {
+      "k": "loaf",
+      "on": "roof",
+      "s": 0.9,
+      "at": "@roof"
+     },
+     {
+      "k": "moon",
+      "x": 0.8,
+      "s": 1.0
+     }
+    ],
+    "key": [
+     "warm"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "And the bread rises a little brighter every time.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "loaf",
+      "x": 0.5,
+      "s": 1.8
+     },
+     {
+      "k": "moon",
+      "x": 0.8,
+      "face": true
+     }
+    ],
+    "key": [
+     "brighter"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  }
+ ],
+ "youtube": {
+  "title": "The Baker Who Bottled the Moon",
+  "description": "A baker decides to bottle the moon, and the moon has been watching him bake for years.",
+  "tags": [
+   "story",
+   "fairytale",
+   "bedtime story",
+   "funny",
+   "moon"
+  ],
+  "pinned_comment": "What would you bottle?"
+ },
+ "tiktok": {
+  "caption": "What would you bottle?",
+  "hashtags": [
+   "#story",
+   "#fairytale",
+   "#bedtimestory",
+   "#storytime",
+   "#tidalfolio"
+  ]
+ }
+}

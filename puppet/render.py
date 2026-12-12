@@ -25,7 +25,7 @@ from . import dsl, engine as E, music, tts, worlds
 ROOT = Path(__file__).resolve().parent.parent
 OUT_W, OUT_H = 720, 1280
 MIN_LEN, MAX_LEN = 90.0, 210.0       # the channel rule: every video runs 90 to 210 seconds (like the reference stories)
-LEAD, TAIL, END_CARD = 0.5, 1.0, dsl.END_SEC  # silence before the line, after it, and the closing title card
+LEAD, TAIL, END_CARD = 0.12, 0.3, dsl.END_SEC  # silence before the line, after it, and the closing title card (short: pictures run back to back, no dead air)
 
 FADE_OUT = 0.7  # seconds of fade to black at the very end
 _JOB = {}      # shared with the worker processes (they are forked after this is filled in)
@@ -62,7 +62,7 @@ def make_narration(script, scenes, narr_dir, dry):
         sc["_i"] = i
 
 
-OPEN_LEAD = 0.15                # the first line starts almost at once: a silent half second at the start loses viewers
+OPEN_LEAD = 0.1                # the first line starts almost at once: a silent half second at the start loses viewers
 
 
 def _lead(sc):
@@ -257,6 +257,9 @@ def render_stills(script_path, times, outdir):
     make_narration(script, scenes, outdir / "narration", True)
     plan_timing(scenes)
     E.set_look(script.get("look", "ink"))
+    if script.get("look") == "noir":
+        from . import noir
+        noir.set_palette(script.get("palette", "teal"))
     from . import design as _DZ
     _DZ.PROPS = _DZ.with_builtins(script.get("props"))      # built-in props plus the objects the story's writer designed
     V_.STYLE = script.get("style", "classic"); VP.set_character_look(script.get("character_look", "classic"))        # "classic": soft shading, squash and stretch, painterly backgrounds; "flat": the earlier plain vector look
@@ -294,6 +297,9 @@ def render_script(script_path, dry=False, workers=None):
     nt = narration_time(scenes)
     print("[2/5] painting the worlds", flush=True)
     E.set_look(script.get("look", "ink"))
+    if script.get("look") == "noir":
+        from . import noir
+        noir.set_palette(script.get("palette", "teal"))
     from . import design as _DZ
     _DZ.PROPS = _DZ.with_builtins(script.get("props"))      # built-in props plus the objects the story's writer designed
     V_.STYLE = script.get("style", "classic"); VP.set_character_look(script.get("character_look", "classic"))        # "classic": soft shading, squash and stretch, painterly backgrounds; "flat": the earlier plain vector look

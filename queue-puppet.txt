@@ -20,6 +20,5 @@
 013-the-third-chair-part-2.json
 013-the-third-chair-part-3.json
 014-the-substitute-part-1.json
-042-the-stain-nobody-saw.json
-043-the-shortcut-to-the-well.json
-044-the-chalk-circle.json
+045-the-baker-who-bottled-the-moon.json
+046-gerald-the-ghost-who-said-sorry.json

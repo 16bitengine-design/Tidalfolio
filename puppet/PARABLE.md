@@ -21,3 +21,9 @@ Look: `"look": "noir"` (puppet/noir.py). Voice: the `sweet` profile (`"voice": {
 ## Captions and timing
 Two to three words, centre of the frame, white with one gold keyword. Scenes run back to back (0.05 s lead, 0.14 s tail).
 The "narration must match the picture" audit is skipped for noir scripts because the pictures are symbolic; the writer keeps each picture on its sentence.
+
+## Everything said is drawn (the noir audit)
+`puppet/noir_props.py` holds the props (ladder, roof, loaf, dog, jar, net, hill, tree, cloud, star, sun, moon, door, chair, table, cake, key, lantern, book, letter,
+flower, heart, bird, cat, fish, boat, bell, bed, clock, well, bucket, sack) and the actions (climb, lean, run, dig, point, cheer, reach, cower, shove).
+`NEEDS` lists the words that must be drawn: if a sentence says "ladder", "dogs", "roof", "bread" or "climbed", that scene's `cast` must contain the matching prop or act.
+The writer's checks and `puppet.audit` both enforce it, so the picture always shows what the narrator says. To use a new thing in a story, add a drawing and a `NEEDS` entry first.
