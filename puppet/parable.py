@@ -15,7 +15,7 @@ WORDS_LO, WORDS_HI = 190, 270
 SCENE_WORDS_MAX = 14
 VOICE = "sweet"
 PALETTE = "teal"
-PREMISES = ("a baker who tries to bottle the moon", "a lighthouse keeper whose lamp is stolen by a mischievous cloud", "two rival gardeners who share one magic seed",
+PREMISES = ("a lighthouse keeper whose lamp is stolen by a mischievous cloud", "two rival gardeners who share one magic seed",
             "a boy who sells echoes at the market", "a tailor who sews a coat for the wind", "a clockmaker whose clocks start telling jokes",
             "a village that lost its laughter and a girl who finds it in a well", "a sleepy dragon who is afraid of the dark", "a mail carrier delivering a letter to the sea",
             "a night-market cook whose soup makes people tell the truth", "a king who swaps places with his cook for one day", "a ghost who is too polite to haunt anyone",
@@ -31,7 +31,8 @@ HOW THE STORY GOES
 3. Stakes grow with what HAPPENS (an obstacle, a rival, a mistake, a promise), not with a calendar.
 4. A TURN the viewer did not see coming, about two thirds in, that recasts an early detail.
 5. The LAST line lands the feeling (a laugh, a wink, a lump in the throat) or leaves one question in the viewer's head. No moral stated aloud, no sign-off, no "follow".
-6. Give the story a "genre": comic (quick, bright, funny) | fairytale (warm, wonder) | drama (tense, tender) | fiction (steady, wry).
+6. VARIETY: the hero is a different kind of person (or creature) in every story: a child, a sailor, a gardener, a queen, a cat, a ghost, a clockmaker, a grandmother, a thief ... Do not default to bakers, bread or bakeries, and do not reuse the hero or setting of a title already used.
+7. Give the story a "genre": comic (quick, bright, funny) | fairytale (warm, wonder) | drama (tense, tender) | fiction (steady, wry).
 
 HOW IT IS WRITTEN
 - {lo} to {hi} scenes. ONE short sentence per scene, 3 to {mx} words. About {wlo} to {whi} words in all (it is spoken slowly: about 100 to 125 seconds).
@@ -57,8 +58,9 @@ Reply with ONE JSON object only:
   "description": "one sentence for YouTube", "tags": ["story", "..."], "hashtags": ["#story", "..."], "pinned_comment": "a friendly question about the story",
   "scenes": [{{"narration": "...", "set": "pit", "cast": [{{"k": "man", "x": 0.5, "act": "dig"}}], "card": null, "key": ["dug"], "cam": "push"}}, ...]}}"""
 
-EXAMPLE = ("Example opening of a good one: 'The baker decided to bottle the moon.' / 'Every night it sat above his shop, far too round to ignore.' / "
-           "'He built a jar the size of a barn.' ... turn: 'The moon had been watching him bake for years.' ... close: 'And the bread rose a little brighter every night.'")
+EXAMPLE = ("The example below only shows the RHYTHM (hook, short sentences, a turn, a last line that lands). Do NOT reuse its person, job or setting: "
+           "'The lamplighter decided to light the sea.' / 'Every dusk the waves came in, dark and rude.' / 'So he carried a ladder to the shore.' ... "
+           "turn: 'The sea had been waiting for someone to ask.' ... close: 'And the tide came in glowing.'")
 
 
 def system_prompt():
