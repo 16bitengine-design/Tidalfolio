@@ -22,7 +22,7 @@ import numpy as np
 import skia
 from PIL import Image, ImageDraw
 
-from . import engine as E, vector as V
+from . import engine as E, vector as V, noir_props as NP
 
 W, H = E.W, E.H
 GOLD = (255, 176, 28)
@@ -66,8 +66,8 @@ def tn(c):
 SETS = ("alley", "void", "pit", "tower", "board", "office")
 CAMS = ("push", "pull", "hold", "left", "right")
 CARDS = ("counter", "big", "split", "stat")
-KINDS = ("man", "woman", "kid", "crowd", "ring", "eye", "crown", "coin", "pick", "window")
-ACTS = ("stand", "talk", "point", "dig", "slump", "cheer", "reach", "cower", "shove")
+KINDS = ("man", "woman", "kid", "crowd", "ring", "eye", "crown", "coin", "pick", "window") + tuple(k for k in NP.PROPS if k != "window")
+ACTS = ("stand", "talk", "point", "dig", "slump", "cheer", "reach", "cower", "shove", "climb", "lean", "run")
 
 
 def ease(k):
@@ -192,12 +192,22 @@ def person(x, y, s, t, act="stand", col=None, face=1, seed=0, mood="calm", point
     cx = x
     cv = V.cv
     cv.save()
-    cv.translate(cx, y)
+    rise = 0
+    if act == "climb":
+        rise = 120 + 90 * math.sin(t * 1.3 + seed)
+    cv.translate(cx, y - rise * s)
+    if act == "lean":
+        cv.rotate(-11 * face, 0, 0)
+    elif act == "run":
+        cv.rotate(-6 * face, 0, 0)
     cv.scale(s * face, s)
     V.soft_shadow(0, 4, 90, 18, (0, 0, 0), 150)
     for dx in (-28, 28):                                                            # legs
-        V.rrect(dx - 17, -210, dx + 17, -14, 14, V.paint(NAVY))
-        V.rrect(dx - 25, -26, dx + 25, 2, 10, V.paint((190, 190, 200)))
+        lift = 0
+        if act in ("climb", "run"):
+            lift = max(0.0, math.sin(t * (9 if act == "run" else 3.2) + (0 if dx < 0 else math.pi) + seed)) * (70 if act == "climb" else 46)
+        V.rrect(dx - 17, -210 - lift * 0.4, dx + 17, -14 - lift, 14, V.paint(NAVY))
+        V.rrect(dx - 25, -26 - lift, dx + 25, 2 - lift, 10, V.paint((190, 190, 200)))
     body_top = -430 + slump - bob
     V.rrect(-74, body_top, 74, -180, 40, V.paint(col))
     V.rrect(-74, body_top, 74, -180, 40, V.paint(V.lite(col, 0.4), 120, stroke=6))
@@ -222,6 +232,17 @@ def person(x, y, s, t, act="stand", col=None, face=1, seed=0, mood="calm", point
     elif act == "shove":
         V.line(60, sh_y, 190 + 16 * math.sin(ph * 2), sh_y + 20, col, 34)
         V.line(-60, sh_y, 150 + 16 * math.sin(ph * 2), sh_y + 50, col, 34)
+    elif act == "climb":
+        up = math.sin(t * 3.2 + seed)
+        V.line(60, sh_y, 130, sh_y - 90 - 40 * up, col, 34)
+        V.line(-60, sh_y, -130, sh_y - 90 + 40 * up, col, 34)
+    elif act == "run":
+        sw = math.sin(t * 9 + seed)
+        V.line(60, sh_y, 100 + 60 * sw, sh_y + 110, col, 34)
+        V.line(-60, sh_y, -100 - 60 * sw, sh_y + 110, col, 34)
+    elif act == "lean":
+        V.line(60, sh_y, 190, sh_y + 20, col, 34)
+        V.line(-60, sh_y, 160, sh_y + 60, col, 34)
     elif act == "cower":
         V.line(60, sh_y, 20, sh_y - 70, col, 34)
         V.line(-60, sh_y, -20, sh_y - 70, col, 34)
@@ -303,6 +324,10 @@ def figure(c, t, ent):
     seed = int(c.get("seed", int(x) % 7))
     k0 = ease(ent / 0.45)
     if k0 <= 0:
+        return
+    if k in NP.PROPS and k not in ("window",):
+        py = c.get("y", GROUND_Y + 30)
+        NP.draw(k, x, py if not isinstance(py, float) or py > 5 else py * H, c.get("s", 1.0), t, ent, c)
         return
     if k in ("man", "woman", "kid"):
         sc_ = s * (0.62 if k == "kid" else 1.0)
@@ -426,7 +451,7 @@ def draw_scene(img, sc, u, D, ctx):
     cvs.scale(z, z)
     cvs.translate(-W / 2, -H / 2)
     place(nr.get("set", "void"), t, seed)
-    for c in nr.get("cast", []):
+    for c in sorted(nr.get("cast", []), key=lambda c: c.get("k") not in NP.PROPS):          # props behind the people
         at = _time(sc, c.get("at"), ctx, 0.0)
         figure(c, t, u - at)
     cvs.resetMatrix()

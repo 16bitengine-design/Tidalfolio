@@ -7,7 +7,7 @@ import re
 import sys
 from pathlib import Path
 
-from . import noir, storyboard as SB, storywriter as W
+from . import noir, noir_props, storyboard as SB, storywriter as W
 
 ROOT = Path(__file__).resolve().parent.parent
 SCENES_LO, SCENES_HI = 24, 36
@@ -38,11 +38,13 @@ HOW IT IS WRITTEN
 - Plain words, concrete nouns. No dashes, no semicolons, no "suddenly", no "little did", no "in that moment". Gentle, never violent or gory (no blood, weapons, killing).
 - Each scene is a PICTURE of its sentence. Show the idea with a figure, a symbol or one big word.
 
+EVERYTHING YOU SAY MUST BE DRAWN. If a sentence names a thing or an action below, that scene's cast MUST contain it (a sentence that says dogs needs a dog in the cast; 'climbed' needs a figure with act climb). Never mention things you cannot draw.
 PICTURES (the "noir" block of every scene)
   "set":  alley | void | pit | tower | board | office     (the place: alley = brick wall and lamp; pit = digging, strata; tower = a lit building; board = chess floor; office = desks; void = black)
   "cast": a list of at most 3 things, each {{"k": ..., "x": 0.0 to 1.0, "act": ..., "col": ...}}
-      k:   man | woman | kid | crowd (add "n": 3 to 9) | ring (add "face": true or "crown": true) | eye | coin | window | pick
-      act: stand | talk | point | dig | slump | cheer | reach | cower | shove          col: gold | blue | red | green | purple | orange | teal | brown | white
+      k:   man | woman | kid | crowd (add "n": 3 to 9) | ring (add "face": true or "crown": true) | eye | coin | window | pick |
+           props: ladder roof loaf dog jar net hill tree cloud star sun moon door chair table cake key lantern book letter flower heart bird cat fish boat bell bed clock well bucket sack  (moon and ring take "face": true; a prop may take "s": size 0.5 to 2)
+      act: stand | talk | point | dig | slump | cheer | reach | cower | shove | climb | lean | run          col: gold | blue | red | green | purple | orange | teal | brown | white
       a person needs "x" (0.3 left, 0.5 middle, 0.7 right); two people share a scene at x 0.3 and 0.7.
   "card": optional. {{"kind": "big", "text": "PRIDE", "size": 150}} (one or two capital words, the idea of the line) | {{"kind": "split", "a": "PAST", "b": "FUTURE"}}
       A timeline counter {{"kind": "counter", "big": "YEAR 3", "small": "THE HOLE"}} is allowed ONLY if the story is truly about time passing (waiting, ageing, a streak): then set "needs_time": true at the top. Otherwise never use counters or day/month/year cards.
@@ -120,6 +122,9 @@ def problems(spec):
                 big_run = 0
         else:
             big_run = 0
+    for i, sc_ in enumerate(sc, 1):
+        for m in noir_props.audit_scene({"narration": sc_.get("narration", ""), "noir": {"cast": sc_.get("cast") or [], "set": sc_.get("set"), "card": sc_.get("card")}}):
+            bad.append(f"scene {i}: {m}. Draw what you say, or say what you can draw.")
     if spec.get("genre") not in GENRE_LIST:
         bad.append(f"'genre' must be one of {GENRE_LIST}.")
     if re.search(r"psycholog|the moral|lesson", " ".join(s.get("narration", "") for s in sc), re.I):

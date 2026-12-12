@@ -26,8 +26,17 @@
     "cast": [
      {
       "k": "man",
-      "x": 0.5,
+      "x": 0.2,
       "act": "point"
+     },
+     {
+      "k": "jar",
+      "x": 0.5,
+      "s": 0.8
+     },
+     {
+      "k": "moon",
+      "x": 0.8
      }
     ],
     "key": [
@@ -43,13 +52,17 @@
    "tone": "tense"
   },
   {
-   "narration": "Every night it sat above his shop, far too round to ignore.",
+   "narration": "Every night it hung above his shop, far too round to ignore.",
    "noir": {
     "set": "void",
     "cast": [
      {
-      "k": "ring",
-      "face": true
+      "k": "roof",
+      "x": 0.5
+     },
+     {
+      "k": "moon",
+      "x": 0.5
      }
     ],
     "key": [
@@ -65,7 +78,13 @@
     "set": "void",
     "cast": [
      {
-      "k": "ring"
+      "k": "loaf",
+      "x": 0.3,
+      "s": 1.5
+     },
+     {
+      "k": "moon",
+      "x": 0.7
      }
     ],
     "key": [
@@ -82,8 +101,13 @@
     "cast": [
      {
       "k": "man",
-      "x": 0.5,
+      "x": 0.2,
       "act": "reach"
+     },
+     {
+      "k": "jar",
+      "x": 0.7,
+      "s": 1.7
      }
     ],
     "key": [
@@ -105,13 +129,13 @@
     "cast": [
      {
       "k": "woman",
-      "x": 0.7,
+      "x": 0.6,
       "act": "stand",
       "col": "purple"
      },
      {
       "k": "window",
-      "x": 0.2
+      "x": 0.3
      }
     ],
     "key": [
@@ -128,9 +152,14 @@
     "cast": [
      {
       "k": "woman",
-      "x": 0.6,
+      "x": 0.3,
       "act": "talk",
       "col": "purple"
+     },
+     {
+      "k": "jar",
+      "x": 0.7,
+      "s": 1.2
      }
     ],
     "key": [
@@ -141,14 +170,18 @@
    "tone": "tense"
   },
   {
-   "narration": "He caught it every other night, he said, at least in dreams.",
+   "narration": "He said he caught it every night, at least in dreams.",
    "noir": {
     "set": "office",
     "cast": [
      {
       "k": "man",
-      "x": 0.5,
+      "x": 0.3,
       "act": "talk"
+     },
+     {
+      "k": "bed",
+      "x": 0.7
      }
     ],
     "key": [
@@ -164,9 +197,18 @@
     "set": "void",
     "cast": [
      {
+      "k": "hill",
+      "x": 0.5,
+      "s": 1.4
+     },
+     {
       "k": "man",
       "x": 0.5,
-      "act": "reach"
+      "act": "climb"
+     },
+     {
+      "k": "net",
+      "x": 0.8
      }
     ],
     "key": [
@@ -183,12 +225,17 @@
     "cast": [
      {
       "k": "man",
-      "x": 0.5,
-      "act": "cheer"
+      "x": 0.3,
+      "act": "reach"
      },
      {
-      "k": "ring",
-      "face": true
+      "k": "moon",
+      "x": 0.6
+     },
+     {
+      "k": "cloud",
+      "x": 0.8,
+      "y": 1380
      }
     ],
     "key": [
@@ -204,9 +251,18 @@
     "set": "void",
     "cast": [
      {
+      "k": "ladder",
+      "x": 0.5,
+      "s": 2.0
+     },
+     {
       "k": "man",
       "x": 0.5,
-      "act": "reach"
+      "act": "climb"
+     },
+     {
+      "k": "moon",
+      "x": 0.8
      }
     ],
     "key": [
@@ -223,11 +279,13 @@
     "cast": [
      {
       "k": "man",
-      "x": 0.5,
+      "x": 0.3,
       "act": "talk"
      },
      {
-      "k": "ring"
+      "k": "moon",
+      "x": 0.7,
+      "face": true
      }
     ],
     "key": [
@@ -243,11 +301,19 @@
     "set": "void",
     "cast": [
      {
-      "k": "crowd",
-      "n": 5,
-      "act": "talk",
+      "k": "moon",
       "x": 0.5,
-      "y": 1500
+      "face": true
+     },
+     {
+      "k": "dog",
+      "x": 0.2,
+      "act": "talk"
+     },
+     {
+      "k": "dog",
+      "x": 0.8,
+      "act": "talk"
      }
     ],
     "key": [
@@ -268,6 +334,10 @@
       "act": "cheer",
       "x": 0.5,
       "y": 1500
+     },
+     {
+      "k": "moon",
+      "x": 0.5
      }
     ],
     "key": [
@@ -284,14 +354,22 @@
     "cast": [
      {
       "k": "crowd",
-      "n": 6,
+      "n": 3,
       "act": "stand",
-      "x": 0.5,
+      "x": 0.7,
       "y": 1500
+     },
+     {
+      "k": "chair",
+      "x": 0.3
+     },
+     {
+      "k": "cake",
+      "x": 0.5
      }
     ],
     "key": [
-     "snacks"
+     "chairs"
     ],
     "cam": "hold"
    },
@@ -303,9 +381,14 @@
     "set": "alley",
     "cast": [
      {
+      "k": "roof",
+      "x": 0.5,
+      "s": 1.2
+     },
+     {
       "k": "man",
       "x": 0.5,
-      "act": "reach"
+      "act": "climb"
      }
     ],
     "key": [
@@ -321,13 +404,18 @@
     "set": "void",
     "cast": [
      {
+      "k": "jar",
+      "x": 0.5,
+      "s": 1.4
+     },
+     {
       "k": "man",
       "x": 0.5,
       "act": "cheer"
      }
     ],
     "key": [
-     "raised"
+     "jar"
     ],
     "cam": "push"
    },
@@ -339,7 +427,9 @@
     "set": "void",
     "cast": [
      {
-      "k": "ring",
+      "k": "moon",
+      "x": 0.5,
+      "act": "lean",
       "face": true
      }
     ],
@@ -361,8 +451,14 @@
     "set": "void",
     "cast": [
      {
-      "k": "ring",
+      "k": "moon",
+      "x": 0.6,
       "face": true
+     },
+     {
+      "k": "loaf",
+      "x": 0.3,
+      "s": 1.2
      },
      {
       "k": "man",
@@ -371,7 +467,7 @@
      }
     ],
     "key": [
-     "smelled"
+     "bread"
     ],
     "cam": "push"
    },
@@ -383,8 +479,14 @@
     "set": "void",
     "cast": [
      {
-      "k": "ring",
+      "k": "moon",
+      "x": 0.6,
       "face": true
+     },
+     {
+      "k": "man",
+      "x": 0.2,
+      "act": "stand"
      }
     ],
     "key": [
@@ -400,8 +502,14 @@
     "set": "void",
     "cast": [
      {
-      "k": "ring",
+      "k": "moon",
+      "x": 0.7,
       "face": true
+     },
+     {
+      "k": "loaf",
+      "x": 0.3,
+      "s": 1.5
      }
     ],
     "key": [
@@ -422,6 +530,11 @@
     "set": "alley",
     "cast": [
      {
+      "k": "roof",
+      "x": 0.5,
+      "s": 1.2
+     },
+     {
       "k": "man",
       "x": 0.5,
       "act": "cheer"
@@ -441,8 +554,17 @@
     "cast": [
      {
       "k": "man",
-      "x": 0.5,
+      "x": 0.3,
       "act": "talk"
+     },
+     {
+      "k": "loaf",
+      "x": 0.6,
+      "s": 1.5
+     },
+     {
+      "k": "moon",
+      "x": 0.8
      }
     ],
     "key": [
@@ -455,13 +577,21 @@
   {
    "narration": "He set it on the roof and went to bed.",
    "noir": {
-    "set": "alley",
+    "set": "office",
     "cast": [
      {
-      "k": "woman",
+      "k": "roof",
+      "x": 0.2,
+      "s": 0.8
+     },
+     {
+      "k": "bed",
+      "x": 0.7
+     },
+     {
+      "k": "man",
       "x": 0.5,
-      "act": "stand",
-      "col": "purple"
+      "act": "stand"
      }
     ],
     "key": [
@@ -477,8 +607,9 @@
     "set": "void",
     "cast": [
      {
-      "k": "coin",
-      "x": 0.5
+      "k": "loaf",
+      "x": 0.5,
+      "s": 1.8
      }
     ],
     "key": [
@@ -494,7 +625,8 @@
     "set": "void",
     "cast": [
      {
-      "k": "ring",
+      "k": "moon",
+      "x": 0.5,
       "face": true
      }
     ],
@@ -512,8 +644,13 @@
     "cast": [
      {
       "k": "man",
-      "x": 0.5,
+      "x": 0.3,
       "act": "stand"
+     },
+     {
+      "k": "jar",
+      "x": 0.7,
+      "s": 0.6
      }
     ],
     "key": [
@@ -529,12 +666,17 @@
     "set": "alley",
     "cast": [
      {
-      "k": "man",
-      "x": 0.5,
-      "act": "cheer"
+      "k": "roof",
+      "x": 0.3,
+      "s": 1.0
      },
      {
-      "k": "ring"
+      "k": "loaf",
+      "x": 0.7
+     },
+     {
+      "k": "moon",
+      "x": 0.5
      }
     ],
     "key": [
@@ -550,7 +692,13 @@
     "set": "void",
     "cast": [
      {
-      "k": "ring",
+      "k": "loaf",
+      "x": 0.5,
+      "s": 1.8
+     },
+     {
+      "k": "moon",
+      "x": 0.8,
       "face": true
      }
     ],

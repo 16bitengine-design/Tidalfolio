@@ -36,7 +36,8 @@ def _scene_view(sc):
 
 def audit_script(script):
     if script.get("look") == "noir":
-        return []
+        from . import noir_props
+        return noir_props.audit(script)
     SB._PROP_NAMES = set(DZ.sanitize_props(script.get("props")))
     SB._ALL_PROPS = set(DZ.with_builtins(script.get("props")))
     out = []
