@@ -72,18 +72,20 @@ PROFILES = {
     "fiction":   dict(blend=CHANNEL_BLEND, speed=0.82, pitch=-0.5, bass=3.0, presence=2.5, sent_gap=0.50, short_gap=0.70, clause_gap=0.14),   # the channel's own voice
     "comic":     dict(blend=(("bm_lewis", 0.4), ("am_michael", 0.4), ("am_puck", 0.2)), speed=0.90, pitch=0.3, bass=2.0, presence=3.5, sent_gap=0.38, short_gap=0.50, clause_gap=0.10),
     "fairytale": dict(blend=(("bm_fable", 0.6), ("bm_george", 0.4)), speed=0.80, pitch=-0.2, bass=2.5, presence=1.5, sent_gap=0.50, short_gap=0.70, clause_gap=0.16),
+    "preacher":  dict(blend=(("am_fenrir", 0.5), ("am_adam", 0.3), ("am_michael", 0.2)), speed=1.06, pitch=-0.2, bass=3.0, presence=5.0, sent_gap=0.16, short_gap=0.22, clause_gap=0.05, loud=True, exclaim=True),   # fiery, commanding, full volume
+    "thunder":   dict(blend=(("am_fenrir", 0.7), ("am_adam", 0.3)), speed=1.14, pitch=0.3, bass=2.0, presence=6.5, sent_gap=0.12, short_gap=0.16, clause_gap=0.03, loud=True, exclaim=True),
     "sweet":     dict(blend=(("bm_fable", 0.45), ("am_michael", 0.35), ("af_heart", 0.20)), speed=0.84, pitch=0.4, bass=1.0, presence=0.5, sent_gap=0.42, short_gap=0.55, clause_gap=0.14),   # gentle, warm, a little brighter: parables
     "sweet_f":   dict(blend=(("af_heart", 0.6), ("bf_emma", 0.4)), speed=0.86, pitch=-0.3, bass=1.5, presence=0.5, sent_gap=0.42, short_gap=0.55, clause_gap=0.14),
     "drama":     dict(blend=(("bm_daniel", 0.5), ("bm_lewis", 0.5)), speed=0.80, pitch=-1.4, bass=4.5, presence=2.0, sent_gap=0.50, short_gap=0.80, clause_gap=0.16),
 }
-for _g, _sp in (("fiction", 0.84), ("comic", 0.90), ("fairytale", 0.82), ("drama", 0.82)):    # every genre keeps the channel's sweet voice; only the pace differs
-    PROFILES[_g] = dict(PROFILES["sweet"], speed=_sp, pitch=PROFILES["sweet"]["pitch"] + {"comic": 0.4, "drama": -0.6}.get(_g, 0.0))
+for _g, _sp in (("fiction", 1.04), ("comic", 1.10), ("fairytale", 1.02), ("drama", 1.04)):    # every genre keeps the channel's loud preacher voice; only the pace differs
+    PROFILES[_g] = dict(PROFILES["preacher"], speed=_sp)
 GENRES = tuple(PROFILES)
 _styles = {}
 
 
 def profile(name):
-    return PROFILES.get(name) or PROFILES["sweet"]
+    return PROFILES.get(name) or PROFILES["preacher"]
 
 
 def profile_style(name):
@@ -94,7 +96,11 @@ def profile_style(name):
     return _styles[name]
 
 
-def radio_finish(audio, pitch=None, bass=None, presence=None):
+LOUD_CHAIN = ("equalizer=f=1500:t=q:w=1:g=3,acompressor=threshold=-34dB:ratio=9:attack=4:release=70:makeup=14,"
+              "asoftclip=type=tanh:param=1.6,alimiter=limit=0.97:level=disabled")
+
+
+def radio_finish(audio, pitch=None, bass=None, presence=None, loud=False):
     """Lower the pitch a little, add low-end warmth and presence, and level it gently (ffmpeg). The length stays the same, so the
     sentence timings measured by speak() stay valid. If ffmpeg is missing the plain audio is returned."""
     try:
@@ -103,7 +109,7 @@ def radio_finish(audio, pitch=None, bass=None, presence=None):
         r = 2 ** (pitch / 12)
         af = (f"asetrate={int(SR * r)},aresample={SR},atempo={1 / r:.4f},"
               f"equalizer=f=110:t=h:w=100:g={bass},equalizer=f=3200:t=q:w=1.2:g={presence},"
-              "acompressor=threshold=-20dB:ratio=3:attack=15:release=180:makeup=4,alimiter=limit=0.9:level=disabled")
+              + (LOUD_CHAIN if loud else "acompressor=threshold=-20dB:ratio=3:attack=15:release=180:makeup=4,alimiter=limit=0.9:level=disabled"))
         with tempfile.TemporaryDirectory() as d:
             src, dst = os.path.join(d, "in.wav"), os.path.join(d, "out.wav")
             sf.write(src, audio, SR)
@@ -191,6 +197,8 @@ def speak(text, voice=CHANNEL_VOICE, dry=False, prof=None):
     for snt in sents:
         pieces, cl, tc, pos = [], [], t, 0
         spoken = speakable(snt)
+        if pr.get("exclaim"):                                   # a preacher does not end a sentence quietly
+            spoken = re.sub(r"[.]+$", "!", spoken)
         for k, c in enumerate(clauses(spoken)):
             if k:
                 pieces.append(np.zeros(int(pr["clause_gap"] * SR), dtype="float32"))
@@ -210,7 +218,7 @@ def speak(text, voice=CHANNEL_VOICE, dry=False, prof=None):
     LAST_DETAIL[:] = detail
     audio = np.concatenate(parts[:-1])
     if not dry and voice in LEGACY_NAMES:
-        audio = radio_finish(audio, *(((profile(prof)["pitch"], profile(prof)["bass"], profile(prof)["presence"])) if prof else ()))
+        audio = radio_finish(audio, *(((profile(prof)["pitch"], profile(prof)["bass"], profile(prof)["presence"])) if prof else ()), loud=bool(prof and profile(prof).get("loud")))
     return audio, marks
 
 

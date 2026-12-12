@@ -13,14 +13,14 @@
  "thumbnail_hook": "TERRIBLE AT HAUNTING",
  "voice": {
   "kokoro": "tidal",
-  "profile": "sweet"
+  "profile": "preacher"
  },
  "theme": "nursery",
  "genre": "comic",
  "palette": "teal",
  "scenes": [
   {
-   "narration": "Gerald the ghost was terrible at haunting.",
+   "narration": "Listen to me! Gerald the ghost was terrible at haunting.",
    "noir": {
     "set": "alley",
     "cast": [
@@ -294,6 +294,28 @@
    "tone": "tense"
   },
   {
+   "narration": "Gerald tried once more. He whispered, boo. The cat yawned.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "cat",
+      "x": 0.4
+     },
+     {
+      "k": "ghost",
+      "x": 0.7,
+      "act": "talk"
+     }
+    ],
+    "key": [
+     "yawned"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
    "narration": "Gerald sat on the stairs and sighed.",
    "noir": {
     "set": "void",
@@ -480,6 +502,59 @@
    "tone": "tense"
   },
   {
+   "narration": "Mina made him practise on the cat. The cat left.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.3,
+      "act": "point",
+      "col": "orange"
+     },
+     {
+      "k": "cat",
+      "x": 0.7,
+      "at": "@cat"
+     },
+     {
+      "k": "ghost",
+      "x": 0.5,
+      "act": "shove",
+      "s": 0.8
+     }
+    ],
+    "key": [
+     "left"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Gerald even read a book on being scary. It was mostly pictures.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "book",
+      "x": 0.3,
+      "at": "@book"
+     },
+     {
+      "k": "ghost",
+      "x": 0.7,
+      "act": "reach"
+     }
+    ],
+    "key": [
+     "book"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
    "narration": "Gerald practised all week. Even the cat came to watch.",
    "noir": {
     "set": "office",
@@ -509,7 +584,7 @@
    "tone": "tense"
   },
   {
-   "narration": "Then, one stormy night, someone knocked on the door.",
+   "narration": "Then, one stormy night, someone pounded on the door!",
    "noir": {
     "set": "alley",
     "cast": [
@@ -552,7 +627,7 @@
    "tone": "tense"
   },
   {
-   "narration": "The family froze. Mina looked at Gerald.",
+   "narration": "The family froze! Mina looked at Gerald.",
    "noir": {
     "set": "office",
     "cast": [
@@ -673,6 +748,29 @@
      "cheered"
     ],
     "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The cat is still not scared. The cat is never scared.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "cat",
+      "x": 0.5
+     },
+     {
+      "k": "ghost",
+      "x": 0.3,
+      "act": "cower",
+      "s": 0.8
+     }
+    ],
+    "key": [
+     "scared"
+    ],
+    "cam": "hold"
    },
    "tone": "tense"
   },

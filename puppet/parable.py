@@ -10,10 +10,10 @@ from pathlib import Path
 from . import noir, noir_props, storyboard as SB, storywriter as W
 
 ROOT = Path(__file__).resolve().parent.parent
-SCENES_LO, SCENES_HI = 24, 36
-WORDS_LO, WORDS_HI = 190, 270
+SCENES_LO, SCENES_HI = 28, 42
+WORDS_LO, WORDS_HI = 250, 340
 SCENE_WORDS_MAX = 14
-VOICE = "sweet"
+VOICE = "preacher"
 PALETTE = "teal"
 PREMISES = ("a lighthouse keeper whose lamp is stolen by a mischievous cloud", "two rival gardeners who share one magic seed",
             "a boy who sells echoes at the market", "a tailor who sews a coat for the wind", "a clockmaker whose clocks start telling jokes",
@@ -23,7 +23,9 @@ PREMISES = ("a lighthouse keeper whose lamp is stolen by a mischievous cloud", "
 GENRE_LIST = ("comic", "fairytale", "drama", "fiction")
 
 
-SYSTEM = """You write short, enjoyable, entertaining stories for the channel Tidal Folio: a comic, a fairytale, a drama or a piece of fiction, told like a gripping reel. Plain, warm, gentle voice (a sweet, soft narrator). NEVER a lesson, a lecture or a talk about psychology: the viewer is here to be delighted, moved or amused.
+SYSTEM = """You write short, enjoyable, entertaining stories for the channel Tidal Folio: a comic, a fairytale, a drama or a piece of fiction, told like a gripping reel. The narrator is a FIERY, COMMANDING storyteller, like a street preacher or a drill sergeant at the top of his voice: short imperatives, exclamations, direct address to the viewer. NEVER a lesson, a lecture or a talk about psychology: the viewer is here to be delighted, moved or amused.
+
+DELIVERY: write it to be SHOUTED. Narrator lines can be commands and warnings to the viewer: 'Listen!', 'Do NOT open that door!', 'Mark my words!', 'And what happened next? Disaster!'. Use exclamation marks freely. Build dread, then pay it off. Cautionary tales are welcome (what greed, lying, laziness or cruelty costs), told as entertainment: comic, fairytale or drama, never gory, never hateful.
 
 WHAT MAKES IT ENTERTAINING (the most important part)
 - A hero with ONE clear want and ONE funny flaw, shown in the first three lines.
@@ -43,7 +45,7 @@ HOW THE STORY GOES
 7. Give the story a "genre": comic (quick, bright, funny) | fairytale (warm, wonder) | drama (tense, tender) | fiction (steady, wry).
 
 HOW IT IS WRITTEN
-- {lo} to {hi} scenes. ONE short sentence per scene, 3 to {mx} words. About {wlo} to {whi} words in all (it is spoken slowly: about 100 to 125 seconds).
+- {lo} to {hi} scenes. ONE short sentence per scene, 3 to {mx} words. About {wlo} to {whi} words in all (it is spoken fast and loud: about 100 to 125 seconds).
 - Plain words, concrete nouns. No dashes, no semicolons, no "suddenly", no "little did", no "in that moment". Gentle, never violent or gory (no blood, weapons, killing).
 - Each scene is a PICTURE of its sentence. Show the idea with a figure, a symbol or one big word.
 

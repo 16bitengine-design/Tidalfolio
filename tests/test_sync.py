@@ -287,7 +287,7 @@ def test_parable_rules_and_compile():
         for sc in s["scenes"]]}
     assert P.problems(spec) == []
     out = P.compile_parable(spec, 99)
-    assert out["look"] == "noir" and out["voice"]["profile"] == "sweet" and out["slug"].startswith("099-") and out["palette"] == "teal"
+    assert out["look"] == "noir" and out["voice"]["profile"] == "preacher" and out["slug"].startswith("099-") and out["palette"] == "teal"
     spec["scenes"][3]["card"] = {"kind": "counter", "big": "DAY 9"}
     spec["needs_time"] = False
     assert any("counter" in b for b in P.problems(spec))
