@@ -215,7 +215,7 @@ def _used_titles():
     return [t for t in out if t][-60:]
 
 
-def punch_up(G, spec, log=print):
+def punch_up(G, spec, log=print, number=None):
     """one tough-editor pass: score it for laughs, surprise and heart, and rewrite it if any score is weak (kept only if it still passes every rule)"""
     msgs = [{"role": "system", "content": system_prompt()},
             {"role": "user", "content": "You are a tough comedy editor. Here is a story:\n" + json.dumps(spec) +
@@ -226,11 +226,26 @@ def punch_up(G, spec, log=print):
         out = json.loads(G._json_only(raw)) if hasattr(G, "_json_only") else json.loads(raw)
         new = out.get("story") or {}
         log(f"Editor scores: {out.get('scores')}")
-        if new and not problems(new):
+        if new and not problems(new) and (number is None or not topic_problems(new, number)):
             return new
     except Exception as e:
         log(f"(the editing pass was skipped: {e})")
     return spec
+
+
+def topic_problems(spec, number):
+    """25-video topic cycle (see storywriter.topic_for): the story must sit in its slot's setting, and outside slot 1 must not be built around food."""
+    slot, name, desc, kws = W.topic_for(number)
+    words = re.findall(r"[a-z']+", (str(spec.get("title", "")) + " " + " ".join(str(s.get("narration", "")) for s in spec.get("scenes") or [])).lower())
+
+    def hits(vocab):
+        return sum(1 for w in words if any(w == v or w == v + "s" or w == v + "es" for v in vocab if " " not in v))
+    bad = []
+    if slot != 1 and hits(W.FOOD_WORDS) >= 4:
+        bad.append(f"this is topic slot {slot} ({name}), NOT a food story: take out the cooking, soup, bread, cake, bakery or kitchen centre. Food may be a passing prop only.")
+    if hits(kws) < 3:
+        bad.append(f"the story must clearly be set in its topic slot {slot} - {name}: {desc}. Use that setting, and make its central object part of the plot.")
+    return bad
 
 
 def write(idea=None, log=print, tries=4):
@@ -238,9 +253,16 @@ def write(idea=None, log=print, tries=4):
     import random
     import generate_script as G
     number = G.next_number()
-    concept = idea or random.choice(PREMISES)
+    slot, slot_name, slot_desc, _kws = W.topic_for(number)
+    if idea:
+        concept = idea                        # a human idea from the command line wins over the cycle
+        log(f"Video {number} is topic slot {slot} ({slot_name}), but an idea was given, so the idea is used.")
+    else:
+        concept = f"{slot_desc} (topic slot {slot} of 25: {slot_name}); invent your own hero, setting detail and twist inside this topic"
+        log(f"Video {number} uses topic slot {slot}: {slot_name}.")
     brief = (f"Write one enjoyable story about: {concept}. Make it fresh and concrete, with your own twist. "
-             f"Titles already used, do not repeat their idea: {'; '.join(_used_titles()) or 'none yet'}.")
+             + ("" if idea or slot == 1 else "It must NOT be about food, cooking, soup, bread, a bakery or a kitchen. ")
+             + f"Titles already used, do not repeat their idea: {'; '.join(_used_titles()) or 'none yet'}.")
     msgs = [{"role": "system", "content": system_prompt()}, {"role": "user", "content": brief}]
     last_bad = []
     for t in range(1, tries + 1):
@@ -252,8 +274,10 @@ def write(idea=None, log=print, tries=4):
             msgs += [{"role": "assistant", "content": str(raw)[:2000]}, {"role": "user", "content": f"That was not valid JSON ({e}). Reply with the JSON object only."}]
             continue
         last_bad = problems(spec)
+        if not last_bad and not idea:
+            last_bad = topic_problems(spec, number)
         if not last_bad:
-            spec = punch_up(G, spec, log)
+            spec = punch_up(G, spec, log, None if idea else number)
             name = save(compile_parable(spec, number))
             log(f"Queued {name}")
             return [name]
