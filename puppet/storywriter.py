@@ -36,7 +36,66 @@ WORDS_LO, WORDS_HI = 170, 215      # narration words per part that land on 50 to
 WORDS_MIN, WORDS_MAX = 140, 260    # outside this a part is sent back at once, before the slow real-voice measurement
 SEC_PER_WORD, SCENE_OVERHEAD, END_CARD = 0.55, 0.3, 3.5     # measured on the real narrator; used only when the voice model is absent
 
-SERIES = {"Funny People": "ordinary people in extraordinary little crises: a baker, a boss, a mechanic, a grandmother, a teacher ... pride, rivalry, secrets, misunderstandings"}
+SERIES = {"Funny People": "ordinary people in extraordinary little crises: pride, rivalry, secrets, misunderstandings. The setting and the central object of each story are fixed by its TOPIC SLOT (see topic_for), never chosen freely"}
+# ---- 25-video topic cycle: video N always uses slot ((N - 1) % 25) + 1, so video 26 repeats video 1's category, 27 repeats 2's, and so on.
+FOOD_WORDS = ("soup", "bread", "bake", "baker", "bakery", "cake", "cook", "cooking", "chef", "kitchen", "recipe", "stew", "pie", "restaurant",
+              "meal", "feast", "dish", "dishes", "pastry", "dough", "broth", "diner", "cafe", "waiter", "oven")
+TOPIC_SLOTS = [
+    ("Food, cooking and shop counters", "a story about food, cooking or a counter where food is sold", FOOD_WORDS + ("shop", "counter", "market stall", "grocer", "bean", "rice")),
+    ("Sea and harbor", "a story set at the sea or in a harbor", ("sea", "harbor", "harbour", "ocean", "dock", "wave", "fisher", "sailor", "ship", "tide", "anchor")),
+    ("Trains and stations", "a story set around trains and a station", ("train", "station", "platform", "railway", "rail", "conductor", "ticket", "track")),
+    ("School and classroom", "a story set at a school or in a classroom", ("school", "class", "classroom", "teacher", "student", "pupil", "homework", "exam", "playground")),
+    ("Library and books", "a story set in a library or about books", ("library", "librarian", "book", "shelf", "page", "reader", "story")),
+    ("Farm and harvest", "a story set on a farm or at harvest time", ("farm", "farmer", "harvest", "field", "crop", "barn", "tractor", "orchard", "seed")),
+    ("Weather and sky", "a story where weather or the sky is central", ("weather", "rain", "storm", "snow", "wind", "cloud", "thunder", "sky", "fog", "forecast")),
+    ("Clocks and time", "a story where a clock or time is central", ("clock", "time", "watch", "hour", "minute", "late", "deadline", "tower")),
+    ("Music and instruments", "a story about music or an instrument", ("music", "song", "violin", "piano", "guitar", "drum", "band", "choir", "instrument", "tune")),
+    ("Theater and performers", "a story set in a theater, circus or on a stage", ("theater", "theatre", "stage", "actor", "audience", "play", "curtain", "circus", "performer", "magician")),
+    ("Bridges and roads", "a story about a bridge or a road", ("bridge", "road", "toll", "highway", "crossing", "path", "street", "traffic")),
+    ("Mountains and climbing", "a story set on a mountain or about climbing", ("mountain", "climb", "peak", "summit", "cliff", "hill", "rope", "trail", "cave")),
+    ("Gardens and trees", "a story about a garden or a tree", ("garden", "gardener", "tree", "flower", "hedge", "roots", "leaf", "leaves", "blossom", "park")),
+    ("Repair workshop (not food)", "a story set in a repair workshop or about fixing something", ("repair", "workshop", "fix", "mechanic", "tool", "wrench", "broken", "tailor", "cobbler", "watchmaker", "mend")),
+    ("Hospital and helpers", "a story set in a hospital, clinic or ambulance", ("hospital", "clinic", "nurse", "doctor", "ambulance", "patient", "ward", "medicine")),
+    ("Sports and games", "a story about a sport, a race or a game", ("race", "match", "game", "team", "referee", "coach", "goal", "ball", "tournament", "chess", "runner", "score")),
+    ("Letters and messages", "a story about letters, messages or the post", ("letter", "mail", "post", "message", "stamp", "envelope", "telegram", "postman", "carrier", "parcel")),
+    ("Lighthouse and night watch", "a story about a lighthouse, lamp or night watch", ("lighthouse", "lamp", "lantern", "watchman", "guard", "night", "beacon", "keeper", "flashlight")),
+    ("Market trader (not food goods)", "a story about a market trader who does NOT sell food", ("market", "trader", "merchant", "stall", "cloth", "fabric", "souvenir", "antique", "peddler", "vendor", "haggle")),
+    ("Buses and taxis", "a story set on a bus or in a taxi", ("bus", "taxi", "driver", "passenger", "fare", "cab", "route", "stop")),
+    ("Museum and old objects", "a story set in a museum or about old objects", ("museum", "exhibit", "statue", "painting", "antique", "guide", "curator", "gallery", "relic")),
+    ("River and boats", "a story set on a river or a lake with boats", ("river", "boat", "ferry", "canoe", "lake", "oar", "bank", "raft", "current", "rowing")),
+    ("Festival and parade", "a story set at a festival, fair or parade", ("festival", "parade", "fair", "carnival", "lantern", "fireworks", "float", "crowd", "celebration")),
+    ("Neighbors and homes", "a story about neighbors, a building or a street of homes", ("neighbor", "neighbour", "apartment", "building", "fence", "landlord", "doorbell", "block", "roof", "stairs")),
+    ("Forest, desert and journeys", "a story about a journey through a forest, desert or wild place", ("forest", "desert", "journey", "trail", "woods", "camp", "traveler", "traveller", "compass", "oasis", "map")),
+]
+assert len(TOPIC_SLOTS) == 25
+
+
+def topic_for(number):
+    """(slot 1-25, name, description, keywords) for a video number. Video 26 gets slot 1 again, 27 slot 2, and so on."""
+    slot = (int(number) - 1) % 25 + 1
+    name, desc, kws = TOPIC_SLOTS[slot - 1]
+    return slot, name, desc, kws
+
+
+def _topic_problems(b, number):
+    """Reject a story plan that is outside the topic of its slot (and, outside slot 1, one that is built around food)."""
+    slot, name, desc, kws = topic_for(number)
+    cast = b.get("cast") if isinstance(b.get("cast"), dict) else {}
+    text = " ".join([str(b.get("title", "")), str(b.get("planted_detail", "")), str(b.get("twist", ""))]
+                    + [str(x) for x in (b.get("outline") or [])]
+                    + [str((c or {}).get("role", k)) if isinstance(c, dict) else str(k) for k, c in cast.items()]).lower()
+    words = re.findall(r"[a-z']+", text)
+
+    def hits(vocab):
+        return sum(1 for w in words if any(w == v or w == v + "s" or w == v + "es" for v in vocab if " " not in v))
+    bad = []
+    if slot != 1 and hits(FOOD_WORDS) >= 2:
+        bad.append(f"this is topic slot {slot} ({name}), NOT a food story: remove the cooking, soup, bread, bakery or kitchen centre. Food may be at most a passing prop.")
+    if hits(kws) < 2:
+        bad.append(f"the story must clearly be set in its topic slot {slot} - {name}: {desc}. Use that setting and make its central object part of the plot (title, outline, twist).")
+    return bad
+
+
 LOCKED_GENDER = {"mother": "female", "girl": "female", "grandmother": "female", "father": "male", "boy": "male", "grandfather": "male"}
 PERSONA = {"baker": "proud and territorial", "chef": "dramatic and easily offended", "waiter": "polite on top, boiling underneath", "doctor": "calm to the point of being unsettling",
            "nurse": "kind but nobody's fool", "teacher": "patient until she is not", "student": "anxious and over-eager", "mechanic": "gruff but soft-hearted",
@@ -814,21 +873,26 @@ def _save_story(sb, scripts, series, number, n_parts):
 
 def _write_story(G, idea, series, parts, log):
     number = G.next_number()
+    slot, slot_name, slot_desc, _slot_kws = topic_for(number)
+    topic_rule = (f"TOPIC SLOT {slot} of 25 (video number {number}): {slot_name}. The story MUST be {slot_desc}, and its setting and central object must come from this topic. "
+                  + ("" if slot == 1 else "It must NOT be about food, cooking, soup, bread, a bakery or a kitchen. "))
     titles, counts = G.existing()
     lead, lead_gender, last_roles = choose_lead()
     if idea:                                  # a story idea from ideas.txt decides its own people
         lead = None
     series = series if series in SERIES else "Funny People"
+    log(f"Video {number} uses topic slot {slot}: {slot_name}.")
     log(f"Lead for this story: a {lead_gender} character invented by the writer (the last stories led by: {', '.join(last_roles) or 'nobody yet'}).")
     n_parts = parts or choose_parts(log)
     cause = random.choice(["forgot", "believed", "no_options"])
     lessons, words = G.used_lessons(), G.used_words()
     system = system_prompt(18, 24, n_parts)
     if not idea:                                                              # ---- 0. pitch several premises, keep only the strongest
-        hint = (f"Series: {series} ({SERIES[series]}). " + (f"The protagonist is a {lead_gender} character, a fresh kind of person (not: {', '.join(last_roles)}). " if not idea else "")
+        hint = (f"Series: {series} ({SERIES[series]}). " + topic_rule + (f"The protagonist is a {lead_gender} character, a fresh kind of person (not: {', '.join(last_roles)}). " if not idea else "")
                 + (f"Titles already used (be different): {'; '.join(titles[-15:])}. " if titles else ""))
         idea = pick_premise(G, n_parts, hint, log)
     brief = (f"Write the next story for the series \"{series}\" ({SERIES[series]}), " + ("told as ONE single video (one part, complete in itself). " if n_parts == 1 else f"told in exactly {n_parts} parts. ")
+             + topic_rule
              + (f"Story idea to use: {idea}. " if idea else "Invent a fresh, specific premise. ")
              + (f"THE PROTAGONIST (the first entry of 'cast') MUST BE A {lead_gender.upper()} {lead.upper()} (\"role\": \"{lead}\", \"gender\": \"{lead_gender}\"; {PERSONA.get(lead, 'a distinct character')}). " if lead else "")
              + (f"THE PROTAGONIST (the first entry of 'cast') is a {lead_gender.upper()} character YOU INVENT for this story: a fresh profession, hobby or kind of person that suits the premise, designed with a full \"design\" (see the stage rules). The last stories were led by: {', '.join(last_roles)}: do NOT use those again, and give the rest of the cast different roles too, so this story does not feel like a repeat. " if not idea else "")
@@ -848,6 +912,8 @@ def _write_story(G, idea, series, parts, log):
             last_bad = ["the reply was not valid JSON"]
         else:
             last_bad = _bible_problems(cand, n_parts, words, lead)
+            if not last_bad and isinstance(cand, dict):
+                last_bad = _topic_problems(cand, number)
             if not last_bad:
                 bible = cand
                 break
