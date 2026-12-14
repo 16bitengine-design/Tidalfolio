@@ -69,7 +69,7 @@
    "cam": "hold"
   },
   {
-   "narration": "Her passengers waited on the far bank.",
+   "narration": "Her passengers waited on the far bank, tapping their feet and sighing.",
    "set": "alley",
    "cast": [
     {
@@ -159,7 +159,7 @@
    "cam": "hold"
   },
   {
-   "narration": "Today she would cross in one straight line!",
+   "narration": "Today she would cross in one perfectly straight line, no wobble, no wandering!",
    "set": "void",
    "cast": [
     {
@@ -170,7 +170,7 @@
    ],
    "card": null,
    "key": [
-    "straight"
+    "perfectly"
    ],
    "cam": "left"
   },
@@ -261,7 +261,7 @@
    "cam": "hold"
   },
   {
-   "narration": "The dog paddled in circles. So did she!",
+   "narration": "The dog paddled in circles, and so did she, round and round!",
    "set": "void",
    "cast": [
     {
@@ -286,7 +286,7 @@
    "cam": "left"
   },
   {
-   "narration": "Think, she told herself. Think! Think!",
+   "narration": "Think, she told herself. Think, think, think, and do not cry!",
    "set": "office",
    "cast": [
     {
@@ -318,7 +318,7 @@
    "cam": "right"
   },
   {
-   "narration": "Then a fish bumped her boat.",
+   "narration": "Then a small silver fish bumped her boat from below.",
    "set": "void",
    "cast": [
     {
@@ -339,7 +339,7 @@
    ],
    "card": null,
    "key": [
-    "bumped"
+    "silver"
    ],
    "cam": "push"
   },
@@ -395,7 +395,7 @@
    "cam": "left"
   },
   {
-   "narration": "She landed on the far bank, hands in the air!",
+   "narration": "She landed on the far bank, hands in the air, laughing like a champion!",
    "set": "alley",
    "cast": [
     {
@@ -410,7 +410,7 @@
    ],
    "card": null,
    "key": [
-    "landed"
+    "laughing"
    ],
    "cam": "pull"
   },
@@ -434,6 +434,21 @@
    "cam": "right"
   },
   {
+   "narration": "Not a hat, not a basket, not a waving hand.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "hill",
+     "x": 0.5
+    }
+   ],
+   "card": null,
+   "key": [
+    "basket"
+   ],
+   "cam": "push"
+  },
+  {
    "narration": "She looked left. She looked right. Not a soul!",
    "set": "alley",
    "cast": [
@@ -447,7 +462,7 @@
    "key": [
     "looked"
    ],
-   "cam": "push"
+   "cam": "hold"
   },
   {
    "narration": "Where is everyone? she cried.",
@@ -469,7 +484,7 @@
    "key": [
     "everyone"
    ],
-   "cam": "hold"
+   "cam": "left"
   },
   {
    "narration": "They were standing far downstream, waving!",
@@ -490,7 +505,7 @@
    "key": [
     "downstream"
    ],
-   "cam": "left"
+   "cam": "pull"
   },
   {
    "narration": "At the crooked spot where she always landed!",
@@ -511,7 +526,7 @@
    "key": [
     "crooked"
    ],
-   "cam": "pull"
+   "cam": "right"
   },
   {
    "narration": "We learned your mistakes by heart, they said.",
@@ -532,7 +547,7 @@
    "key": [
     "mistakes"
    ],
-   "cam": "right"
+   "cam": "push"
   },
   {
    "narration": "Sideways again! the crowd roared, delighted.",
@@ -549,7 +564,7 @@
    "key": [
     "delighted"
    ],
-   "cam": "push"
+   "cam": "hold"
   },
   {
    "narration": "The ferrywoman stared. Then she laughed until she wept.",
@@ -565,7 +580,7 @@
    "key": [
     "ferrywoman"
    ],
-   "cam": "hold"
+   "cam": "left"
   },
   {
    "narration": "From that day she steered sideways on purpose!",
@@ -586,7 +601,7 @@
    "key": [
     "sideways"
    ],
-   "cam": "left"
+   "cam": "pull"
   },
   {
    "narration": "Perfect! the crowd cheered. Right on the spot!",
@@ -608,7 +623,7 @@
    "key": [
     "perfect"
    ],
-   "cam": "pull"
+   "cam": "right"
   },
   {
    "narration": "Not one trip was ever late again.",
@@ -623,7 +638,7 @@
    "key": [
     "again"
    ],
-   "cam": "right"
+   "cam": "push"
   },
   {
    "narration": "Teach me, said the kid. How do you steer so wrong?",
@@ -644,7 +659,7 @@
    "key": [
     "teach"
    ],
-   "cam": "push"
+   "cam": "hold"
   },
   {
    "narration": "It is a gift, said the ferrywoman. Practise your mistakes!",
@@ -665,7 +680,7 @@
    "key": [
     "ferrywoman"
    ],
-   "cam": "hold"
+   "cam": "left"
   },
   {
    "narration": "And the river? It never pushed her again.",
@@ -681,7 +696,7 @@
    "key": [
     "pushed"
    ],
-   "cam": "left"
+   "cam": "pull"
   },
   {
    "narration": "She stood tall, and the boat leaned sideways.",
@@ -702,7 +717,7 @@
    "key": [
     "sideways"
    ],
-   "cam": "pull"
+   "cam": "right"
   },
   {
    "narration": "The whole crowd shouted it, loud and proud!",
@@ -719,7 +734,7 @@
    "key": [
     "shouted"
    ],
-   "cam": "right"
+   "cam": "push"
   },
   {
    "narration": "Even the fish came to watch, and cheered in bubbles!",
@@ -742,7 +757,7 @@
    "key": [
     "cheered"
    ],
-   "cam": "push"
+   "cam": "hold"
   },
   {
    "narration": "That, said the crowd, is a true ferrywoman!",
@@ -759,7 +774,7 @@
    "key": [
     "ferrywoman"
    ],
-   "cam": "hold"
+   "cam": "left"
   },
   {
    "narration": "Sideways! And home before dark!",
@@ -783,7 +798,7 @@
    "key": [
     "sideways"
    ],
-   "cam": "left"
+   "cam": "pull"
   }
  ],
  "needs_time": false

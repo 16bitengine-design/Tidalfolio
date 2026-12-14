@@ -87,7 +87,7 @@
    "tone": "tense"
   },
   {
-   "narration": "Every night he lit his lantern and sighed.",
+   "narration": "Every night he lit his lantern and sighed, and boats sailed home.",
    "noir": {
     "set": "tower",
     "cast": [
@@ -136,7 +136,7 @@
    "tone": "tense"
   },
   {
-   "narration": "Out on the ocean, a fleet of fishers was lost.",
+   "narration": "Out on the ocean, a whole fleet of fishers was lost in the dark.",
    "noir": {
     "set": "void",
     "cast": [
@@ -196,7 +196,7 @@
    "tone": "tense"
   },
   {
-   "narration": "Light it! the dock crowd cried.",
+   "narration": "Light it, light it! the dock crowd cried, pointing at the cliff.",
    "noir": {
     "set": "alley",
     "cast": [
@@ -208,7 +208,7 @@
      }
     ],
     "key": [
-     "light"
+     "pointing"
     ],
     "cam": "pull"
    },
@@ -237,7 +237,7 @@
    "tone": "tense"
   },
   {
-   "narration": "Whoosh! The wind blew it out again.",
+   "narration": "Whoosh! The wind blew it out again, laughing in his face.",
    "noir": {
     "set": "tower",
     "cast": [
@@ -252,7 +252,7 @@
      }
     ],
     "key": [
-     "whoosh"
+     "laughing"
     ],
     "cam": "push",
     "card": {
@@ -287,7 +287,7 @@
    "tone": "tense"
   },
   {
-   "narration": "The glass was too small. Too dim to see!",
+   "narration": "The glass was too small, too dim, too weak for the open sea!",
    "noir": {
     "set": "tower",
     "cast": [
@@ -429,7 +429,7 @@
    "tone": "tense"
   },
   {
-   "narration": "The keeper stepped into the boat, shaking.",
+   "narration": "The keeper stepped into the boat, knees knocking, teeth chattering.",
    "noir": {
     "set": "void",
     "cast": [
@@ -445,7 +445,7 @@
      }
     ],
     "key": [
-     "stepped"
+     "chattering"
     ],
     "cam": "right"
    },
@@ -629,7 +629,7 @@
    "tone": "tense"
   },
   {
-   "narration": "Dozens of ships slid into the harbor.",
+   "narration": "Dozens of ships slid into the harbor, one after another, like sleepy ducks.",
    "noir": {
     "set": "alley",
     "cast": [
@@ -648,7 +648,7 @@
      }
     ],
     "key": [
-     "dozens"
+     "another"
     ],
     "cam": "pull"
    },
@@ -721,7 +721,7 @@
    "tone": "tense"
   },
   {
-   "narration": "They carried him home on their shoulders.",
+   "narration": "They carried him home on their shoulders, singing all the way up the cliff.",
    "noir": {
     "set": "tower",
     "cast": [

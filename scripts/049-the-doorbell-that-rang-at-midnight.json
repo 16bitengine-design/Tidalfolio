@@ -20,7 +20,7 @@
  "palette": "teal",
  "scenes": [
   {
-   "narration": "Listen! Every midnight, a doorbell rang.",
+   "narration": "Listen! Every single midnight, a doorbell rang, though nobody stood outside.",
    "noir": {
     "set": "alley",
     "cast": [
@@ -60,7 +60,7 @@
    "tone": "tense"
   },
   {
-   "narration": "A woman in apartment seven sat up in bed.",
+   "narration": "A woman in apartment seven sat bolt upright in bed, wide awake.",
    "noir": {
     "set": "office",
     "cast": [
@@ -180,7 +180,7 @@
    "tone": "tense"
   },
   {
-   "narration": "She told herself it was the wind.",
+   "narration": "She told herself it was only the wind, or maybe a mouse.",
    "noir": {
     "set": "alley",
     "cast": [
@@ -215,7 +215,7 @@
    "tone": "tense"
   },
   {
-   "narration": "Night one, she shrugged and went back to bed.",
+   "narration": "Night one, she shrugged and went back to bed, grumbling.",
    "noir": {
     "set": "office",
     "cast": [
@@ -230,7 +230,7 @@
      }
     ],
     "key": [
-     "shrugged"
+     "grumbling"
     ],
     "cam": "push"
    },
@@ -396,7 +396,7 @@
    "tone": "tense"
   },
   {
-   "narration": "Quick footsteps ran up the stairs!",
+   "narration": "Quick footsteps ran up the stairs, light as a cat's!",
    "noir": {
     "set": "tower",
     "cast": [
@@ -459,7 +459,7 @@
    "tone": "tense"
   },
   {
-   "narration": "There stood her old neighbor, hands shaking.",
+   "narration": "There stood her old neighbor, hands shaking, cheeks wet in the cold night air.",
    "noir": {
     "set": "alley",
     "cast": [
@@ -584,7 +584,7 @@
    "tone": "tense"
   },
   {
-   "narration": "She looked at him. Her anger melted.",
+   "narration": "She looked at him. Her anger melted like butter in a pan.",
    "noir": {
     "set": "alley",
     "cast": [
@@ -671,7 +671,7 @@
    "tone": "tense"
   },
   {
-   "narration": "Now the doorbell rings every midnight again.",
+   "narration": "Now the doorbell rings every midnight again, same as ever.",
    "noir": {
     "set": "alley",
     "cast": [
@@ -711,13 +711,14 @@
    "tone": "tense"
   },
   {
-   "narration": "Ding! Come in, neighbor! she calls.",
+   "narration": "Ding! Come in, neighbor! she calls, flinging the door wide.",
    "noir": {
     "set": "alley",
     "cast": [
      {
       "k": "door",
-      "x": 0.5
+      "x": 0.5,
+      "at": "@door"
      },
      {
       "k": "woman",

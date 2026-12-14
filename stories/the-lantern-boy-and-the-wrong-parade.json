@@ -59,7 +59,7 @@
    "cam": "hold"
   },
   {
-   "narration": "His flaw? He followed every cat he saw.",
+   "narration": "His flaw? He followed every single cat he ever saw, everywhere!",
    "set": "alley",
    "cast": [
     {
@@ -76,12 +76,12 @@
    ],
    "card": null,
    "key": [
-    "followed"
+    "everywhere"
    ],
    "cam": "left"
   },
   {
-   "narration": "The whole crowd waited behind him, ready.",
+   "narration": "The whole crowd waited behind him, drums ready, flags ready, feet ready.",
    "set": "alley",
    "cast": [
     {
@@ -187,7 +187,7 @@
    "cam": "left"
   },
   {
-   "narration": "First wrong turn! He chased the cat into an alley.",
+   "narration": "First wrong turn! He chased the cat into a narrow, smelly alley.",
    "set": "alley",
    "cast": [
     {
@@ -208,7 +208,7 @@
    "cam": "pull"
   },
   {
-   "narration": "The whole parade followed, tripping over everything.",
+   "narration": "The whole parade followed, tripping over buckets, brooms and each other.",
    "set": "alley",
    "cast": [
     {
@@ -220,7 +220,7 @@
    ],
    "card": null,
    "key": [
-    "everything"
+    "followed"
    ],
    "cam": "right"
   },
@@ -269,7 +269,7 @@
    "cam": "hold"
   },
   {
-   "narration": "The crowd climbed behind him, rung by rung!",
+   "narration": "The crowd climbed behind him, rung by rung, grumbling the whole way!",
    "set": "alley",
    "cast": [
     {
@@ -286,7 +286,7 @@
    ],
    "card": null,
    "key": [
-    "climbed"
+    "grumbling"
    ],
    "cam": "left"
   },
@@ -397,7 +397,7 @@
    "cam": "left"
   },
   {
-   "narration": "They crossed a field, then a muddy lane.",
+   "narration": "They crossed a wide field, then a long muddy lane, splashing mud everywhere.",
    "set": "alley",
    "cast": [
     {
@@ -407,7 +407,7 @@
    ],
    "card": null,
    "key": [
-    "crossed"
+    "everywhere"
    ],
    "cam": "pull"
   },
@@ -432,7 +432,7 @@
    "cam": "right"
   },
   {
-   "narration": "One window glowed in the dark.",
+   "narration": "One lonely window glowed in the dark, small and warm.",
    "set": "alley",
    "cast": [
     {
@@ -442,7 +442,7 @@
    ],
    "card": null,
    "key": [
-    "window"
+    "lonely"
    ],
    "cam": "push"
   },
@@ -583,7 +583,7 @@
    "cam": "left"
   },
   {
-   "narration": "Then the drums began, right in her garden!",
+   "narration": "Then the drums began, right in her garden, loud enough to wake the sky!",
    "set": "tower",
    "cast": [
     {
@@ -645,6 +645,29 @@
    "cam": "push"
   },
   {
+   "narration": "Gold and green and red, all for one old woman.",
+   "set": "void",
+   "cast": [
+    {
+     "k": "star",
+     "x": 0.3
+    },
+    {
+     "k": "star",
+     "x": 0.7
+    },
+    {
+     "k": "roof",
+     "x": 0.5
+    }
+   ],
+   "card": null,
+   "key": [
+    "green"
+   ],
+   "cam": "hold"
+  },
+  {
    "narration": "The old woman opened her door and wept.",
    "set": "alley",
    "cast": [
@@ -662,7 +685,7 @@
    "key": [
     "opened"
    ],
-   "cam": "hold"
+   "cam": "left"
   },
   {
    "narration": "Best festival ever, she said, and waved.",
@@ -678,7 +701,7 @@
    "key": [
     "festival"
    ],
-   "cam": "left"
+   "cam": "pull"
   },
   {
    "narration": "The mayor took off his hat and bowed.",
@@ -695,7 +718,7 @@
    "key": [
     "mayor"
    ],
-   "cam": "pull"
+   "cam": "right"
   },
   {
    "narration": "The boy still follows every cat he sees.",
@@ -717,7 +740,7 @@
    "key": [
     "follows"
    ],
-   "cam": "right"
+   "cam": "push"
   },
   {
    "narration": "And every cat leads him to a lonely window.",
@@ -737,7 +760,7 @@
    "key": [
     "lonely"
    ],
-   "cam": "push"
+   "cam": "hold"
   },
   {
    "narration": "Then the whole crowd follows, shouting, march!",
@@ -754,7 +777,7 @@
    "key": [
     "shouting"
    ],
-   "cam": "hold"
+   "cam": "left"
   }
  ],
  "needs_time": false

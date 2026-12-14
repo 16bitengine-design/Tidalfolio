@@ -61,7 +61,7 @@
    "tone": "tense"
   },
   {
-   "narration": "His flaw? He followed every cat he saw.",
+   "narration": "His flaw? He followed every single cat he ever saw, everywhere!",
    "noir": {
     "set": "alley",
     "cast": [
@@ -78,14 +78,14 @@
      }
     ],
     "key": [
-     "followed"
+     "everywhere"
     ],
     "cam": "left"
    },
    "tone": "tense"
   },
   {
-   "narration": "The whole crowd waited behind him, ready.",
+   "narration": "The whole crowd waited behind him, drums ready, flags ready, feet ready.",
    "noir": {
     "set": "alley",
     "cast": [
@@ -202,7 +202,7 @@
    "tone": "tense"
   },
   {
-   "narration": "First wrong turn! He chased the cat into an alley.",
+   "narration": "First wrong turn! He chased the cat into a narrow, smelly alley.",
    "noir": {
     "set": "alley",
     "cast": [
@@ -225,7 +225,7 @@
    "tone": "tense"
   },
   {
-   "narration": "The whole parade followed, tripping over everything.",
+   "narration": "The whole parade followed, tripping over buckets, brooms and each other.",
    "noir": {
     "set": "alley",
     "cast": [
@@ -237,7 +237,7 @@
      }
     ],
     "key": [
-     "everything"
+     "followed"
     ],
     "cam": "right"
    },
@@ -292,7 +292,7 @@
    "tone": "tense"
   },
   {
-   "narration": "The crowd climbed behind him, rung by rung!",
+   "narration": "The crowd climbed behind him, rung by rung, grumbling the whole way!",
    "noir": {
     "set": "alley",
     "cast": [
@@ -309,7 +309,7 @@
      }
     ],
     "key": [
-     "climbed"
+     "grumbling"
     ],
     "cam": "left"
    },
@@ -433,7 +433,7 @@
    "tone": "tense"
   },
   {
-   "narration": "They crossed a field, then a muddy lane.",
+   "narration": "They crossed a wide field, then a long muddy lane, splashing mud everywhere.",
    "noir": {
     "set": "alley",
     "cast": [
@@ -443,7 +443,7 @@
      }
     ],
     "key": [
-     "crossed"
+     "everywhere"
     ],
     "cam": "pull"
    },
@@ -472,7 +472,7 @@
    "tone": "tense"
   },
   {
-   "narration": "One window glowed in the dark.",
+   "narration": "One lonely window glowed in the dark, small and warm.",
    "noir": {
     "set": "alley",
     "cast": [
@@ -482,7 +482,7 @@
      }
     ],
     "key": [
-     "window"
+     "lonely"
     ],
     "cam": "push"
    },
@@ -639,7 +639,7 @@
    "tone": "tense"
   },
   {
-   "narration": "Then the drums began, right in her garden!",
+   "narration": "Then the drums began, right in her garden, loud enough to wake the sky!",
    "noir": {
     "set": "tower",
     "cast": [
@@ -708,6 +708,31 @@
    "tone": "tense"
   },
   {
+   "narration": "Gold and green and red, all for one old woman.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "star",
+      "x": 0.3
+     },
+     {
+      "k": "star",
+      "x": 0.7
+     },
+     {
+      "k": "roof",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "green"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
    "narration": "The old woman opened her door and wept.",
    "noir": {
     "set": "alley",
@@ -725,7 +750,7 @@
     "key": [
      "opened"
     ],
-    "cam": "hold"
+    "cam": "left"
    },
    "tone": "tense"
   },
@@ -743,7 +768,7 @@
     "key": [
      "festival"
     ],
-    "cam": "left"
+    "cam": "pull"
    },
    "tone": "tense"
   },
@@ -762,7 +787,7 @@
     "key": [
      "mayor"
     ],
-    "cam": "pull"
+    "cam": "right"
    },
    "tone": "tense"
   },
@@ -786,7 +811,7 @@
     "key": [
      "follows"
     ],
-    "cam": "right"
+    "cam": "push"
    },
    "tone": "tense"
   },
@@ -808,7 +833,7 @@
     "key": [
      "lonely"
     ],
-    "cam": "push"
+    "cam": "hold"
    },
    "tone": "tense"
   },
@@ -827,7 +852,7 @@
     "key": [
      "shouting"
     ],
-    "cam": "hold"
+    "cam": "left"
    },
    "tone": "tense"
   }

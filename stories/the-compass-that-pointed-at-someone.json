@@ -57,7 +57,7 @@
    "cam": "hold"
   },
   {
-   "narration": "He hated it! He wanted a wild journey.",
+   "narration": "He hated it! He wanted a wild journey, full of danger and gold.",
    "set": "void",
    "cast": [
     {
@@ -73,7 +73,7 @@
    "cam": "left"
   },
   {
-   "narration": "So he marched into the desert.",
+   "narration": "So he marched into the desert, chin high, boots crunching on the sand.",
    "set": "void",
    "cast": [
     {
@@ -88,12 +88,12 @@
    ],
    "card": null,
    "key": [
-    "marched"
+    "crunching"
    ],
    "cam": "pull"
   },
   {
-   "narration": "The needle trembled and swung back.",
+   "narration": "The needle trembled, quivered, and swung stubbornly back.",
    "set": "void",
    "cast": [
     {
@@ -104,7 +104,7 @@
    ],
    "card": null,
    "key": [
-    "trembled"
+    "stubbornly"
    ],
    "cam": "right"
   },
@@ -145,7 +145,7 @@
    "cam": "hold"
   },
   {
-   "narration": "Trick two! He dug a hole under a tree.",
+   "narration": "Trick two! He dug a deep hole under a lonely tree.",
    "set": "pit",
    "cast": [
     {
@@ -161,7 +161,7 @@
    ],
    "card": null,
    "key": [
-    "trick"
+    "lonely"
    ],
    "cam": "left"
   },
@@ -182,7 +182,7 @@
    "cam": "pull"
   },
   {
-   "narration": "By morning, the compass was sitting on top!",
+   "narration": "By morning, the compass was sitting on top of the sand, gleaming!",
    "set": "void",
    "cast": [
     {
@@ -196,7 +196,7 @@
    ],
    "card": null,
    "key": [
-    "morning"
+    "gleaming"
    ],
    "cam": "right"
   },
@@ -318,7 +318,7 @@
    "cam": "push"
   },
   {
-   "narration": "Down into a forest, dark and cold.",
+   "narration": "Down into a forest, so dark and cold his breath turned white.",
    "set": "void",
    "cast": [
     {
@@ -378,7 +378,7 @@
    "cam": "pull"
   },
   {
-   "narration": "The kid had been lost for three days.",
+   "narration": "The kid had been lost for three whole days, hungry and cold.",
    "set": "void",
    "cast": [
     {
@@ -389,7 +389,7 @@
    ],
    "card": null,
    "key": [
-    "been"
+    "hungry"
    ],
    "cam": "right"
   },
@@ -545,7 +545,7 @@
    "cam": "left"
   },
   {
-   "narration": "They walked all night, under a thousand stars.",
+   "narration": "They walked all night, under a thousand stars, one slow step at a time.",
    "set": "void",
    "cast": [
     {
@@ -570,7 +570,7 @@
    "cam": "pull"
   },
   {
-   "narration": "At dawn, a woman waited on a hill, calling.",
+   "narration": "At dawn, a woman waited on a hill, calling a name over and over.",
    "set": "void",
    "cast": [
     {

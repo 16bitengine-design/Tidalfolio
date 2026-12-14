@@ -21,7 +21,7 @@
  "pinned_comment": "Who in your building would ring and run away?",
  "scenes": [
   {
-   "narration": "Listen! Every midnight, a doorbell rang.",
+   "narration": "Listen! Every single midnight, a doorbell rang, though nobody stood outside.",
    "set": "alley",
    "cast": [
     {
@@ -56,7 +56,7 @@
    "cam": "hold"
   },
   {
-   "narration": "A woman in apartment seven sat up in bed.",
+   "narration": "A woman in apartment seven sat bolt upright in bed, wide awake.",
    "set": "office",
    "cast": [
     {
@@ -164,7 +164,7 @@
    "cam": "left"
   },
   {
-   "narration": "She told herself it was the wind.",
+   "narration": "She told herself it was only the wind, or maybe a mouse.",
    "set": "alley",
    "cast": [
     {
@@ -195,7 +195,7 @@
    "cam": "right"
   },
   {
-   "narration": "Night one, she shrugged and went back to bed.",
+   "narration": "Night one, she shrugged and went back to bed, grumbling.",
    "set": "office",
    "cast": [
     {
@@ -210,7 +210,7 @@
    ],
    "card": null,
    "key": [
-    "shrugged"
+    "grumbling"
    ],
    "cam": "push"
   },
@@ -358,7 +358,7 @@
    "cam": "left"
   },
   {
-   "narration": "Quick footsteps ran up the stairs!",
+   "narration": "Quick footsteps ran up the stairs, light as a cat's!",
    "set": "tower",
    "cast": [
     {
@@ -415,7 +415,7 @@
    "cam": "push"
   },
   {
-   "narration": "There stood her old neighbor, hands shaking.",
+   "narration": "There stood her old neighbor, hands shaking, cheeks wet in the cold night air.",
    "set": "alley",
    "cast": [
     {
@@ -528,7 +528,7 @@
    "cam": "hold"
   },
   {
-   "narration": "She looked at him. Her anger melted.",
+   "narration": "She looked at him. Her anger melted like butter in a pan.",
    "set": "alley",
    "cast": [
     {
@@ -607,7 +607,7 @@
    "cam": "push"
   },
   {
-   "narration": "Now the doorbell rings every midnight again.",
+   "narration": "Now the doorbell rings every midnight again, same as ever.",
    "set": "alley",
    "cast": [
     {
@@ -643,12 +643,13 @@
    "cam": "left"
   },
   {
-   "narration": "Ding! Come in, neighbor! she calls.",
+   "narration": "Ding! Come in, neighbor! she calls, flinging the door wide.",
    "set": "alley",
    "cast": [
     {
      "k": "door",
-     "x": 0.5
+     "x": 0.5,
+     "at": "@door"
     },
     {
      "k": "woman",

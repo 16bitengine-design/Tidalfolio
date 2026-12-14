@@ -21,7 +21,7 @@
  "pinned_comment": "How would you judge something you cannot taste?",
  "scenes": [
   {
-   "narration": "Listen! The famous cake judge lost his taste.",
+   "narration": "Listen! The most famous cake judge in the land lost his sense of taste.",
    "set": "office",
    "cast": [
     {
@@ -88,7 +88,7 @@
    "cam": "left"
   },
   {
-   "narration": "The contest began at noon. Three cakes on a table.",
+   "narration": "The contest began at noon, and three grand cakes stood on a long table.",
    "set": "office",
    "cast": [
     {
@@ -124,7 +124,7 @@
    "cam": "right"
   },
   {
-   "narration": "Her cake smelled like a sunny morning, they said.",
+   "narration": "Her cake smelled like a sunny morning, the whole line said.",
    "set": "office",
    "cast": [
     {
@@ -283,7 +283,7 @@
    "cam": "left"
   },
   {
-   "narration": "The dog ate it all, and wagged.",
+   "narration": "The dog ate it all in two gulps, and wagged.",
    "set": "office",
    "cast": [
     {
@@ -359,7 +359,7 @@
    "cam": "hold"
   },
   {
-   "narration": "The crowd roared. The judge hid behind his table.",
+   "narration": "The crowd roared with fury. The judge hid behind his table, sweating.",
    "set": "tower",
    "cast": [
     {
@@ -382,7 +382,7 @@
    ],
    "card": null,
    "key": [
-    "roared"
+    "sweating"
    ],
    "cam": "left"
   },
@@ -505,7 +505,7 @@
    "cam": "pull"
   },
   {
-   "narration": "The kid's mother had baked it, crying with joy.",
+   "narration": "The kid's mother had baked it, crying with joy into the flour.",
    "set": "office",
    "cast": [
     {
@@ -525,7 +525,7 @@
    "cam": "right"
   },
   {
-   "narration": "The judge tasted nothing. But he saw everything.",
+   "narration": "The judge tasted nothing at all. But he saw everything, every face.",
    "set": "office",
    "cast": [
     {
@@ -632,7 +632,7 @@
    "cam": "push"
   },
   {
-   "narration": "They kept him as judge, watching hard, mouth shut.",
+   "narration": "They kept him as judge, watching hard, mouth shut, and he was happy.",
    "set": "office",
    "cast": [
     {

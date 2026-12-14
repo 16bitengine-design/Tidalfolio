@@ -72,7 +72,7 @@
    "tone": "tense"
   },
   {
-   "narration": "Her passengers waited on the far bank.",
+   "narration": "Her passengers waited on the far bank, tapping their feet and sighing.",
    "noir": {
     "set": "alley",
     "cast": [
@@ -172,7 +172,7 @@
    "tone": "tense"
   },
   {
-   "narration": "Today she would cross in one straight line!",
+   "narration": "Today she would cross in one perfectly straight line, no wobble, no wandering!",
    "noir": {
     "set": "void",
     "cast": [
@@ -183,7 +183,7 @@
      }
     ],
     "key": [
-     "straight"
+     "perfectly"
     ],
     "cam": "left"
    },
@@ -285,7 +285,7 @@
    "tone": "tense"
   },
   {
-   "narration": "The dog paddled in circles. So did she!",
+   "narration": "The dog paddled in circles, and so did she, round and round!",
    "noir": {
     "set": "void",
     "cast": [
@@ -312,7 +312,7 @@
    "tone": "tense"
   },
   {
-   "narration": "Think, she told herself. Think! Think!",
+   "narration": "Think, she told herself. Think, think, think, and do not cry!",
    "noir": {
     "set": "office",
     "cast": [
@@ -348,7 +348,7 @@
    "tone": "tense"
   },
   {
-   "narration": "Then a fish bumped her boat.",
+   "narration": "Then a small silver fish bumped her boat from below.",
    "noir": {
     "set": "void",
     "cast": [
@@ -369,7 +369,7 @@
      }
     ],
     "key": [
-     "bumped"
+     "silver"
     ],
     "cam": "push"
    },
@@ -432,7 +432,7 @@
    "tone": "tense"
   },
   {
-   "narration": "She landed on the far bank, hands in the air!",
+   "narration": "She landed on the far bank, hands in the air, laughing like a champion!",
    "noir": {
     "set": "alley",
     "cast": [
@@ -447,7 +447,7 @@
      }
     ],
     "key": [
-     "landed"
+     "laughing"
     ],
     "cam": "pull"
    },
@@ -476,6 +476,23 @@
    "tone": "tense"
   },
   {
+   "narration": "Not a hat, not a basket, not a waving hand.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "hill",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "basket"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
    "narration": "She looked left. She looked right. Not a soul!",
    "noir": {
     "set": "alley",
@@ -489,7 +506,7 @@
     "key": [
      "looked"
     ],
-    "cam": "push"
+    "cam": "hold"
    },
    "tone": "tense"
   },
@@ -513,7 +530,7 @@
     "key": [
      "everyone"
     ],
-    "cam": "hold"
+    "cam": "left"
    },
    "tone": "tense"
   },
@@ -536,7 +553,7 @@
     "key": [
      "downstream"
     ],
-    "cam": "left"
+    "cam": "pull"
    },
    "tone": "tense"
   },
@@ -559,7 +576,7 @@
     "key": [
      "crooked"
     ],
-    "cam": "pull"
+    "cam": "right"
    },
    "tone": "tense"
   },
@@ -582,7 +599,7 @@
     "key": [
      "mistakes"
     ],
-    "cam": "right"
+    "cam": "push"
    },
    "tone": "tense"
   },
@@ -601,7 +618,7 @@
     "key": [
      "delighted"
     ],
-    "cam": "push"
+    "cam": "hold"
    },
    "tone": "tense"
   },
@@ -619,7 +636,7 @@
     "key": [
      "ferrywoman"
     ],
-    "cam": "hold"
+    "cam": "left"
    },
    "tone": "tense"
   },
@@ -642,7 +659,7 @@
     "key": [
      "sideways"
     ],
-    "cam": "left"
+    "cam": "pull"
    },
    "tone": "tense"
   },
@@ -666,7 +683,7 @@
     "key": [
      "perfect"
     ],
-    "cam": "pull"
+    "cam": "right"
    },
    "tone": "tense"
   },
@@ -683,7 +700,7 @@
     "key": [
      "again"
     ],
-    "cam": "right"
+    "cam": "push"
    },
    "tone": "tense"
   },
@@ -706,7 +723,7 @@
     "key": [
      "teach"
     ],
-    "cam": "push"
+    "cam": "hold"
    },
    "tone": "tense"
   },
@@ -729,7 +746,7 @@
     "key": [
      "ferrywoman"
     ],
-    "cam": "hold"
+    "cam": "left"
    },
    "tone": "tense"
   },
@@ -747,7 +764,7 @@
     "key": [
      "pushed"
     ],
-    "cam": "left"
+    "cam": "pull"
    },
    "tone": "tense"
   },
@@ -770,7 +787,7 @@
     "key": [
      "sideways"
     ],
-    "cam": "pull"
+    "cam": "right"
    },
    "tone": "tense"
   },
@@ -789,7 +806,7 @@
     "key": [
      "shouted"
     ],
-    "cam": "right"
+    "cam": "push"
    },
    "tone": "tense"
   },
@@ -814,7 +831,7 @@
     "key": [
      "cheered"
     ],
-    "cam": "push"
+    "cam": "hold"
    },
    "tone": "tense"
   },
@@ -833,7 +850,7 @@
     "key": [
      "ferrywoman"
     ],
-    "cam": "hold"
+    "cam": "left"
    },
    "tone": "tense"
   },
@@ -855,7 +872,7 @@
     "key": [
      "sideways"
     ],
-    "cam": "left",
+    "cam": "pull",
     "card": {
      "kind": "big",
      "text": "SIDEWAYS",
