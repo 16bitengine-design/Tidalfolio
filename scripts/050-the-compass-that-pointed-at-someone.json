@@ -1,0 +1,846 @@
+{
+ "engine": "puppet",
+ "look": "noir",
+ "slug": "050-the-compass-that-pointed-at-someone",
+ "title": "The Compass That Pointed at Someone",
+ "short_title": "The Compass That Pointed at Someone",
+ "series_part": {
+  "story": "The Compass That Pointed at Someone",
+  "part": 1,
+  "of": 1
+ },
+ "thumbnail_scene": 3,
+ "thumbnail_hook": "NOT NORTH",
+ "voice": {
+  "kokoro": "tidal",
+  "profile": "thunder"
+ },
+ "theme": "nursery",
+ "genre": "fairytale",
+ "palette": "teal",
+ "scenes": [
+  {
+   "narration": "Listen! A traveler owned a strange compass.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "stand"
+     },
+     {
+      "k": "star",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "traveler"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "It never pointed north. It pointed home.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "point"
+     }
+    ],
+    "key": [
+     "pointed"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He hated it! He wanted a wild journey.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "shove"
+     }
+    ],
+    "key": [
+     "journey"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "So he marched into the desert.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "run"
+     },
+     {
+      "k": "hill",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "marched"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The needle trembled and swung back.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "lean"
+     }
+    ],
+    "key": [
+     "trembled"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Trick one! He walked backwards all day.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "run"
+     }
+    ],
+    "key": [
+     "backwards"
+    ],
+    "cam": "push",
+    "card": {
+     "kind": "big",
+     "text": "BACKWARDS",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The needle stayed on home. It never blinked.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "blinked"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Trick two! He dug a hole under a tree.",
+   "noir": {
+    "set": "pit",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "dig"
+     },
+     {
+      "k": "tree",
+      "x": 0.7,
+      "at": "@tree"
+     }
+    ],
+    "key": [
+     "trick"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He buried it deep and stamped it flat.",
+   "noir": {
+    "set": "pit",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "shove"
+     }
+    ],
+    "key": [
+     "stamped"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "By morning, the compass was sitting on top!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "tree",
+      "x": 0.5
+     },
+     {
+      "k": "moon",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "morning"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Where is my adventure? he cried at the sky.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "point"
+     },
+     {
+      "k": "moon",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "adventure"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Trick three! He gave it to a dog.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "reach"
+     },
+     {
+      "k": "dog",
+      "x": 0.7,
+      "at": "@dog"
+     }
+    ],
+    "key": [
+     "trick"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Take it far away! he ordered.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "point"
+     },
+     {
+      "k": "dog",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "ordered"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The dog ran off, tail wagging.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "dog",
+      "x": 0.5,
+      "act": "run"
+     }
+    ],
+    "key": [
+     "wagging"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The traveler ran after it, shouting!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "run"
+     },
+     {
+      "k": "dog",
+      "x": 0.7,
+      "act": "run"
+     }
+    ],
+    "key": [
+     "traveler"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Over one hill, then over another!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "hill",
+      "x": 0.3
+     },
+     {
+      "k": "hill",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "another"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Down into a forest, dark and cold.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "tree",
+      "x": 0.3
+     },
+     {
+      "k": "tree",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "forest"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The dog stopped under a tall tree.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "dog",
+      "x": 0.5,
+      "at": "@dog"
+     },
+     {
+      "k": "tree",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "stopped"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Under the moon, a kid sat crying.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.5,
+      "act": "slump"
+     },
+     {
+      "k": "moon",
+      "x": 0.8,
+      "at": "@moon"
+     }
+    ],
+    "key": [
+     "crying"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The kid had been lost for three days.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "been"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Nobody came, the kid sobbed. Nobody at all.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "nobody"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The compass trembled. The needle swung at the kid!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "star",
+      "x": 0.3
+     },
+     {
+      "k": "kid",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "trembled"
+    ],
+    "cam": "hold",
+    "card": {
+     "kind": "big",
+     "text": "AT THE KID",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "It never meant home. It meant whoever needed him!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "point"
+     },
+     {
+      "k": "star",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "whoever"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The traveler knelt and said, I am here.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "reach"
+     },
+     {
+      "k": "kid",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "traveler"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The kid asked, are you my adventure?",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.6,
+      "act": "talk"
+     },
+     {
+      "k": "man",
+      "x": 0.3
+     }
+    ],
+    "key": [
+     "adventure"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Maybe, he said. The best one yet.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "talk"
+     }
+    ],
+    "key": [
+     "maybe"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Can you carry me? the kid whispered.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.6,
+      "act": "talk"
+     }
+    ],
+    "key": [
+     "whispered"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He lifted the kid onto his shoulders.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "lean"
+     },
+     {
+      "k": "kid",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "shoulders"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "They walked all night, under a thousand stars.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "star",
+      "x": 0.3,
+      "at": "@stars"
+     },
+     {
+      "k": "star",
+      "x": 0.7,
+      "at": "@stars"
+     },
+     {
+      "k": "man",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "thousand"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "At dawn, a woman waited on a hill, calling.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "cheer"
+     },
+     {
+      "k": "hill",
+      "x": 0.75,
+      "at": "@hill"
+     }
+    ],
+    "key": [
+     "calling"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The kid leaped down and ran to her!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.3,
+      "act": "run"
+     },
+     {
+      "k": "woman",
+      "x": 0.7,
+      "act": "reach"
+     }
+    ],
+    "key": [
+     "leaped"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The traveler smiled, and the compass hummed.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "cheer"
+     },
+     {
+      "k": "star",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "traveler"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He never fled from it again.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "never"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Now he travels with it on purpose.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "run"
+     }
+    ],
+    "key": [
+     "travels"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Wherever the needle trembles, he goes, fast and glad.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "run"
+     },
+     {
+      "k": "star",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "wherever"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Sometimes it points at a goat. He goes anyway!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "point"
+     },
+     {
+      "k": "hill",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "sometimes"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "And the desert has never felt so wide, or so kind.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "hill",
+      "x": 0.3
+     },
+     {
+      "k": "hill",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "desert"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "And somewhere, someone is always waiting.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5
+     },
+     {
+      "k": "star",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "somewhere"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  }
+ ],
+ "youtube": {
+  "title": "The Compass That Pointed at Someone",
+  "description": "A traveler's compass never points north, and he will do anything to get rid of it, until the desert shows him what it was pointing at.",
+  "tags": [
+   "story",
+   "fairytale",
+   "journey",
+   "compass",
+   "desert",
+   "animated story",
+   "storytelling"
+  ],
+  "pinned_comment": "What would your compass point at?"
+ },
+ "tiktok": {
+  "caption": "What would your compass point at?",
+  "hashtags": [
+   "#story",
+   "#fairytale",
+   "#journey",
+   "#animatedstory",
+   "#tidalfolio"
+  ]
+ }
+}

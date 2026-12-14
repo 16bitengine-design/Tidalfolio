@@ -1,0 +1,761 @@
+{
+ "title": "The Lantern Boy and the Wrong Parade",
+ "genre": "comic",
+ "hook": "FOLLOW THAT CAT",
+ "description": "A boy who follows every cat leads the whole festival parade astray, straight to the one window that needed it most.",
+ "tags": [
+  "story",
+  "funny story",
+  "festival",
+  "parade",
+  "lantern",
+  "comedy",
+  "animated story",
+  "storytelling"
+ ],
+ "hashtags": [
+  "#story",
+  "#funnystory",
+  "#festival",
+  "#animatedstory"
+ ],
+ "pinned_comment": "Who would you lead a whole parade to?",
+ "scenes": [
+  {
+   "narration": "Listen! A boy carried the festival lantern.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "kid",
+     "x": 0.3,
+     "act": "stand"
+    },
+    {
+     "k": "lantern",
+     "x": 0.7,
+     "at": "@lantern"
+    }
+   ],
+   "card": null,
+   "key": [
+    "festival"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "His job? Lead the parade down Main Street!",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "kid",
+     "x": 0.5,
+     "act": "point"
+    }
+   ],
+   "card": null,
+   "key": [
+    "parade"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "His flaw? He followed every cat he saw.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "kid",
+     "x": 0.3,
+     "act": "run"
+    },
+    {
+     "k": "cat",
+     "x": 0.7,
+     "act": "run",
+     "at": "@cat"
+    }
+   ],
+   "card": null,
+   "key": [
+    "followed"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "The whole crowd waited behind him, ready.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.65,
+     "n": 9,
+     "at": "@crowd"
+    },
+    {
+     "k": "kid",
+     "x": 0.25
+    }
+   ],
+   "card": null,
+   "key": [
+    "waited"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "March! the boy shouted. The drums began!",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "kid",
+     "x": 0.4,
+     "act": "cheer"
+    },
+    {
+     "k": "crowd",
+     "x": 0.75,
+     "n": 6,
+     "act": "cheer"
+    }
+   ],
+   "card": {
+    "kind": "big",
+    "text": "MARCH",
+    "size": 150
+   },
+   "key": [
+    "shouted"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "Then a cat strolled past.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "cat",
+     "x": 0.65,
+     "at": "@cat"
+    },
+    {
+     "k": "kid",
+     "x": 0.3
+    }
+   ],
+   "card": null,
+   "key": [
+    "strolled"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "Not again! the crowd groaned.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.5,
+     "n": 7,
+     "act": "cower"
+    }
+   ],
+   "card": null,
+   "key": [
+    "groaned"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "Follow that cat! the boy yelled, and off he went.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "kid",
+     "x": 0.3,
+     "act": "run"
+    },
+    {
+     "k": "cat",
+     "x": 0.7,
+     "act": "run",
+     "at": "@cat"
+    }
+   ],
+   "card": null,
+   "key": [
+    "follow"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "First wrong turn! He chased the cat into an alley.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "kid",
+     "x": 0.3,
+     "act": "run"
+    },
+    {
+     "k": "cat",
+     "x": 0.7,
+     "act": "run"
+    }
+   ],
+   "card": null,
+   "key": [
+    "chased"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "The whole parade followed, tripping over everything.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.5,
+     "n": 9,
+     "act": "run"
+    }
+   ],
+   "card": null,
+   "key": [
+    "everything"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "The cat leaped onto a roof.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "cat",
+     "x": 0.5
+    },
+    {
+     "k": "roof",
+     "x": 0.5,
+     "at": "@roof"
+    }
+   ],
+   "card": null,
+   "key": [
+    "leaped"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "Second wrong turn! The boy climbed after it.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "kid",
+     "x": 0.5,
+     "act": "climb"
+    },
+    {
+     "k": "roof",
+     "x": 0.5
+    },
+    {
+     "k": "cat",
+     "x": 0.8
+    }
+   ],
+   "card": null,
+   "key": [
+    "climbed"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "The crowd climbed behind him, rung by rung!",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.5,
+     "n": 8,
+     "act": "climb",
+     "at": "@crowd"
+    },
+    {
+     "k": "ladder",
+     "x": 0.8
+    }
+   ],
+   "card": null,
+   "key": [
+    "climbed"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "Stop! the mayor cried. This is not Main Street!",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.5,
+     "n": 5,
+     "act": "point"
+    }
+   ],
+   "card": null,
+   "key": [
+    "street"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "Trust me, the boy called back. The cat knows!",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "kid",
+     "x": 0.3,
+     "act": "talk"
+    },
+    {
+     "k": "cat",
+     "x": 0.8,
+     "at": "@cat"
+    }
+   ],
+   "card": null,
+   "key": [
+    "called"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "Third wrong turn! A dog barked, and the cat bolted.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "dog",
+     "x": 0.3,
+     "at": "@dog"
+    },
+    {
+     "k": "cat",
+     "x": 0.7,
+     "act": "run"
+    }
+   ],
+   "card": null,
+   "key": [
+    "barked"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "The boy ran. The cat ran. The dog ran.",
+   "set": "void",
+   "cast": [
+    {
+     "k": "kid",
+     "x": 0.2,
+     "act": "run"
+    },
+    {
+     "k": "cat",
+     "x": 0.5,
+     "act": "run"
+    },
+    {
+     "k": "dog",
+     "x": 0.8,
+     "act": "run"
+    }
+   ],
+   "card": {
+    "kind": "big",
+    "text": "RUN",
+    "size": 150
+   },
+   "key": [
+    "boy"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "And the whole festival ran after them!",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.5,
+     "n": 9,
+     "act": "run"
+    }
+   ],
+   "card": null,
+   "key": [
+    "festival"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "They crossed a field, then a muddy lane.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "hill",
+     "x": 0.5
+    }
+   ],
+   "card": null,
+   "key": [
+    "crossed"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "The cat stopped at a tiny cottage.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "cat",
+     "x": 0.3
+    },
+    {
+     "k": "roof",
+     "x": 0.7,
+     "at": "@cottage"
+    }
+   ],
+   "card": null,
+   "key": [
+    "stopped"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "One window glowed in the dark.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "window",
+     "x": 0.5
+    }
+   ],
+   "card": null,
+   "key": [
+    "window"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "Behind the glass sat an old woman, alone.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "window",
+     "x": 0.5
+    },
+    {
+     "k": "woman",
+     "x": 0.5
+    }
+   ],
+   "card": null,
+   "key": [
+    "behind"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "Her legs were too weak for the fair.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.5,
+     "act": "slump"
+    }
+   ],
+   "card": null,
+   "key": [
+    "legs"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "Every year she watched the festival from far away.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.5,
+     "act": "lean"
+    },
+    {
+     "k": "window",
+     "x": 0.8
+    }
+   ],
+   "card": null,
+   "key": [
+    "festival"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "Every year, nobody came to her street.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "roof",
+     "x": 0.5
+    }
+   ],
+   "card": null,
+   "key": [
+    "nobody"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "The cat was hers. It had gone to fetch a festival!",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "cat",
+     "x": 0.3,
+     "at": "@cat"
+    },
+    {
+     "k": "woman",
+     "x": 0.7
+    }
+   ],
+   "card": null,
+   "key": [
+    "festival"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "The boy lifted his lantern high.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "kid",
+     "x": 0.4,
+     "act": "reach"
+    },
+    {
+     "k": "lantern",
+     "x": 0.7,
+     "at": "@lantern"
+    }
+   ],
+   "card": null,
+   "key": [
+    "lantern"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "He held it up to her window.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "window",
+     "x": 0.6,
+     "at": "@window"
+    },
+    {
+     "k": "kid",
+     "x": 0.3,
+     "act": "reach"
+    },
+    {
+     "k": "lantern",
+     "x": 0.2
+    }
+   ],
+   "card": null,
+   "key": [
+    "window"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "Then the drums began, right in her garden!",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.5,
+     "n": 8,
+     "act": "cheer"
+    }
+   ],
+   "card": null,
+   "key": [
+    "garden"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "The crowd danced around the cottage.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.5,
+     "n": 9,
+     "act": "cheer"
+    },
+    {
+     "k": "roof",
+     "x": 0.8,
+     "at": "@cottage"
+    }
+   ],
+   "card": null,
+   "key": [
+    "cottage"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "Fireworks burst over her little roof!",
+   "set": "void",
+   "cast": [
+    {
+     "k": "star",
+     "x": 0.5
+    },
+    {
+     "k": "roof",
+     "x": 0.5
+    }
+   ],
+   "card": {
+    "kind": "big",
+    "text": "BOOM",
+    "size": 150
+   },
+   "key": [
+    "fireworks"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "The old woman opened her door and wept.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "at": "@door"
+    },
+    {
+     "k": "woman",
+     "x": 0.3
+    }
+   ],
+   "card": null,
+   "key": [
+    "opened"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "Best festival ever, she said, and waved.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.5,
+     "act": "cheer"
+    }
+   ],
+   "card": null,
+   "key": [
+    "festival"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "The mayor took off his hat and bowed.",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.5,
+     "n": 5,
+     "act": "cheer"
+    }
+   ],
+   "card": null,
+   "key": [
+    "mayor"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "The boy still follows every cat he sees.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "kid",
+     "x": 0.3,
+     "act": "run"
+    },
+    {
+     "k": "cat",
+     "x": 0.7,
+     "act": "run",
+     "at": "@cat"
+    }
+   ],
+   "card": null,
+   "key": [
+    "follows"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "And every cat leads him to a lonely window.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "cat",
+     "x": 0.3
+    },
+    {
+     "k": "window",
+     "x": 0.7,
+     "at": "@window"
+    }
+   ],
+   "card": null,
+   "key": [
+    "lonely"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "Then the whole crowd follows, shouting, march!",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.5,
+     "n": 9,
+     "act": "cheer"
+    }
+   ],
+   "card": null,
+   "key": [
+    "shouting"
+   ],
+   "cam": "hold"
+  }
+ ],
+ "needs_time": false
+}

@@ -1,0 +1,847 @@
+{
+ "engine": "puppet",
+ "look": "noir",
+ "slug": "049-the-doorbell-that-rang-at-midnight",
+ "title": "The Doorbell That Rang at Midnight",
+ "short_title": "The Doorbell That Rang at Midnight",
+ "series_part": {
+  "story": "The Doorbell That Rang at Midnight",
+  "part": 1,
+  "of": 1
+ },
+ "thumbnail_scene": 3,
+ "thumbnail_hook": "DING AT MIDNIGHT",
+ "voice": {
+  "kokoro": "tidal",
+  "profile": "thunder"
+ },
+ "theme": "nursery",
+ "genre": "comic",
+ "palette": "teal",
+ "scenes": [
+  {
+   "narration": "Listen! Every midnight, a doorbell rang.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "door",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "midnight"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Ding! Ding! The whole building shook!",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "door",
+      "x": 0.5,
+      "s": 1.2
+     }
+    ],
+    "key": [
+     "building"
+    ],
+    "cam": "hold",
+    "card": {
+     "kind": "big",
+     "text": "DING",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "A woman in apartment seven sat up in bed.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "bed",
+      "x": 0.3,
+      "at": "@bed"
+     },
+     {
+      "k": "woman",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "apartment"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Who rings at midnight? she cried.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "point"
+     }
+    ],
+    "key": [
+     "midnight"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Her cat looked at her, and said nothing.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "cat",
+      "x": 0.5,
+      "at": "@cat"
+     },
+     {
+      "k": "woman",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "nothing"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "She grabbed her slippers and marched out.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "run"
+     }
+    ],
+    "key": [
+     "slippers"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "She flew to her door and flung it open.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "reach"
+     },
+     {
+      "k": "door",
+      "x": 0.7,
+      "at": "@door"
+     }
+    ],
+    "key": [
+     "flung"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Nobody! Only an empty hallway.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "door",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "hallway"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "She told herself it was the wind.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "talk"
+     }
+    ],
+    "key": [
+     "herself"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "There was no wind. It was a closed building!",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "window",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "building"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Night one, she shrugged and went back to bed.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "bed",
+      "x": 0.7,
+      "at": "@bed"
+     },
+     {
+      "k": "woman",
+      "x": 0.3
+     }
+    ],
+    "key": [
+     "shrugged"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Night two! She set a trap of buckets.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "reach"
+     },
+     {
+      "k": "bucket",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "buckets"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Ding! She ran to the door.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "run"
+     },
+     {
+      "k": "door",
+      "x": 0.7,
+      "at": "@door"
+     }
+    ],
+    "key": [
+     "ding"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Clang! The buckets fell on the cat.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "bucket",
+      "x": 0.3
+     },
+     {
+      "k": "cat",
+      "x": 0.7,
+      "act": "cower",
+      "at": "@cat"
+     }
+    ],
+    "key": [
+     "buckets"
+    ],
+    "cam": "pull",
+    "card": {
+     "kind": "big",
+     "text": "CLANG",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Nobody again! Only a creaking stair.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "cower"
+     }
+    ],
+    "key": [
+     "creaking"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Night three! She hid behind the door.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.4,
+      "act": "cower"
+     },
+     {
+      "k": "door",
+      "x": 0.6,
+      "at": "@door"
+     }
+    ],
+    "key": [
+     "behind"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Ding! She yanked it open!",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "reach"
+     },
+     {
+      "k": "door",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "yanked"
+    ],
+    "cam": "hold",
+    "card": {
+     "kind": "big",
+     "text": "GOTCHA",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Got you! she shouted. Who are you?",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "point"
+     }
+    ],
+    "key": [
+     "shouted"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Quick footsteps ran up the stairs!",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "run"
+     }
+    ],
+    "key": [
+     "footsteps"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "She chased them, up one flight, then two!",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "run"
+     },
+     {
+      "k": "man",
+      "x": 0.7,
+      "act": "run"
+     }
+    ],
+    "key": [
+     "chased"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Up to the roof, under the moon!",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "roof",
+      "x": 0.5
+     },
+     {
+      "k": "moon",
+      "x": 0.8,
+      "at": "@moon"
+     }
+    ],
+    "key": [
+     "roof"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "There stood her old neighbor, hands shaking.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.7,
+      "act": "cower"
+     },
+     {
+      "k": "woman",
+      "x": 0.3
+     }
+    ],
+    "key": [
+     "neighbor"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Did you ring my doorbell? she demanded.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "point"
+     },
+     {
+      "k": "man",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "doorbell"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Every night, he whispered. I cannot sleep.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "whispered"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "My apartment is so quiet it hurts, he said.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "slump"
+     },
+     {
+      "k": "roof",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "apartment"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Nobody ever comes. Not once in ten years.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "nobody"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "I only wanted to hear someone come to the door.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "door",
+      "x": 0.7,
+      "at": "@door"
+     },
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "someone"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "She looked at him. Her anger melted.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "looked"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Then she laughed and said, come down, neighbor.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "neighbor"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "They sat on the stairs and talked till dawn.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "talk"
+     },
+     {
+      "k": "man",
+      "x": 0.7,
+      "act": "talk"
+     }
+    ],
+    "key": [
+     "stairs"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He told her about the sea, and she told him about her cat.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "talk"
+     },
+     {
+      "k": "woman",
+      "x": 0.7,
+      "act": "talk"
+     },
+     {
+      "k": "cat",
+      "x": 0.5,
+      "at": "@cat"
+     }
+    ],
+    "key": [
+     "about"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Now the doorbell rings every midnight again.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "door",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "doorbell"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "But she is waiting, with a lantern.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "stand"
+     },
+     {
+      "k": "lantern",
+      "x": 0.7,
+      "at": "@lantern"
+     }
+    ],
+    "key": [
+     "waiting"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Ding! Come in, neighbor! she calls.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "door",
+      "x": 0.5
+     },
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "neighbor"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Thank you for catching me, he says, every time.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.7,
+      "act": "cheer"
+     },
+     {
+      "k": "door",
+      "x": 0.3
+     }
+    ],
+    "key": [
+     "catching"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Ring twice tomorrow, she says. I will hurry!",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "talk"
+     },
+     {
+      "k": "door",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "tomorrow"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He grins and ducks inside, every single night.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "run"
+     },
+     {
+      "k": "door",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "inside"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "And the whole building sleeps better for it.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "roof",
+      "x": 0.5
+     },
+     {
+      "k": "moon",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "building"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  }
+ ],
+ "youtube": {
+  "title": "The Doorbell That Rang at Midnight",
+  "description": "Every midnight a doorbell rings and nobody is there. She is going to catch whoever it is.",
+  "tags": [
+   "story",
+   "funny story",
+   "neighbors",
+   "mystery",
+   "comedy",
+   "animated story",
+   "storytelling"
+  ],
+  "pinned_comment": "Who in your building would ring and run away?"
+ },
+ "tiktok": {
+  "caption": "Who in your building would ring and run away?",
+  "hashtags": [
+   "#story",
+   "#funnystory",
+   "#mystery",
+   "#animatedstory",
+   "#tidalfolio"
+  ]
+ }
+}

@@ -1,0 +1,893 @@
+{
+ "engine": "puppet",
+ "look": "noir",
+ "slug": "047-the-ferrywoman-who-could-not-steer",
+ "title": "The Ferrywoman Who Could Not Steer",
+ "short_title": "The Ferrywoman Who Could Not Steer",
+ "series_part": {
+  "story": "The Ferrywoman Who Could Not Steer",
+  "part": 1,
+  "of": 1
+ },
+ "thumbnail_scene": 3,
+ "thumbnail_hook": "SIDEWAYS AGAIN",
+ "voice": {
+  "kokoro": "tidal",
+  "profile": "thunder"
+ },
+ "theme": "nursery",
+ "genre": "comic",
+ "palette": "teal",
+ "scenes": [
+  {
+   "narration": "Listen! A ferrywoman could not steer her boat.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "stand",
+      "col": "gold"
+     },
+     {
+      "k": "boat",
+      "x": 0.72,
+      "at": "@boat"
+     }
+    ],
+    "key": [
+     "ferrywoman"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Every trip, the river pushed her sideways!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "lean"
+     },
+     {
+      "k": "boat",
+      "x": 0.72,
+      "s": 1.0
+     }
+    ],
+    "key": [
+     "sideways"
+    ],
+    "cam": "hold",
+    "card": {
+     "kind": "big",
+     "text": "SIDEWAYS",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Her passengers waited on the far bank.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.7,
+      "n": 6
+     },
+     {
+      "k": "hill",
+      "x": 0.3
+     }
+    ],
+    "key": [
+     "passengers"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "They sighed and said, here she comes again.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.5,
+      "n": 7
+     }
+    ],
+    "key": [
+     "sighed"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "I will miss my supper, said a kid.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.3,
+      "act": "slump"
+     },
+     {
+      "k": "crowd",
+      "x": 0.7,
+      "n": 5
+     }
+    ],
+    "key": [
+     "supper"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Sideways! the passengers groaned, every single time.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.5,
+      "n": 8,
+      "act": "cower"
+     }
+    ],
+    "key": [
+     "passengers"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Not today! the ferrywoman shouted.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "point"
+     }
+    ],
+    "key": [
+     "ferrywoman"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Today she would cross in one straight line!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "straight"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "First try! She heaved the oar with all her might.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "shove"
+     },
+     {
+      "k": "boat",
+      "x": 0.72
+     }
+    ],
+    "key": [
+     "heaved"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Crack! The oar snapped in half.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "cower"
+     },
+     {
+      "k": "boat",
+      "x": 0.72
+     }
+    ],
+    "key": [
+     "snapped"
+    ],
+    "cam": "right",
+    "card": {
+     "kind": "big",
+     "text": "CRACK",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Second try! She tied her rope to a dog.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "reach"
+     },
+     {
+      "k": "dog",
+      "x": 0.7,
+      "at": "@dog"
+     }
+    ],
+    "key": [
+     "second"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The rope went tight. The dog went left. She went right!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "dog",
+      "x": 0.3,
+      "act": "run"
+     },
+     {
+      "k": "woman",
+      "x": 0.7,
+      "act": "run"
+     }
+    ],
+    "key": [
+     "tight"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The dog paddled in circles. So did she!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "dog",
+      "x": 0.7,
+      "act": "run"
+     },
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "run"
+     },
+     {
+      "k": "boat",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "paddled"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Think, she told herself. Think! Think!",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "talk"
+     }
+    ],
+    "key": [
+     "herself"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Third try! She sat down and wept.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "third"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Then a fish bumped her boat.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "fish",
+      "x": 0.3,
+      "at": "@fish"
+     },
+     {
+      "k": "boat",
+      "x": 0.7,
+      "at": "@boat"
+     },
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "cower"
+     }
+    ],
+    "key": [
+     "bumped"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Then another fish! Then a hundred!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "fish",
+      "x": 0.25
+     },
+     {
+      "k": "fish",
+      "x": 0.5
+     },
+     {
+      "k": "fish",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "another"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "They pushed her boat straight across the river!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "boat",
+      "x": 0.5,
+      "at": "@boat"
+     },
+     {
+      "k": "fish",
+      "x": 0.25
+     },
+     {
+      "k": "fish",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "straight"
+    ],
+    "cam": "left",
+    "card": {
+     "kind": "big",
+     "text": "STRAIGHT",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "She landed on the far bank, hands in the air!",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "cheer"
+     },
+     {
+      "k": "hill",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "landed"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Nobody was there!",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "hill",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "nobody"
+    ],
+    "cam": "right",
+    "card": {
+     "kind": "big",
+     "text": "NOBODY",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "She looked left. She looked right. Not a soul!",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "lean"
+     }
+    ],
+    "key": [
+     "looked"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Where is everyone? she cried.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "point"
+     },
+     {
+      "k": "crowd",
+      "x": 0.8,
+      "n": 4,
+      "at": "@everyone"
+     }
+    ],
+    "key": [
+     "everyone"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "They were standing far downstream, waving!",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.7,
+      "n": 8,
+      "act": "cheer"
+     },
+     {
+      "k": "hill",
+      "x": 0.25
+     }
+    ],
+    "key": [
+     "downstream"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "At the crooked spot where she always landed!",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.7,
+      "n": 6,
+      "act": "point"
+     },
+     {
+      "k": "woman",
+      "x": 0.3
+     }
+    ],
+    "key": [
+     "crooked"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "We learned your mistakes by heart, they said.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.4,
+      "n": 6
+     },
+     {
+      "k": "heart",
+      "x": 0.75,
+      "at": "@heart"
+     }
+    ],
+    "key": [
+     "mistakes"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Sideways again! the crowd roared, delighted.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.5,
+      "n": 9,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "delighted"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The ferrywoman stared. Then she laughed until she wept.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "ferrywoman"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "From that day she steered sideways on purpose!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "lean"
+     },
+     {
+      "k": "boat",
+      "x": 0.72,
+      "s": 1.2
+     }
+    ],
+    "key": [
+     "sideways"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Perfect! the crowd cheered. Right on the spot!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.7,
+      "n": 6,
+      "act": "cheer",
+      "at": "@crowd"
+     },
+     {
+      "k": "boat",
+      "x": 0.3
+     }
+    ],
+    "key": [
+     "perfect"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Not one trip was ever late again.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "clock",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "again"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Teach me, said the kid. How do you steer so wrong?",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.3,
+      "act": "reach"
+     },
+     {
+      "k": "woman",
+      "x": 0.7,
+      "act": "talk"
+     }
+    ],
+    "key": [
+     "teach"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "It is a gift, said the ferrywoman. Practise your mistakes!",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.7,
+      "act": "point"
+     },
+     {
+      "k": "kid",
+      "x": 0.3,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "ferrywoman"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "And the river? It never pushed her again.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "boat",
+      "x": 0.5,
+      "s": 1.2
+     }
+    ],
+    "key": [
+     "pushed"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "She stood tall, and the boat leaned sideways.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "lean"
+     },
+     {
+      "k": "boat",
+      "x": 0.7,
+      "s": 1.3
+     }
+    ],
+    "key": [
+     "sideways"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The whole crowd shouted it, loud and proud!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.5,
+      "n": 9,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "shouted"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Even the fish came to watch, and cheered in bubbles!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "fish",
+      "x": 0.3
+     },
+     {
+      "k": "fish",
+      "x": 0.5
+     },
+     {
+      "k": "fish",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "cheered"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "That, said the crowd, is a true ferrywoman!",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.5,
+      "n": 8,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "ferrywoman"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Sideways! And home before dark!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.35,
+      "act": "cheer"
+     },
+     {
+      "k": "boat",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "sideways"
+    ],
+    "cam": "left",
+    "card": {
+     "kind": "big",
+     "text": "SIDEWAYS",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  }
+ ],
+ "youtube": {
+  "title": "The Ferrywoman Who Could Not Steer",
+  "description": "A ferrywoman who cannot steer her boat finally crosses the river straight, and finds out where everyone has been waiting.",
+  "tags": [
+   "story",
+   "funny story",
+   "river",
+   "ferry",
+   "boat",
+   "comedy",
+   "animated story",
+   "storytelling"
+  ],
+  "pinned_comment": "What is the one thing you do wrong that everyone else has learned to expect?"
+ },
+ "tiktok": {
+  "caption": "What is the one thing you do wrong that everyone else has learned to expect?",
+  "hashtags": [
+   "#story",
+   "#funnystory",
+   "#comedy",
+   "#animatedstory",
+   "#tidalfolio"
+  ]
+ }
+}

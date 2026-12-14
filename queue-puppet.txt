@@ -22,3 +22,9 @@
 014-the-substitute-part-1.json
 045-the-baker-who-bottled-the-moon.json
 046-gerald-the-ghost-who-said-sorry.json
+047-the-ferrywoman-who-could-not-steer.json
+048-the-lantern-boy-and-the-wrong-parade.json
+049-the-doorbell-that-rang-at-midnight.json
+050-the-compass-that-pointed-at-someone.json
+051-the-judge-who-could-not-taste.json
+052-the-lighthouse-keeper-who-feared-the-sea.json

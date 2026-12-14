@@ -1,0 +1,833 @@
+{
+ "engine": "puppet",
+ "look": "noir",
+ "slug": "051-the-judge-who-could-not-taste",
+ "title": "The Judge Who Could Not Taste",
+ "short_title": "The Judge Who Could Not Taste",
+ "series_part": {
+  "story": "The Judge Who Could Not Taste",
+  "part": 1,
+  "of": 1
+ },
+ "thumbnail_scene": 3,
+ "thumbnail_hook": "ONE BITE OF NOTHING",
+ "voice": {
+  "kokoro": "tidal",
+  "profile": "thunder"
+ },
+ "theme": "nursery",
+ "genre": "comic",
+ "palette": "teal",
+ "scenes": [
+  {
+   "narration": "Listen! The famous cake judge lost his taste.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "stand"
+     },
+     {
+      "k": "cake",
+      "x": 0.7,
+      "at": "@cake"
+     }
+    ],
+    "key": [
+     "listen"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "One bite, and all he tasted was nothing!",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "cower"
+     },
+     {
+      "k": "cake",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "nothing"
+    ],
+    "cam": "hold",
+    "card": {
+     "kind": "big",
+     "text": "NOTHING",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "If the crowd found out, he was finished!",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.65,
+      "n": 7,
+      "at": "@crowd"
+     },
+     {
+      "k": "man",
+      "x": 0.25,
+      "act": "cower"
+     }
+    ],
+    "key": [
+     "finished"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The contest began at noon. Three cakes on a table.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "table",
+      "x": 0.5,
+      "at": "@table"
+     },
+     {
+      "k": "cake",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "contest"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "First came a woman with flour on her nose.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "first"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Her cake smelled like a sunny morning, they said.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "cheer"
+     },
+     {
+      "k": "cake",
+      "x": 0.7,
+      "at": "@cake"
+     }
+    ],
+    "key": [
+     "smelled"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The judge smelled nothing and smiled anyway.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "smelled"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "First trick! The judge sniffed the cake.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "lean"
+     },
+     {
+      "k": "cake",
+      "x": 0.7,
+      "at": "@cake"
+     }
+    ],
+    "key": [
+     "sniffed"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He smelled nothing! Not even a crumb.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "cower"
+     }
+    ],
+    "key": [
+     "smelled"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Mmm, he said. Sweet. Very sweet.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "talk"
+     }
+    ],
+    "key": [
+     "sweet"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "It is salt, said the woman. Pure salt!",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "point"
+     },
+     {
+      "k": "cake",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "woman"
+    ],
+    "cam": "push",
+    "card": {
+     "kind": "big",
+     "text": "SALT",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Second trick! He held a loaf out to his dog.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "reach"
+     },
+     {
+      "k": "dog",
+      "x": 0.7,
+      "at": "@dog"
+     },
+     {
+      "k": "loaf",
+      "x": 0.5,
+      "at": "@loaf"
+     }
+    ],
+    "key": [
+     "second"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The dog sniffed, sneezed, and ate it anyway.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "dog",
+      "x": 0.5
+     },
+     {
+      "k": "loaf",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "sniffed"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The dog ate it all, and wagged.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "dog",
+      "x": 0.5
+     },
+     {
+      "k": "loaf",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "wagged"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Wagging means good, the judge decided.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "talk"
+     },
+     {
+      "k": "dog",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "wagging"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He crowned that loaf the winner!",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "loaf",
+      "x": 0.5,
+      "at": "@loaf"
+     },
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "crowned"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The loaf was burnt black as coal!",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "loaf",
+      "x": 0.5,
+      "s": 1.5
+     }
+    ],
+    "key": [
+     "burnt"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The crowd roared. The judge hid behind his table.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.7,
+      "n": 9,
+      "act": "shove",
+      "at": "@crowd"
+     },
+     {
+      "k": "man",
+      "x": 0.25,
+      "act": "cower"
+     },
+     {
+      "k": "table",
+      "x": 0.5,
+      "at": "@table"
+     }
+    ],
+    "key": [
+     "roared"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Third trick! Watch their faces, whispered a kid.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.3,
+      "act": "talk"
+     },
+     {
+      "k": "man",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "whispered"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The judge stopped tasting. He started watching.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "lean"
+     },
+     {
+      "k": "crowd",
+      "x": 0.7,
+      "n": 6
+     }
+    ],
+    "key": [
+     "watching"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Everyone else spat their cake into napkins.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.5,
+      "n": 8,
+      "act": "cower"
+     },
+     {
+      "k": "cake",
+      "x": 0.2,
+      "at": "@cake"
+     }
+    ],
+    "key": [
+     "everyone"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "A small kid took a bite and froze.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.4
+     },
+     {
+      "k": "cake",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "small"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Then the kid grinned, face scrunched tight.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.5,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "scrunched"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "That one! the judge cried. Bring it here!",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "point"
+     },
+     {
+      "k": "cake",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "judge"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The kid's mother had baked it, crying with joy.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "cheer"
+     },
+     {
+      "k": "kid",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "mother"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The judge tasted nothing. But he saw everything.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "everything"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He told the whole crowd the truth at last.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.7,
+      "n": 8,
+      "at": "@crowd"
+     },
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "talk"
+     }
+    ],
+    "key": [
+     "whole"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "I cannot taste, he said. But I can see joy!",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "talk"
+     }
+    ],
+    "key": [
+     "cannot"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "A cake is good when it makes a face glow.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "cake",
+      "x": 0.5,
+      "s": 1.3
+     }
+    ],
+    "key": [
+     "makes"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "I am sorry I lied to you, he added.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "sorry"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The crowd went silent. Then a cheer shook the hall!",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.5,
+      "n": 9,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "silent"
+    ],
+    "cam": "push",
+    "card": {
+     "kind": "big",
+     "text": "CHEER",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "They kept him as judge, watching hard, mouth shut.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "watching"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Now he judges by faces. He has never been wrong.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "lean"
+     },
+     {
+      "k": "crowd",
+      "x": 0.75,
+      "n": 5
+     }
+    ],
+    "key": [
+     "judges"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "And the kid? Eats the winner's cake every year.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.3,
+      "act": "cheer"
+     },
+     {
+      "k": "cake",
+      "x": 0.7,
+      "at": "@cake"
+     }
+    ],
+    "key": [
+     "winner's"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The loaf? The dog got that too. And wagged.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "dog",
+      "x": 0.4,
+      "at": "@dog"
+     },
+     {
+      "k": "loaf",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "wagged"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Now pass that man a slice, and watch his face!",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "cheer"
+     },
+     {
+      "k": "cake",
+      "x": 0.7,
+      "s": 1.2,
+      "at": "@slice"
+     }
+    ],
+    "key": [
+     "slice"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  }
+ ],
+ "youtube": {
+  "title": "The Judge Who Could Not Taste",
+  "description": "The most famous cake judge in the land has lost his sense of taste, and the contest starts at noon.",
+  "tags": [
+   "story",
+   "funny story",
+   "cake",
+   "contest",
+   "comedy",
+   "animated story",
+   "storytelling"
+  ],
+  "pinned_comment": "How would you judge something you cannot taste?"
+ },
+ "tiktok": {
+  "caption": "How would you judge something you cannot taste?",
+  "hashtags": [
+   "#story",
+   "#funnystory",
+   "#comedy",
+   "#animatedstory",
+   "#tidalfolio"
+  ]
+ }
+}

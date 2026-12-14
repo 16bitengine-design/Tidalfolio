@@ -1,0 +1,795 @@
+{
+ "engine": "puppet",
+ "look": "noir",
+ "slug": "052-the-lighthouse-keeper-who-feared-the-sea",
+ "title": "The Lighthouse Keeper Who Feared the Sea",
+ "short_title": "The Lighthouse Keeper Who Feared the Sea",
+ "series_part": {
+  "story": "The Lighthouse Keeper Who Feared the Sea",
+  "part": 1,
+  "of": 1
+ },
+ "thumbnail_scene": 3,
+ "thumbnail_hook": "AFRAID OF WATER",
+ "voice": {
+  "kokoro": "tidal",
+  "profile": "thunder"
+ },
+ "theme": "nursery",
+ "genre": "drama",
+ "palette": "teal",
+ "scenes": [
+  {
+   "narration": "Listen! A lighthouse keeper feared the sea.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "cower"
+     },
+     {
+      "k": "lantern",
+      "x": 0.7,
+      "at": "@lighthouse"
+     }
+    ],
+    "key": [
+     "lighthouse"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "One splash of a wave, and he fainted!",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "fainted"
+    ],
+    "cam": "hold",
+    "card": {
+     "kind": "big",
+     "text": "SPLASH",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "So he lived on a high cliff, far from the water.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "hill",
+      "x": 0.6
+     },
+     {
+      "k": "man",
+      "x": 0.3
+     }
+    ],
+    "key": [
+     "lived"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Every night he lit his lantern and sighed.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "lantern",
+      "x": 0.5,
+      "at": "@lantern"
+     },
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "lantern"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Then came a storm! The sky turned black.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "cloud",
+      "x": 0.3
+     },
+     {
+      "k": "cloud",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "turned"
+    ],
+    "cam": "right",
+    "card": {
+     "kind": "big",
+     "text": "STORM",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Out on the ocean, a fleet of fishers was lost.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "boat",
+      "x": 0.3
+     },
+     {
+      "k": "boat",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "fishers"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The harbor was dark. The lantern was out!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "lantern",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "lantern"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The wind had blown out his flame!",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "cower"
+     },
+     {
+      "k": "lantern",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "blown"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Light it! the dock crowd cried.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.7,
+      "n": 6,
+      "act": "point"
+     }
+    ],
+    "key": [
+     "light"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "First try! He climbed the tower with a match.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "climb"
+     },
+     {
+      "k": "lantern",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "climbed"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Whoosh! The wind blew it out again.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "cower"
+     },
+     {
+      "k": "lantern",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "whoosh"
+    ],
+    "cam": "push",
+    "card": {
+     "kind": "big",
+     "text": "WHOOSH",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Second try! He lit it inside a jar.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "reach"
+     },
+     {
+      "k": "jar",
+      "x": 0.7,
+      "at": "@jar"
+     }
+    ],
+    "key": [
+     "second"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The glass was too small. Too dim to see!",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "jar",
+      "x": 0.5,
+      "s": 1.2
+     }
+    ],
+    "key": [
+     "glass"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Third try! There was only one way left.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "point"
+     }
+    ],
+    "key": [
+     "third"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Someone must carry the light out to sea.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "lantern",
+      "x": 0.5,
+      "s": 1.4
+     }
+    ],
+    "key": [
+     "someone"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Out in a boat, among the waves!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "boat",
+      "x": 0.5,
+      "at": "@boat"
+     },
+     {
+      "k": "lantern",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "among"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Hurry! The tide is racing. The rocks are waiting!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "boat",
+      "x": 0.3
+     },
+     {
+      "k": "boat",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "waiting"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "I cannot, he whispered. I will faint!",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "cower"
+     }
+    ],
+    "key": [
+     "whispered"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Then faint, said a kid. But take the lantern.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.3,
+      "act": "talk"
+     },
+     {
+      "k": "man",
+      "x": 0.6
+     },
+     {
+      "k": "lantern",
+      "x": 0.85,
+      "at": "@lantern"
+     }
+    ],
+    "key": [
+     "lantern"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The keeper stepped into the boat, shaking.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "cower"
+     },
+     {
+      "k": "boat",
+      "x": 0.7,
+      "at": "@boat"
+     }
+    ],
+    "key": [
+     "stepped"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The first wave rose, tall as a house? No, taller!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "roof",
+      "x": 0.3,
+      "at": "@house"
+     },
+     {
+      "k": "cloud",
+      "x": 0.7,
+      "s": 1.8
+     }
+    ],
+    "key": [
+     "taller"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The first wave rose. He swayed. He fell!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "swayed"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Flat on the floor of the boat, he fainted.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "boat",
+      "x": 0.5,
+      "at": "@boat"
+     },
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "fainted"
+    ],
+    "cam": "left",
+    "card": {
+     "kind": "big",
+     "text": "FAINTED",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The lantern sat in his lap, perfectly still.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "slump"
+     },
+     {
+      "k": "lantern",
+      "x": 0.7,
+      "at": "@lantern"
+     }
+    ],
+    "key": [
+     "perfectly"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "A fainting man holds the steadiest light in the world!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "lantern",
+      "x": 0.5,
+      "s": 1.8
+     }
+    ],
+    "key": [
+     "steadiest"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "One by one, the fleet saw the glow.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "boat",
+      "x": 0.25
+     },
+     {
+      "k": "boat",
+      "x": 0.5
+     },
+     {
+      "k": "boat",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "fleet"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "They followed it through the rocks, safe and sound.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "boat",
+      "x": 0.3
+     },
+     {
+      "k": "boat",
+      "x": 0.7
+     },
+     {
+      "k": "lantern",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "followed"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Not one anchor dragged. Not one sailor was lost.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "boat",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "dragged"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Dozens of ships slid into the harbor.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "boat",
+      "x": 0.3
+     },
+     {
+      "k": "boat",
+      "x": 0.7
+     },
+     {
+      "k": "crowd",
+      "x": 0.5,
+      "n": 8
+     }
+    ],
+    "key": [
+     "dozens"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The keeper woke on the dock, with a cheer in his ears.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.5,
+      "n": 9,
+      "act": "cheer"
+     },
+     {
+      "k": "man",
+      "x": 0.2,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "keeper"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "You saved us all! they cried. Stand up, hero!",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "reach"
+     },
+     {
+      "k": "crowd",
+      "x": 0.7,
+      "n": 6,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "saved"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He stood up, looked at the waves, and fainted again.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "fainted"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "They carried him home on their shoulders.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.5,
+      "n": 7,
+      "act": "cheer"
+     },
+     {
+      "k": "man",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "shoulders"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He still fears the sea. But the sea has never lost a boat since.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "stand"
+     },
+     {
+      "k": "boat",
+      "x": 0.7,
+      "at": "@boat"
+     }
+    ],
+    "key": [
+     "still"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  }
+ ],
+ "youtube": {
+  "title": "The Lighthouse Keeper Who Feared the Sea",
+  "description": "A lighthouse keeper faints at the sight of a wave, and a storm is about to drive the whole fleet onto the rocks.",
+  "tags": [
+   "story",
+   "drama",
+   "lighthouse",
+   "storm",
+   "sea",
+   "harbor",
+   "animated story",
+   "storytelling"
+  ],
+  "pinned_comment": "What would you do for a stranger that you cannot do for yourself?"
+ },
+ "tiktok": {
+  "caption": "What would you do for a stranger that you cannot do for yourself?",
+  "hashtags": [
+   "#story",
+   "#drama",
+   "#lighthouse",
+   "#animatedstory",
+   "#tidalfolio"
+  ]
+ }
+}

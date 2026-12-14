@@ -1,0 +1,746 @@
+{
+ "title": "The Doorbell That Rang at Midnight",
+ "genre": "comic",
+ "hook": "DING AT MIDNIGHT",
+ "description": "Every midnight a doorbell rings and nobody is there. She is going to catch whoever it is.",
+ "tags": [
+  "story",
+  "funny story",
+  "neighbors",
+  "mystery",
+  "comedy",
+  "animated story",
+  "storytelling"
+ ],
+ "hashtags": [
+  "#story",
+  "#funnystory",
+  "#mystery",
+  "#animatedstory"
+ ],
+ "pinned_comment": "Who in your building would ring and run away?",
+ "scenes": [
+  {
+   "narration": "Listen! Every midnight, a doorbell rang.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "door",
+     "x": 0.5
+    }
+   ],
+   "card": null,
+   "key": [
+    "midnight"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "Ding! Ding! The whole building shook!",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "door",
+     "x": 0.5,
+     "s": 1.2
+    }
+   ],
+   "card": {
+    "kind": "big",
+    "text": "DING",
+    "size": 150
+   },
+   "key": [
+    "building"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "A woman in apartment seven sat up in bed.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "bed",
+     "x": 0.3,
+     "at": "@bed"
+    },
+    {
+     "k": "woman",
+     "x": 0.7
+    }
+   ],
+   "card": null,
+   "key": [
+    "apartment"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "Who rings at midnight? she cried.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.5,
+     "act": "point"
+    }
+   ],
+   "card": null,
+   "key": [
+    "midnight"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "Her cat looked at her, and said nothing.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "cat",
+     "x": 0.5,
+     "at": "@cat"
+    },
+    {
+     "k": "woman",
+     "x": 0.8
+    }
+   ],
+   "card": null,
+   "key": [
+    "nothing"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "She grabbed her slippers and marched out.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.5,
+     "act": "run"
+    }
+   ],
+   "card": null,
+   "key": [
+    "slippers"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "She flew to her door and flung it open.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.3,
+     "act": "reach"
+    },
+    {
+     "k": "door",
+     "x": 0.7,
+     "at": "@door"
+    }
+   ],
+   "card": null,
+   "key": [
+    "flung"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "Nobody! Only an empty hallway.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "door",
+     "x": 0.5
+    }
+   ],
+   "card": null,
+   "key": [
+    "hallway"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "She told herself it was the wind.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.5,
+     "act": "talk"
+    }
+   ],
+   "card": null,
+   "key": [
+    "herself"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "There was no wind. It was a closed building!",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "window",
+     "x": 0.5
+    }
+   ],
+   "card": null,
+   "key": [
+    "building"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "Night one, she shrugged and went back to bed.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "bed",
+     "x": 0.7,
+     "at": "@bed"
+    },
+    {
+     "k": "woman",
+     "x": 0.3
+    }
+   ],
+   "card": null,
+   "key": [
+    "shrugged"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "Night two! She set a trap of buckets.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.3,
+     "act": "reach"
+    },
+    {
+     "k": "bucket",
+     "x": 0.7
+    }
+   ],
+   "card": null,
+   "key": [
+    "buckets"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "Ding! She ran to the door.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.3,
+     "act": "run"
+    },
+    {
+     "k": "door",
+     "x": 0.7,
+     "at": "@door"
+    }
+   ],
+   "card": null,
+   "key": [
+    "ding"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "Clang! The buckets fell on the cat.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "bucket",
+     "x": 0.3
+    },
+    {
+     "k": "cat",
+     "x": 0.7,
+     "act": "cower",
+     "at": "@cat"
+    }
+   ],
+   "card": {
+    "kind": "big",
+    "text": "CLANG",
+    "size": 150
+   },
+   "key": [
+    "buckets"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "Nobody again! Only a creaking stair.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.5,
+     "act": "cower"
+    }
+   ],
+   "card": null,
+   "key": [
+    "creaking"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "Night three! She hid behind the door.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.4,
+     "act": "cower"
+    },
+    {
+     "k": "door",
+     "x": 0.6,
+     "at": "@door"
+    }
+   ],
+   "card": null,
+   "key": [
+    "behind"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "Ding! She yanked it open!",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.3,
+     "act": "reach"
+    },
+    {
+     "k": "door",
+     "x": 0.7
+    }
+   ],
+   "card": {
+    "kind": "big",
+    "text": "GOTCHA",
+    "size": 150
+   },
+   "key": [
+    "yanked"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "Got you! she shouted. Who are you?",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.5,
+     "act": "point"
+    }
+   ],
+   "card": null,
+   "key": [
+    "shouted"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "Quick footsteps ran up the stairs!",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.5,
+     "act": "run"
+    }
+   ],
+   "card": null,
+   "key": [
+    "footsteps"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "She chased them, up one flight, then two!",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.3,
+     "act": "run"
+    },
+    {
+     "k": "man",
+     "x": 0.7,
+     "act": "run"
+    }
+   ],
+   "card": null,
+   "key": [
+    "chased"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "Up to the roof, under the moon!",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "roof",
+     "x": 0.5
+    },
+    {
+     "k": "moon",
+     "x": 0.8,
+     "at": "@moon"
+    }
+   ],
+   "card": null,
+   "key": [
+    "roof"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "There stood her old neighbor, hands shaking.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.7,
+     "act": "cower"
+    },
+    {
+     "k": "woman",
+     "x": 0.3
+    }
+   ],
+   "card": null,
+   "key": [
+    "neighbor"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "Did you ring my doorbell? she demanded.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.3,
+     "act": "point"
+    },
+    {
+     "k": "man",
+     "x": 0.7
+    }
+   ],
+   "card": null,
+   "key": [
+    "doorbell"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "Every night, he whispered. I cannot sleep.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.5,
+     "act": "slump"
+    }
+   ],
+   "card": null,
+   "key": [
+    "whispered"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "My apartment is so quiet it hurts, he said.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.5,
+     "act": "slump"
+    },
+    {
+     "k": "roof",
+     "x": 0.8
+    }
+   ],
+   "card": null,
+   "key": [
+    "apartment"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "Nobody ever comes. Not once in ten years.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.5,
+     "act": "slump"
+    }
+   ],
+   "card": null,
+   "key": [
+    "nobody"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "I only wanted to hear someone come to the door.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "door",
+     "x": 0.7,
+     "at": "@door"
+    },
+    {
+     "k": "man",
+     "x": 0.3,
+     "act": "slump"
+    }
+   ],
+   "card": null,
+   "key": [
+    "someone"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "She looked at him. Her anger melted.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.5,
+     "act": "stand"
+    }
+   ],
+   "card": null,
+   "key": [
+    "looked"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "Then she laughed and said, come down, neighbor.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.5,
+     "act": "cheer"
+    }
+   ],
+   "card": null,
+   "key": [
+    "neighbor"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "They sat on the stairs and talked till dawn.",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.3,
+     "act": "talk"
+    },
+    {
+     "k": "man",
+     "x": 0.7,
+     "act": "talk"
+    }
+   ],
+   "card": null,
+   "key": [
+    "stairs"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "He told her about the sea, and she told him about her cat.",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "act": "talk"
+    },
+    {
+     "k": "woman",
+     "x": 0.7,
+     "act": "talk"
+    },
+    {
+     "k": "cat",
+     "x": 0.5,
+     "at": "@cat"
+    }
+   ],
+   "card": null,
+   "key": [
+    "about"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "Now the doorbell rings every midnight again.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "door",
+     "x": 0.5
+    }
+   ],
+   "card": null,
+   "key": [
+    "doorbell"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "But she is waiting, with a lantern.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.3,
+     "act": "stand"
+    },
+    {
+     "k": "lantern",
+     "x": 0.7,
+     "at": "@lantern"
+    }
+   ],
+   "card": null,
+   "key": [
+    "waiting"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "Ding! Come in, neighbor! she calls.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "door",
+     "x": 0.5
+    },
+    {
+     "k": "woman",
+     "x": 0.3,
+     "act": "cheer"
+    }
+   ],
+   "card": null,
+   "key": [
+    "neighbor"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "Thank you for catching me, he says, every time.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.7,
+     "act": "cheer"
+    },
+    {
+     "k": "door",
+     "x": 0.3
+    }
+   ],
+   "card": null,
+   "key": [
+    "catching"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "Ring twice tomorrow, she says. I will hurry!",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.3,
+     "act": "talk"
+    },
+    {
+     "k": "door",
+     "x": 0.7
+    }
+   ],
+   "card": null,
+   "key": [
+    "tomorrow"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "He grins and ducks inside, every single night.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "act": "run"
+    },
+    {
+     "k": "door",
+     "x": 0.7
+    }
+   ],
+   "card": null,
+   "key": [
+    "inside"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "And the whole building sleeps better for it.",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "roof",
+     "x": 0.5
+    },
+    {
+     "k": "moon",
+     "x": 0.8
+    }
+   ],
+   "card": null,
+   "key": [
+    "building"
+   ],
+   "cam": "left"
+  }
+ ],
+ "needs_time": false
+}
