@@ -11,7 +11,8 @@ from . import noir, noir_props, storyboard as SB, storywriter as W
 
 ROOT = Path(__file__).resolve().parent.parent
 SCENES_LO, SCENES_HI = 28, 42
-WORDS_LO, WORDS_HI = 280, 360
+WORDS_LO, WORDS_HI = 320, 400      # was 280 to 360: stories inside that range still ran 57 to 70 s with the real narrator (floor is 90 s)
+SEC_LO, SEC_HI = 96.0, 170.0       # real narration length the writer must reach (the render refuses anything outside 90 to 210 s)
 SCENE_WORDS_MAX = 14
 VOICE = "thunder"
 PALETTE = "teal"
@@ -248,6 +249,32 @@ def topic_problems(spec, number):
     return bad
 
 
+def runtime_problems(script, log=print):
+    """Narrate the story with the real channel voice (the same call the render makes, cached for it) and check the length.
+    Word counts alone let 57 to 70 s stories through, and the render then failed the daily run."""
+    try:
+        import copy
+        from . import render as R
+        sc = copy.deepcopy(script)
+        scenes = sc["scenes"]
+        R.make_narration(sc, scenes, ROOT / "output" / sc["slug"] / "narration", False)
+        total = R.plan_timing(scenes)
+    except Exception as e:                      # never block on a measuring problem: the render still has its own gate
+        log(f"(could not measure the narration length here: {e})")
+        return [], None
+    words = sum(len(str(x.get("narration", "")).split()) for x in scenes)
+    rate = words / total if total else 3.2
+    log(f"Real narration length: {total:.1f} s ({words} words, {len(scenes)} scenes).")
+    if SEC_LO <= total <= SEC_HI:
+        return [], total
+    if total < SEC_LO:
+        n = int(round((SEC_LO + 8 - total) * rate))
+        return [f"read aloud with the real narrator the story runs only {total:.0f} s; it must run {SEC_LO:.0f} to {SEC_HI:.0f} s. Add about {n} more words "
+                f"(longer escalation, one more failed attempt, a slower reveal); keep every scene one sentence of 3 to {SCENE_WORDS_MAX} words and stay within {SCENES_LO} to {SCENES_HI} scenes."], total
+    n = int(round((total - SEC_HI + 8) * rate))
+    return [f"read aloud with the real narrator the story runs {total:.0f} s; it must run {SEC_LO:.0f} to {SEC_HI:.0f} s. Cut about {n} words."], total
+
+
 def write(idea=None, log=print, tries=4):
     sys.path.insert(0, str(ROOT))
     import random
@@ -278,9 +305,12 @@ def write(idea=None, log=print, tries=4):
             last_bad = topic_problems(spec, number)
         if not last_bad:
             spec = punch_up(G, spec, log, None if idea else number)
-            name = save(compile_parable(spec, number))
-            log(f"Queued {name}")
-            return [name]
+            script = compile_parable(spec, number)
+            last_bad, _secs = runtime_problems(script, log)
+            if not last_bad:
+                name = save(script)
+                log(f"Queued {name}")
+                return [name]
         log("Rewrite needed: " + " | ".join(last_bad[:4]))
         msgs += [{"role": "assistant", "content": json.dumps(spec)[:6000]},
                  {"role": "user", "content": "Fix these problems and reply with the whole JSON object again:\n- " + "\n- ".join(last_bad[:12])}]
