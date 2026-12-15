@@ -1,0 +1,827 @@
+{
+ "engine": "puppet",
+ "look": "noir",
+ "slug": "056-the-scarecrow-who-quit",
+ "title": "The Scarecrow Who Quit",
+ "short_title": "The Scarecrow Who Quit",
+ "series_part": {
+  "story": "The Scarecrow Who Quit",
+  "part": 1,
+  "of": 1
+ },
+ "thumbnail_scene": 3,
+ "thumbnail_hook": "I RESIGN",
+ "voice": {
+  "kokoro": "tidal",
+  "profile": "thunder"
+ },
+ "theme": "nursery",
+ "genre": "comic",
+ "palette": "teal",
+ "scenes": [
+  {
+   "narration": "Listen! A scarecrow stood in the middle of a farmer's wide field.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "stand"
+     },
+     {
+      "k": "hill",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "scarecrow"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "His job was simple. Scare the crows. Every single day.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "point"
+     },
+     {
+      "k": "bird",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "simple"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "For ten long years, he never moved a single stick.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "single"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Then came the first morning of harvest.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "sun",
+      "x": 0.5,
+      "s": 1.4
+     }
+    ],
+    "key": [
+     "morning"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The scarecrow cleared his throat, which was made of straw.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "talk"
+     }
+    ],
+    "key": [
+     "scarecrow"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "I quit, he announced. Nobody is scared of me!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "point"
+     }
+    ],
+    "key": [
+     "announced"
+    ],
+    "cam": "push",
+    "card": {
+     "kind": "big",
+     "text": "I QUIT",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "A crow landed right on his hat, and made itself at home.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "bird",
+      "x": 0.4
+     },
+     {
+      "k": "man",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "landed"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "It pecked his nose. It pecked his button. It yawned.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "bird",
+      "x": 0.4
+     },
+     {
+      "k": "man",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "pecked"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The farmer ran out, waving his arms.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "run"
+     },
+     {
+      "k": "man",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "farmer"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Please! The harvest is today! The crows will eat everything!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.4,
+      "act": "cower"
+     }
+    ],
+    "key": [
+     "everything"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The scarecrow folded his straw arms and looked away, sulking.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "scarecrow"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Not unless you listen to me first, he said, stiffly.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "talk"
+     }
+    ],
+    "key": [
+     "stiffly"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Listen to what? asked the farmer.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.4,
+      "act": "talk"
+     }
+    ],
+    "key": [
+     "listen"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Every crow knows I am stuffed. Nothing frightens them, not even me.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "slump"
+     },
+     {
+      "k": "bird",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "frightens"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Then the farmer made a plan, a clever one.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "point"
+     }
+    ],
+    "key": [
+     "farmer"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "She climbed the post and took his place.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.4,
+      "act": "climb"
+     },
+     {
+      "k": "ladder",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "climbed"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "She spread her arms wide, and roared.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "spread"
+    ],
+    "cam": "hold",
+    "card": {
+     "kind": "big",
+     "text": "ROAR",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The crows looked up. They tilted their heads, politely curious.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "bird",
+      "x": 0.3
+     },
+     {
+      "k": "bird",
+      "x": 0.6
+     },
+     {
+      "k": "woman",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "politely"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The farmer roared louder. Nothing happened!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "happened"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "A crow landed on her shoulder, curious.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "bird",
+      "x": 0.4
+     },
+     {
+      "k": "woman",
+      "x": 0.6
+     }
+    ],
+    "key": [
+     "shoulder"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Then she did the one thing she knew. She sang.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "talk"
+     },
+     {
+      "k": "heart",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "thing"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "She sang badly, and loud, and proud.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "cheer"
+     },
+     {
+      "k": "star",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "badly"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The crows screamed and flew in every direction!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "bird",
+      "x": 0.3,
+      "act": "run"
+     },
+     {
+      "k": "bird",
+      "x": 0.6,
+      "act": "run"
+     },
+     {
+      "k": "bird",
+      "x": 0.85,
+      "act": "run"
+     }
+    ],
+    "key": [
+     "direction"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The scarecrow stared, wide-eyed, from his post.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "scarecrow"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "She scared them better than I ever did, he said.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "talk"
+     }
+    ],
+    "key": [
+     "scared"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Show me how, said the scarecrow, humbly.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "reach"
+     },
+     {
+      "k": "woman",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "scarecrow"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "So she taught him to sing, flat as a board.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "talk"
+     },
+     {
+      "k": "man",
+      "x": 0.7,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "taught"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He practised all afternoon, and sounded absolutely dreadful.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "cheer"
+     },
+     {
+      "k": "bird",
+      "x": 0.85
+     }
+    ],
+    "key": [
+     "absolutely"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "By evening, every crow had left the field, flapping and complaining.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "hill",
+      "x": 0.5
+     },
+     {
+      "k": "sun",
+      "x": 0.85
+     }
+    ],
+    "key": [
+     "complaining"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The harvest was saved. Every last crop was safe.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "tree",
+      "x": 0.3
+     },
+     {
+      "k": "tree",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "harvest"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The farmer wept with joy and hugged him.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "cheer"
+     },
+     {
+      "k": "man",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "farmer"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "It was a good harvest. Maybe the best one yet.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "tree",
+      "x": 0.3
+     },
+     {
+      "k": "tree",
+      "x": 0.7
+     },
+     {
+      "k": "sun",
+      "x": 0.85
+     }
+    ],
+    "key": [
+     "harvest"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The next morning, the scarecrow sang again.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "scarecrow"
+    ],
+    "cam": "left",
+    "card": {
+     "kind": "big",
+     "text": "SING",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "And a single crow landed on his hat.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "bird",
+      "x": 0.4
+     },
+     {
+      "k": "man",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "single"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "It sat there, quiet and still, and listened to him sing.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "bird",
+      "x": 0.5
+     },
+     {
+      "k": "man",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "listened"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He never scared that one crow away again, not ever.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "stand"
+     },
+     {
+      "k": "bird",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "scared"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "And the farm had its first guard, with a friend.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "cheer"
+     },
+     {
+      "k": "bird",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "friend"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  }
+ ],
+ "youtube": {
+  "title": "The Scarecrow Who Quit",
+  "description": "The scarecrow quits on the first day of harvest, and the farmer must scare the crows himself.",
+  "tags": [
+   "story",
+   "funny story",
+   "farm",
+   "scarecrow",
+   "harvest",
+   "comedy",
+   "animated story",
+   "storytelling"
+  ],
+  "pinned_comment": "What job would you quit mid-season if you could?"
+ },
+ "tiktok": {
+  "caption": "What job would you quit mid-season if you could?",
+  "hashtags": [
+   "#story",
+   "#funnystory",
+   "#farm",
+   "#animatedstory",
+   "#tidalfolio"
+  ]
+ }
+}

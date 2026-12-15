@@ -1,0 +1,724 @@
+{
+ "title": "The Dog That Truly Ate the Homework",
+ "genre": "comic",
+ "hook": "NOBODY BELIEVES THE DOG",
+ "description": "For once, the dog really did eat the homework. Proving it takes the whole classroom.",
+ "tags": [
+  "story",
+  "funny story",
+  "school",
+  "homework",
+  "dog",
+  "comedy",
+  "animated story",
+  "storytelling"
+ ],
+ "hashtags": [
+  "#story",
+  "#funnystory",
+  "#school",
+  "#animatedstory"
+ ],
+ "pinned_comment": "What is the most unbelievable true excuse you ever gave?",
+ "scenes": [
+  {
+   "narration": "Listen! A schoolkid finished her homework.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "kid",
+     "x": 0.3,
+     "act": "cheer"
+    },
+    {
+     "k": "book",
+     "x": 0.7
+    }
+   ],
+   "card": null,
+   "key": [
+    "schoolkid"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "Perfect pages. Not one blot. Not one crossing out. Not one mistake.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "book",
+     "x": 0.5,
+     "s": 1.3
+    }
+   ],
+   "card": null,
+   "key": [
+    "crossing"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "She set it on the table and went to bed.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "table",
+     "x": 0.4
+    },
+    {
+     "k": "bed",
+     "x": 0.8,
+     "at": "@bed"
+    }
+   ],
+   "card": null,
+   "key": [
+    "table"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "In the dark of night, the dog crept in on tiptoe.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "dog",
+     "x": 0.4,
+     "at": "@dog"
+    },
+    {
+     "k": "moon",
+     "x": 0.8
+    }
+   ],
+   "card": null,
+   "key": [
+    "tiptoe"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "Crunch, crunch, crunch! Every single page was gone.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "dog",
+     "x": 0.4
+    },
+    {
+     "k": "table",
+     "x": 0.7
+    }
+   ],
+   "card": {
+    "kind": "big",
+    "text": "CRUNCH",
+    "size": 150
+   },
+   "key": [
+    "crunch"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "Morning came. The kid gasped. Only crumbs remained!",
+   "set": "office",
+   "cast": [
+    {
+     "k": "kid",
+     "x": 0.3,
+     "act": "cower"
+    },
+    {
+     "k": "loaf",
+     "x": 0.7,
+     "at": "@crumbs"
+    }
+   ],
+   "card": null,
+   "key": [
+    "remained"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "She ran to class, clutching a soggy corner.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "kid",
+     "x": 0.3,
+     "act": "run"
+    },
+    {
+     "k": "book",
+     "x": 0.75
+    }
+   ],
+   "card": null,
+   "key": [
+    "clutching"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "The dog ate my homework, she told the teacher.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "kid",
+     "x": 0.3,
+     "act": "talk"
+    },
+    {
+     "k": "man",
+     "x": 0.6,
+     "act": "stand"
+    },
+    {
+     "k": "dog",
+     "x": 0.85,
+     "at": "@dog"
+    }
+   ],
+   "card": null,
+   "key": [
+    "homework"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "The teacher folded his arms and said, sure, and I am a clown.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.6,
+     "act": "stand"
+    }
+   ],
+   "card": null,
+   "key": [
+    "teacher"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "It is true! she cried. Truly, honestly, deeply true!",
+   "set": "office",
+   "cast": [
+    {
+     "k": "kid",
+     "x": 0.5,
+     "act": "point"
+    }
+   ],
+   "card": null,
+   "key": [
+    "honestly"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "Every kid in class rolled their eyes.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.5,
+     "n": 7
+    },
+    {
+     "k": "eye",
+     "x": 0.85,
+     "at": "@eyes"
+    }
+   ],
+   "card": null,
+   "key": [
+    "rolled"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "Somebody snorted. Somebody snickered. Somebody barked, just to be funny.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.5,
+     "n": 8,
+     "act": "cheer"
+    }
+   ],
+   "card": null,
+   "key": [
+    "snickered"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "Bring the dog, said the teacher. Prove it.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.4,
+     "act": "point"
+    },
+    {
+     "k": "dog",
+     "x": 0.8,
+     "at": "@dog"
+    }
+   ],
+   "card": null,
+   "key": [
+    "teacher"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "So she ran home and fetched him, panting.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "kid",
+     "x": 0.3,
+     "act": "run"
+    },
+    {
+     "k": "dog",
+     "x": 0.7,
+     "act": "run"
+    }
+   ],
+   "card": null,
+   "key": [
+    "fetched"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "The dog sat in the classroom, looking proud and very sleepy.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "dog",
+     "x": 0.5
+    },
+    {
+     "k": "crowd",
+     "x": 0.8,
+     "n": 4
+    }
+   ],
+   "card": null,
+   "key": [
+    "classroom"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "First test! The teacher held up a page.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "act": "reach"
+    },
+    {
+     "k": "book",
+     "x": 0.7
+    }
+   ],
+   "card": null,
+   "key": [
+    "teacher"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "Does the dog like paper? he asked, with a smirk.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.4,
+     "act": "talk"
+    },
+    {
+     "k": "dog",
+     "x": 0.7,
+     "at": "@dog"
+    }
+   ],
+   "card": null,
+   "key": [
+    "paper"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "The dog sniffed the page and walked away.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "dog",
+     "x": 0.5,
+     "act": "run"
+    }
+   ],
+   "card": null,
+   "key": [
+    "sniffed"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "See? said the teacher. He does not like paper.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.5,
+     "act": "point"
+    }
+   ],
+   "card": null,
+   "key": [
+    "teacher"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "Second test! The teacher held up a different page.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "act": "reach"
+    },
+    {
+     "k": "book",
+     "x": 0.7
+    }
+   ],
+   "card": null,
+   "key": [
+    "different"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "The dog yawned, rolled over, and went straight to sleep.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "dog",
+     "x": 0.5,
+     "act": "slump"
+    }
+   ],
+   "card": null,
+   "key": [
+    "straight"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "The kids giggled loudly. The poor kid wept.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.7,
+     "n": 7,
+     "act": "cheer"
+    },
+    {
+     "k": "kid",
+     "x": 0.25,
+     "act": "slump"
+    }
+   ],
+   "card": null,
+   "key": [
+    "giggled"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "Then the dog sat up, looking sick.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "dog",
+     "x": 0.5,
+     "act": "cower"
+    }
+   ],
+   "card": null,
+   "key": [
+    "looking"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "He coughed once. He coughed twice.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "dog",
+     "x": 0.5,
+     "act": "cower"
+    }
+   ],
+   "card": {
+    "kind": "big",
+    "text": "COUGH",
+    "size": 150
+   },
+   "key": [
+    "coughed"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "Out came a perfect ball of paper!",
+   "set": "office",
+   "cast": [
+    {
+     "k": "dog",
+     "x": 0.4
+    },
+    {
+     "k": "book",
+     "x": 0.7,
+     "s": 1.2
+    }
+   ],
+   "card": null,
+   "key": [
+    "perfect"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "The kid unrolled it, page by page.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "kid",
+     "x": 0.3,
+     "act": "reach"
+    },
+    {
+     "k": "book",
+     "x": 0.7
+    }
+   ],
+   "card": null,
+   "key": [
+    "unrolled"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "It was soggy and smelly, but every sum was there.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "book",
+     "x": 0.5,
+     "s": 1.5
+    }
+   ],
+   "card": null,
+   "key": [
+    "smelly"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "Even the long division. Even the tricky one with the fractions.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "book",
+     "x": 0.5,
+     "s": 1.3
+    }
+   ],
+   "card": null,
+   "key": [
+    "fractions"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "The teacher read it slowly, then scratched his head.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.4,
+     "act": "lean"
+    },
+    {
+     "k": "book",
+     "x": 0.75
+    }
+   ],
+   "card": null,
+   "key": [
+    "scratched"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "Every answer was right. Even the hard one!",
+   "set": "office",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.5,
+     "act": "cheer"
+    }
+   ],
+   "card": null,
+   "key": [
+    "answer"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "The classroom burst into cheers for the dog, and the dog bowed.",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.5,
+     "n": 9,
+     "act": "cheer"
+    },
+    {
+     "k": "dog",
+     "x": 0.2,
+     "at": "@dog"
+    }
+   ],
+   "card": null,
+   "key": [
+    "classroom"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "The teacher gave the kid full marks.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "act": "talk"
+    },
+    {
+     "k": "kid",
+     "x": 0.7,
+     "act": "cheer"
+    }
+   ],
+   "card": null,
+   "key": [
+    "teacher"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "And he gave the dog a gold star.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "act": "reach"
+    },
+    {
+     "k": "star",
+     "x": 0.7,
+     "at": "@star"
+    },
+    {
+     "k": "dog",
+     "x": 0.9,
+     "at": "@dog"
+    }
+   ],
+   "card": null,
+   "key": [
+    "gave"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "The next day, the kid handed in homework early, with a salute.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "kid",
+     "x": 0.3,
+     "act": "reach"
+    },
+    {
+     "k": "man",
+     "x": 0.7
+    }
+   ],
+   "card": null,
+   "key": [
+    "homework"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "The dog handed in nothing. He ate the star.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "dog",
+     "x": 0.5
+    },
+    {
+     "k": "star",
+     "x": 0.3,
+     "at": "@star"
+    }
+   ],
+   "card": null,
+   "key": [
+    "nothing"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "But the teacher did not mind a bit.",
+   "set": "office",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.5,
+     "act": "stand"
+    }
+   ],
+   "card": null,
+   "key": [
+    "teacher"
+   ],
+   "cam": "push"
+  }
+ ],
+ "needs_time": false
+}

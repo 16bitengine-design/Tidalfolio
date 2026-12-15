@@ -1,0 +1,887 @@
+{
+ "engine": "puppet",
+ "look": "noir",
+ "slug": "053-the-conductor-who-never-left-the-platform",
+ "title": "The Conductor Who Never Left the Platform",
+ "short_title": "The Conductor Who Never Left the Platform",
+ "series_part": {
+  "story": "The Conductor Who Never Left the Platform",
+  "part": 1,
+  "of": 1
+ },
+ "thumbnail_scene": 3,
+ "thumbnail_hook": "ALL ABOARD, NEVER ME",
+ "voice": {
+  "kokoro": "tidal",
+  "profile": "thunder"
+ },
+ "theme": "nursery",
+ "genre": "drama",
+ "palette": "teal",
+ "scenes": [
+  {
+   "narration": "Listen! A conductor worked at a tiny station.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "stand"
+     },
+     {
+      "k": "clock",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "conductor"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "For thirty years, he punched every ticket.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "reach"
+     },
+     {
+      "k": "letter",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "punched"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "And in thirty years, he never rode the train.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "thirty"
+    ],
+    "cam": "left",
+    "card": {
+     "kind": "big",
+     "text": "NEVER RODE",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Each morning the train hissed in, loud and proud, and the whole platform shook.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.7,
+      "n": 5
+     },
+     {
+      "k": "clock",
+      "x": 0.3
+     }
+    ],
+    "key": [
+     "platform"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Tickets, please! he called, bright as a bell.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "cheer"
+     },
+     {
+      "k": "bell",
+      "x": 0.75,
+      "at": "@bell"
+     }
+    ],
+    "key": [
+     "tickets"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Passengers rushed past, never looking at his face.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.65,
+      "n": 7,
+      "act": "run"
+     },
+     {
+      "k": "man",
+      "x": 0.25
+     }
+    ],
+    "key": [
+     "passengers"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Each ticket got one tiny punch, shaped like a heart.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "reach"
+     },
+     {
+      "k": "heart",
+      "x": 0.75,
+      "at": "@heart"
+     }
+    ],
+    "key": [
+     "ticket"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Nobody noticed. Nobody ever looked down at their own ticket.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "noticed"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Every night he sat alone, gazing at the track.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "slump"
+     },
+     {
+      "k": "moon",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "gazing"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Somewhere out there, he whispered, is the sea, and I will never see it.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "point"
+     },
+     {
+      "k": "star",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "somewhere"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "One foggy morning, the train came in late.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "cloud",
+      "x": 0.5,
+      "s": 1.4
+     },
+     {
+      "k": "clock",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "morning"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The whistle shrieked. The doors began to close.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.7,
+      "n": 6,
+      "act": "run"
+     },
+     {
+      "k": "door",
+      "x": 0.3
+     }
+    ],
+    "key": [
+     "shrieked"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "A kid dropped her ticket right at his feet, and did not notice.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.7,
+      "act": "cower"
+     },
+     {
+      "k": "letter",
+      "x": 0.45
+     },
+     {
+      "k": "man",
+      "x": 0.25
+     }
+    ],
+    "key": [
+     "dropped"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He grabbed it and ran after the train!",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "run"
+     },
+     {
+      "k": "kid",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "grabbed"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Wait! Your ticket! he shouted, waving it high.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "run"
+     },
+     {
+      "k": "letter",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "shouted"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The train rolled forward. He ran faster!",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "run"
+     }
+    ],
+    "key": [
+     "forward"
+    ],
+    "cam": "push",
+    "card": {
+     "kind": "big",
+     "text": "FASTER",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "A hand reached out and pulled him aboard.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "reach"
+     },
+     {
+      "k": "woman",
+      "x": 0.7,
+      "act": "reach"
+     }
+    ],
+    "key": [
+     "reached"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The doors shut with a thud. The station slid away behind him.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "door",
+      "x": 0.5
+     },
+     {
+      "k": "hill",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "station"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The conductor stared out of the window, stunned.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "stand"
+     },
+     {
+      "k": "window",
+      "x": 0.7,
+      "at": "@window"
+     }
+    ],
+    "key": [
+     "conductor"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Hills rolled by, rivers flashed, and the birds seemed to wave.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "hill",
+      "x": 0.3
+     },
+     {
+      "k": "bird",
+      "x": 0.6,
+      "at": "@birds"
+     },
+     {
+      "k": "boat",
+      "x": 0.85
+     }
+    ],
+    "key": [
+     "flashed"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He rode all day, nose pressed to the cold glass, never blinking.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "lean"
+     },
+     {
+      "k": "window",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "blinking"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "At last, the train stopped by the sea!",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "boat",
+      "x": 0.3
+     },
+     {
+      "k": "boat",
+      "x": 0.6
+     },
+     {
+      "k": "sun",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "stopped"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He stepped onto the platform, shaking with joy.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "cheer"
+     },
+     {
+      "k": "crowd",
+      "x": 0.8,
+      "n": 4
+     }
+    ],
+    "key": [
+     "platform"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "A crowd waited there, holding something up.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.7,
+      "n": 8,
+      "act": "reach"
+     }
+    ],
+    "key": [
+     "something"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "They held a thousand tickets, each with a heart.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.5,
+      "n": 8
+     },
+     {
+      "k": "letter",
+      "x": 0.8
+     },
+     {
+      "k": "heart",
+      "x": 0.25,
+      "at": "@heart"
+     }
+    ],
+    "key": [
+     "thousand"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "We saved every one, said an old woman.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.7,
+      "act": "talk"
+     },
+     {
+      "k": "heart",
+      "x": 0.3
+     }
+    ],
+    "key": [
+     "saved"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Whoever punches these, we said, loves the journey.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.6,
+      "act": "talk"
+     },
+     {
+      "k": "crowd",
+      "x": 0.3,
+      "n": 4
+     }
+    ],
+    "key": [
+     "whoever"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Each of us found the heart, and smiled.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.5,
+      "n": 7,
+      "act": "cheer"
+     },
+     {
+      "k": "heart",
+      "x": 0.85,
+      "at": "@heart"
+     }
+    ],
+    "key": [
+     "smiled"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He had been riding with every one of them!",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "riding"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The conductor wept, and the crowd cheered.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "slump"
+     },
+     {
+      "k": "crowd",
+      "x": 0.7,
+      "n": 9,
+      "act": "cheer",
+      "at": "@crowd"
+     }
+    ],
+    "key": [
+     "conductor"
+    ],
+    "cam": "right",
+    "card": {
+     "kind": "big",
+     "text": "CHEER",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "They carried him down to the water.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.5,
+      "n": 6,
+      "act": "run"
+     },
+     {
+      "k": "man",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "carried"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He kicked off his boots and dipped his toes into the sea, laughing.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "cheer"
+     },
+     {
+      "k": "fish",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "laughing"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "That night, the train brought him home again.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "stand"
+     },
+     {
+      "k": "moon",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "brought"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Next morning, he stood on his platform, smiling.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "stand"
+     },
+     {
+      "k": "clock",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "platform"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Tickets, please! he called, bright as ever.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "cheer"
+     },
+     {
+      "k": "bell",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "tickets"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Now he punches each one a little slower, with a little more care.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "reach"
+     },
+     {
+      "k": "heart",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "punches"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "And passengers, at last, look down and grin.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.5,
+      "n": 6,
+      "act": "cheer"
+     },
+     {
+      "k": "heart",
+      "x": 0.2
+     }
+    ],
+    "key": [
+     "passengers"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  }
+ ],
+ "youtube": {
+  "title": "The Conductor Who Never Left the Platform",
+  "description": "For thirty years a conductor punched every ticket in the shape of a heart and never once rode the train.",
+  "tags": [
+   "story",
+   "drama",
+   "train",
+   "station",
+   "conductor",
+   "animated story",
+   "storytelling"
+  ],
+  "pinned_comment": "What small thing have you done for years that someone far away still keeps?"
+ },
+ "tiktok": {
+  "caption": "What small thing have you done for years that someone far away still keeps?",
+  "hashtags": [
+   "#story",
+   "#drama",
+   "#train",
+   "#animatedstory",
+   "#tidalfolio"
+  ]
+ }
+}

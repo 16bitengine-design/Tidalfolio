@@ -28,3 +28,9 @@
 050-the-compass-that-pointed-at-someone.json
 051-the-judge-who-could-not-taste.json
 052-the-lighthouse-keeper-who-feared-the-sea.json
+053-the-conductor-who-never-left-the-platform.json
+054-the-dog-that-truly-ate-the-homework.json
+055-the-book-that-came-back-after-a-hundred-years.json
+056-the-scarecrow-who-quit.json
+057-the-forecaster-who-was-always-wrong.json
+058-the-clock-tower-that-rang-thirteen.json

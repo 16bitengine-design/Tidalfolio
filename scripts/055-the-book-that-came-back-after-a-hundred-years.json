@@ -1,0 +1,798 @@
+{
+ "engine": "puppet",
+ "look": "noir",
+ "slug": "055-the-book-that-came-back-after-a-hundred-years",
+ "title": "The Book That Came Back After a Hundred Years",
+ "short_title": "The Book That Came Back After a Hundred Years",
+ "series_part": {
+  "story": "The Book That Came Back After a Hundred Years",
+  "part": 1,
+  "of": 1
+ },
+ "thumbnail_scene": 3,
+ "thumbnail_hook": "A HUNDRED YEARS LATE",
+ "voice": {
+  "kokoro": "tidal",
+  "profile": "thunder"
+ },
+ "theme": "nursery",
+ "genre": "comic",
+ "palette": "teal",
+ "scenes": [
+  {
+   "narration": "Listen! A librarian ruled her library with iron rules and a sharp pencil.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "stand"
+     },
+     {
+      "k": "book",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "librarian"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Rule one! Silence. Rule two! Silence. Rule three? Fines.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "point"
+     }
+    ],
+    "key": [
+     "silence"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Late books cost one coin a day. No exceptions, no excuses, no mercy.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "coin",
+      "x": 0.3,
+      "at": "@coin"
+     },
+     {
+      "k": "book",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "exceptions"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "One midnight, the heavy library door creaked slowly open.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "door",
+      "x": 0.5,
+      "s": 1.2,
+      "at": "@door"
+     },
+     {
+      "k": "moon",
+      "x": 0.85
+     }
+    ],
+    "key": [
+     "midnight"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "No footsteps came. Only a cold draft.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "door",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "footsteps"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "A ghost floated in, holding a very dusty, very old book.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.4
+     },
+     {
+      "k": "book",
+      "x": 0.7,
+      "at": "@book"
+     }
+    ],
+    "key": [
+     "floated"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The librarian looked up. She did not scream.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.7,
+      "act": "stand"
+     },
+     {
+      "k": "ghost",
+      "x": 0.3
+     }
+    ],
+    "key": [
+     "librarian"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "She stamped her foot and shushed him, loudly!",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.6,
+      "act": "point"
+     }
+    ],
+    "key": [
+     "stamped"
+    ],
+    "cam": "left",
+    "card": {
+     "kind": "big",
+     "text": "SHH",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The ghost whispered, I am here to return this.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.3,
+      "act": "talk",
+      "at": "@ghost"
+     },
+     {
+      "k": "book",
+      "x": 0.6
+     }
+    ],
+    "key": [
+     "whispered"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "She opened the cover and checked the date.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.4,
+      "act": "lean"
+     },
+     {
+      "k": "book",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "checked"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "It was due exactly a hundred years ago!",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "book",
+      "x": 0.5,
+      "s": 1.5
+     }
+    ],
+    "key": [
+     "exactly"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "A hundred years! she gasped. That is a fine!",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "cower"
+     }
+    ],
+    "key": [
+     "hundred"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The ghost shrank. I did not mean to be late. I got lost.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.5,
+      "act": "cower"
+     }
+    ],
+    "key": [
+     "shrank"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "One coin a day, she said, tapping her pencil.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "point"
+     },
+     {
+      "k": "coin",
+      "x": 0.75,
+      "at": "@coin"
+     }
+    ],
+    "key": [
+     "tapping"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "That makes thirty-six thousand five hundred coins!",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "coin",
+      "x": 0.3,
+      "s": 1.4
+     },
+     {
+      "k": "coin",
+      "x": 0.6
+     },
+     {
+      "k": "coin",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "thirtysix"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The ghost looked inside his pocket. Empty!",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.5,
+      "act": "lean"
+     }
+    ],
+    "key": [
+     "looked"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Then I will work it off, he said.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.4,
+      "act": "talk"
+     }
+    ],
+    "key": [
+     "will"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "She handed him a feather duster, sternly.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "reach"
+     },
+     {
+      "k": "ghost",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "feather"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He floated up and dusted the highest shelf.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.5,
+      "act": "reach"
+     },
+     {
+      "k": "ladder",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "floated"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Under every shelf, he found a lost sock, and a lost glove.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.4,
+      "act": "reach"
+     }
+    ],
+    "key": [
+     "every"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He dusted every shelf, every night, for a whole long week.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.5,
+      "act": "reach"
+     },
+     {
+      "k": "book",
+      "x": 0.2
+     }
+    ],
+    "key": [
+     "dusted"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Dust flew everywhere. He sneezed, though he had no nose.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.5,
+      "act": "cower"
+     }
+    ],
+    "key": [
+     "everywhere"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "On the eighth night, he finally finished.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.5,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "finished"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The librarian counted. Then she counted again.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.4,
+      "act": "lean"
+     },
+     {
+      "k": "coin",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "librarian"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Your fine is paid in full, she said, quite stiffly.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "point"
+     }
+    ],
+    "key": [
+     "stiffly"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The ghost gasped. Then he saw a shelf.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.3,
+      "act": "reach",
+      "at": "@ghost"
+     },
+     {
+      "k": "book",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "gasped"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "May I borrow something? he asked, shaking.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.3,
+      "act": "talk"
+     }
+    ],
+    "key": [
+     "something"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "She stamped a card and handed him a book.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.3,
+      "act": "reach"
+     },
+     {
+      "k": "ghost",
+      "x": 0.7
+     },
+     {
+      "k": "book",
+      "x": 0.5,
+      "at": "@book"
+     }
+    ],
+    "key": [
+     "stamped"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Return it in two weeks, she warned.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "point"
+     },
+     {
+      "k": "clock",
+      "x": 0.85
+     }
+    ],
+    "key": [
+     "return"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The ghost nodded and floated off, holding the book tight to his chest.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.4,
+      "act": "run"
+     },
+     {
+      "k": "book",
+      "x": 0.8,
+      "at": "@book"
+     }
+    ],
+    "key": [
+     "floated"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Two weeks passed. At midnight, the door creaked open.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "door",
+      "x": 0.5,
+      "at": "@door"
+     },
+     {
+      "k": "moon",
+      "x": 0.85
+     }
+    ],
+    "key": [
+     "midnight"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The ghost floated in, early, with a deep and polite bow.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.3,
+      "act": "cheer",
+      "at": "@ghost"
+     },
+     {
+      "k": "book",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "floated"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Not one day late, said the librarian.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.6,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "librarian"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He came every fortnight, silent as a mouse.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.4
+     },
+     {
+      "k": "book",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "fortnight"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He became the best reader in the whole library.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.3,
+      "act": "stand"
+     },
+     {
+      "k": "book",
+      "x": 0.5
+     }
+    ],
+    "key": [
+     "library"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "And the quietest reader of all. Even she admitted that.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "woman",
+      "x": 0.5,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "quietest"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  }
+ ],
+ "youtube": {
+  "title": "The Book That Came Back After a Hundred Years",
+  "description": "A ghost returns a library book a hundred years overdue, and the librarian is determined to collect the fine.",
+  "tags": [
+   "story",
+   "funny story",
+   "library",
+   "ghost",
+   "book",
+   "comedy",
+   "animated story",
+   "storytelling"
+  ],
+  "pinned_comment": "What is the longest you ever kept a library book?"
+ },
+ "tiktok": {
+  "caption": "What is the longest you ever kept a library book?",
+  "hashtags": [
+   "#story",
+   "#funnystory",
+   "#library",
+   "#animatedstory",
+   "#tidalfolio"
+  ]
+ }
+}

@@ -1,0 +1,788 @@
+{
+ "title": "The Conductor Who Never Left the Platform",
+ "genre": "drama",
+ "hook": "ALL ABOARD, NEVER ME",
+ "description": "For thirty years a conductor punched every ticket in the shape of a heart and never once rode the train.",
+ "tags": [
+  "story",
+  "drama",
+  "train",
+  "station",
+  "conductor",
+  "animated story",
+  "storytelling"
+ ],
+ "hashtags": [
+  "#story",
+  "#drama",
+  "#train",
+  "#animatedstory"
+ ],
+ "pinned_comment": "What small thing have you done for years that someone far away still keeps?",
+ "scenes": [
+  {
+   "narration": "Listen! A conductor worked at a tiny station.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "act": "stand"
+    },
+    {
+     "k": "clock",
+     "x": 0.75
+    }
+   ],
+   "card": null,
+   "key": [
+    "conductor"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "For thirty years, he punched every ticket.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.4,
+     "act": "reach"
+    },
+    {
+     "k": "letter",
+     "x": 0.75
+    }
+   ],
+   "card": null,
+   "key": [
+    "punched"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "And in thirty years, he never rode the train.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.5,
+     "act": "slump"
+    }
+   ],
+   "card": {
+    "kind": "big",
+    "text": "NEVER RODE",
+    "size": 150
+   },
+   "key": [
+    "thirty"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "Each morning the train hissed in, loud and proud, and the whole platform shook.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.7,
+     "n": 5
+    },
+    {
+     "k": "clock",
+     "x": 0.3
+    }
+   ],
+   "card": null,
+   "key": [
+    "platform"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "Tickets, please! he called, bright as a bell.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "act": "cheer"
+    },
+    {
+     "k": "bell",
+     "x": 0.75,
+     "at": "@bell"
+    }
+   ],
+   "card": null,
+   "key": [
+    "tickets"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "Passengers rushed past, never looking at his face.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.65,
+     "n": 7,
+     "act": "run"
+    },
+    {
+     "k": "man",
+     "x": 0.25
+    }
+   ],
+   "card": null,
+   "key": [
+    "passengers"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "Each ticket got one tiny punch, shaped like a heart.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.4,
+     "act": "reach"
+    },
+    {
+     "k": "heart",
+     "x": 0.75,
+     "at": "@heart"
+    }
+   ],
+   "card": null,
+   "key": [
+    "ticket"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "Nobody noticed. Nobody ever looked down at their own ticket.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.5,
+     "act": "slump"
+    }
+   ],
+   "card": null,
+   "key": [
+    "noticed"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "Every night he sat alone, gazing at the track.",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "act": "slump"
+    },
+    {
+     "k": "moon",
+     "x": 0.75
+    }
+   ],
+   "card": null,
+   "key": [
+    "gazing"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "Somewhere out there, he whispered, is the sea, and I will never see it.",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.5,
+     "act": "point"
+    },
+    {
+     "k": "star",
+     "x": 0.8
+    }
+   ],
+   "card": null,
+   "key": [
+    "somewhere"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "One foggy morning, the train came in late.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "cloud",
+     "x": 0.5,
+     "s": 1.4
+    },
+    {
+     "k": "clock",
+     "x": 0.8
+    }
+   ],
+   "card": null,
+   "key": [
+    "morning"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "The whistle shrieked. The doors began to close.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.7,
+     "n": 6,
+     "act": "run"
+    },
+    {
+     "k": "door",
+     "x": 0.3
+    }
+   ],
+   "card": null,
+   "key": [
+    "shrieked"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "A kid dropped her ticket right at his feet, and did not notice.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "kid",
+     "x": 0.7,
+     "act": "cower"
+    },
+    {
+     "k": "letter",
+     "x": 0.45
+    },
+    {
+     "k": "man",
+     "x": 0.25
+    }
+   ],
+   "card": null,
+   "key": [
+    "dropped"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "He grabbed it and ran after the train!",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "act": "run"
+    },
+    {
+     "k": "kid",
+     "x": 0.75
+    }
+   ],
+   "card": null,
+   "key": [
+    "grabbed"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "Wait! Your ticket! he shouted, waving it high.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.4,
+     "act": "run"
+    },
+    {
+     "k": "letter",
+     "x": 0.75
+    }
+   ],
+   "card": null,
+   "key": [
+    "shouted"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "The train rolled forward. He ran faster!",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.5,
+     "act": "run"
+    }
+   ],
+   "card": {
+    "kind": "big",
+    "text": "FASTER",
+    "size": 150
+   },
+   "key": [
+    "forward"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "A hand reached out and pulled him aboard.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.4,
+     "act": "reach"
+    },
+    {
+     "k": "woman",
+     "x": 0.7,
+     "act": "reach"
+    }
+   ],
+   "card": null,
+   "key": [
+    "reached"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "The doors shut with a thud. The station slid away behind him.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "door",
+     "x": 0.5
+    },
+    {
+     "k": "hill",
+     "x": 0.8
+    }
+   ],
+   "card": null,
+   "key": [
+    "station"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "The conductor stared out of the window, stunned.",
+   "set": "void",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.4,
+     "act": "stand"
+    },
+    {
+     "k": "window",
+     "x": 0.7,
+     "at": "@window"
+    }
+   ],
+   "card": null,
+   "key": [
+    "conductor"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "Hills rolled by, rivers flashed, and the birds seemed to wave.",
+   "set": "void",
+   "cast": [
+    {
+     "k": "hill",
+     "x": 0.3
+    },
+    {
+     "k": "bird",
+     "x": 0.6,
+     "at": "@birds"
+    },
+    {
+     "k": "boat",
+     "x": 0.85
+    }
+   ],
+   "card": null,
+   "key": [
+    "flashed"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "He rode all day, nose pressed to the cold glass, never blinking.",
+   "set": "void",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.5,
+     "act": "lean"
+    },
+    {
+     "k": "window",
+     "x": 0.5
+    }
+   ],
+   "card": null,
+   "key": [
+    "blinking"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "At last, the train stopped by the sea!",
+   "set": "void",
+   "cast": [
+    {
+     "k": "boat",
+     "x": 0.3
+    },
+    {
+     "k": "boat",
+     "x": 0.6
+    },
+    {
+     "k": "sun",
+     "x": 0.8
+    }
+   ],
+   "card": null,
+   "key": [
+    "stopped"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "He stepped onto the platform, shaking with joy.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.4,
+     "act": "cheer"
+    },
+    {
+     "k": "crowd",
+     "x": 0.8,
+     "n": 4
+    }
+   ],
+   "card": null,
+   "key": [
+    "platform"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "A crowd waited there, holding something up.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.7,
+     "n": 8,
+     "act": "reach"
+    }
+   ],
+   "card": null,
+   "key": [
+    "something"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "They held a thousand tickets, each with a heart.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.5,
+     "n": 8
+    },
+    {
+     "k": "letter",
+     "x": 0.8
+    },
+    {
+     "k": "heart",
+     "x": 0.25,
+     "at": "@heart"
+    }
+   ],
+   "card": null,
+   "key": [
+    "thousand"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "We saved every one, said an old woman.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.7,
+     "act": "talk"
+    },
+    {
+     "k": "heart",
+     "x": 0.3
+    }
+   ],
+   "card": null,
+   "key": [
+    "saved"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "Whoever punches these, we said, loves the journey.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.6,
+     "act": "talk"
+    },
+    {
+     "k": "crowd",
+     "x": 0.3,
+     "n": 4
+    }
+   ],
+   "card": null,
+   "key": [
+    "whoever"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "Each of us found the heart, and smiled.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.5,
+     "n": 7,
+     "act": "cheer"
+    },
+    {
+     "k": "heart",
+     "x": 0.85,
+     "at": "@heart"
+    }
+   ],
+   "card": null,
+   "key": [
+    "smiled"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "He had been riding with every one of them!",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.5,
+     "act": "cheer"
+    }
+   ],
+   "card": null,
+   "key": [
+    "riding"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "The conductor wept, and the crowd cheered.",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "act": "slump"
+    },
+    {
+     "k": "crowd",
+     "x": 0.7,
+     "n": 9,
+     "act": "cheer",
+     "at": "@crowd"
+    }
+   ],
+   "card": {
+    "kind": "big",
+    "text": "CHEER",
+    "size": 150
+   },
+   "key": [
+    "conductor"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "They carried him down to the water.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.5,
+     "n": 6,
+     "act": "run"
+    },
+    {
+     "k": "man",
+     "x": 0.5
+    }
+   ],
+   "card": null,
+   "key": [
+    "carried"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "He kicked off his boots and dipped his toes into the sea, laughing.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.4,
+     "act": "cheer"
+    },
+    {
+     "k": "fish",
+     "x": 0.75
+    }
+   ],
+   "card": null,
+   "key": [
+    "laughing"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "That night, the train brought him home again.",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "act": "stand"
+    },
+    {
+     "k": "moon",
+     "x": 0.75
+    }
+   ],
+   "card": null,
+   "key": [
+    "brought"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "Next morning, he stood on his platform, smiling.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "act": "stand"
+    },
+    {
+     "k": "clock",
+     "x": 0.75
+    }
+   ],
+   "card": null,
+   "key": [
+    "platform"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "Tickets, please! he called, bright as ever.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "act": "cheer"
+    },
+    {
+     "k": "bell",
+     "x": 0.75
+    }
+   ],
+   "card": null,
+   "key": [
+    "tickets"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "Now he punches each one a little slower, with a little more care.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "act": "reach"
+    },
+    {
+     "k": "heart",
+     "x": 0.75
+    }
+   ],
+   "card": null,
+   "key": [
+    "punches"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "And passengers, at last, look down and grin.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.5,
+     "n": 6,
+     "act": "cheer"
+    },
+    {
+     "k": "heart",
+     "x": 0.2
+    }
+   ],
+   "card": null,
+   "key": [
+    "passengers"
+   ],
+   "cam": "hold"
+  }
+ ],
+ "needs_time": false
+}

@@ -1,0 +1,865 @@
+{
+ "engine": "puppet",
+ "look": "noir",
+ "slug": "057-the-forecaster-who-was-always-wrong",
+ "title": "The Forecaster Who Was Always Wrong",
+ "short_title": "The Forecaster Who Was Always Wrong",
+ "series_part": {
+  "story": "The Forecaster Who Was Always Wrong",
+  "part": 1,
+  "of": 1
+ },
+ "thumbnail_scene": 3,
+ "thumbnail_hook": "THE TOWN READS IT BACKWARDS",
+ "voice": {
+  "kokoro": "tidal",
+  "profile": "thunder"
+ },
+ "theme": "nursery",
+ "genre": "comic",
+ "palette": "teal",
+ "scenes": [
+  {
+   "narration": "Listen! A forecaster read the weather out loud every morning.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "stand"
+     },
+     {
+      "k": "cloud",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "forecaster"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "And every morning, he got it wrong.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "morning"
+    ],
+    "cam": "hold",
+    "card": {
+     "kind": "big",
+     "text": "WRONG",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Sunny! he cried, and thunder shook the sky above him.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "cheer"
+     },
+     {
+      "k": "cloud",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "thunder"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Snow! he cried, and the sun cooked the streets.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "cheer"
+     },
+     {
+      "k": "sun",
+      "x": 0.75,
+      "at": "@sun"
+     }
+    ],
+    "key": [
+     "streets"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The town grumbled, soaked and sweating by turns, day after day.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.6,
+      "n": 8,
+      "act": "cower"
+     }
+    ],
+    "key": [
+     "grumbled"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Fire him! they shouted. He cannot read a cloud!",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.6,
+      "n": 9,
+      "act": "point"
+     },
+     {
+      "k": "man",
+      "x": 0.2
+     },
+     {
+      "k": "cloud",
+      "x": 0.9,
+      "at": "@cloud"
+     }
+    ],
+    "key": [
+     "shouted"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He wept into his hat, but he did not quit.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "wept"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Then a kid noticed something, quietly.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.3,
+      "act": "point"
+     },
+     {
+      "k": "man",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "something"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He is always wrong. Always. In the exact same way.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.4,
+      "act": "talk"
+     }
+    ],
+    "key": [
+     "always"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The crowd went silent. They thought hard.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.5,
+      "n": 7,
+      "act": "lean"
+     }
+    ],
+    "key": [
+     "thought"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "When he says sunny, it storms, said the kid.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.3,
+      "act": "point"
+     },
+     {
+      "k": "cloud",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "storms"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "When he says rain, the sky is bright!",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.3,
+      "act": "point"
+     },
+     {
+      "k": "sun",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "bright"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "So the town read his forecast backwards.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.5,
+      "n": 8,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "backwards"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Sunny, said the man. Umbrellas out, said the crowd!",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.25,
+      "act": "talk"
+     },
+     {
+      "k": "crowd",
+      "x": 0.7,
+      "n": 6,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "umbrellas"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Storm, said the man. Picnic day, said the crowd!",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.25,
+      "act": "talk"
+     },
+     {
+      "k": "crowd",
+      "x": 0.7,
+      "n": 6,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "picnic"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Not once did they get caught in the rain, not once in a year.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.5,
+      "n": 8
+     },
+     {
+      "k": "cloud",
+      "x": 0.85
+     }
+    ],
+    "key": [
+     "caught"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The forecaster became the most trusted man alive.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "forecaster"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He never knew why. Nobody had the heart to tell him.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "stand"
+     },
+     {
+      "k": "heart",
+      "x": 0.8,
+      "at": "@heart"
+     }
+    ],
+    "key": [
+     "nobody"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Then came the morning he woke up, tired.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "slump"
+     },
+     {
+      "k": "bed",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "morning"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He was fed up with being wrong.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "being"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Today, he swore, I will get it right!",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "point"
+     },
+     {
+      "k": "sun",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "today"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He studied the sky, and the wind, and the clouds, for hours.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "lean"
+     },
+     {
+      "k": "cloud",
+      "x": 0.75,
+      "at": "@clouds"
+     }
+    ],
+    "key": [
+     "studied"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Clear skies, he declared. Not a single drop.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "cheer"
+     },
+     {
+      "k": "sun",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "declared"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The town gasped. Clear skies? Backwards means storm!",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.5,
+      "n": 9,
+      "act": "cower"
+     }
+    ],
+    "key": [
+     "backwards"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Umbrellas up! they shouted. Hurry! Take cover!",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.5,
+      "n": 8,
+      "act": "run"
+     }
+    ],
+    "key": [
+     "umbrellas"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "They spent the whole morning huddled under their umbrellas, shivering.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.5,
+      "n": 9,
+      "act": "cower"
+     }
+    ],
+    "key": [
+     "umbrellas"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The sky was perfectly, brilliantly clear.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "sun",
+      "x": 0.5,
+      "s": 1.5
+     },
+     {
+      "k": "cloud",
+      "x": 0.85
+     }
+    ],
+    "key": [
+     "brilliantly"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Not a cloud. Not a drop. Not a breeze.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "sun",
+      "x": 0.5
+     },
+     {
+      "k": "cloud",
+      "x": 0.9
+     }
+    ],
+    "key": [
+     "breeze"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The forecaster walked into the square, beaming.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "cheer"
+     },
+     {
+      "k": "crowd",
+      "x": 0.7,
+      "n": 6
+     }
+    ],
+    "key": [
+     "forecaster"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "I was right! he shouted. For the first time ever!",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "shouted"
+    ],
+    "cam": "right",
+    "card": {
+     "kind": "big",
+     "text": "RIGHT",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The crowd stared at him, wet from sweat, and speechless.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.7,
+      "n": 7,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "speechless"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Then one lone cloud drifted over, ashamed.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "cloud",
+      "x": 0.4,
+      "at": "@cloud"
+     },
+     {
+      "k": "man",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "drifted"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "And it rained on him, and only on him.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "cloud",
+      "x": 0.5
+     },
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "cower"
+     }
+    ],
+    "key": [
+     "rained"
+    ],
+    "cam": "left",
+    "card": {
+     "kind": "big",
+     "text": "SPLASH",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The kid laughed. So did everyone else.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.3,
+      "act": "cheer"
+     },
+     {
+      "k": "crowd",
+      "x": 0.7,
+      "n": 8,
+      "act": "cheer",
+      "at": "@everyone"
+     }
+    ],
+    "key": [
+     "everyone"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He stood there soaked to the bone, and finally smiled.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "finally"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Wrong again, he said, and the whole town cheered.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.5,
+      "n": 9,
+      "act": "cheer",
+      "at": "@town"
+     },
+     {
+      "k": "man",
+      "x": 0.25
+     }
+    ],
+    "key": [
+     "cheered"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Tomorrow, said the forecaster, there will definitely be fog.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "point"
+     },
+     {
+      "k": "cloud",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "forecaster"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Perfect, said the town. Bring the kites!",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.6,
+      "n": 8,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "perfect"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  }
+ ],
+ "youtube": {
+  "title": "The Forecaster Who Was Always Wrong",
+  "description": "A weather forecaster is wrong every single day, so the town learns to read his forecast backwards.",
+  "tags": [
+   "story",
+   "funny story",
+   "weather",
+   "forecast",
+   "rain",
+   "comedy",
+   "animated story",
+   "storytelling"
+  ],
+  "pinned_comment": "Who in your life is always wrong in a useful way?"
+ },
+ "tiktok": {
+  "caption": "Who in your life is always wrong in a useful way?",
+  "hashtags": [
+   "#story",
+   "#funnystory",
+   "#weather",
+   "#animatedstory",
+   "#tidalfolio"
+  ]
+ }
+}

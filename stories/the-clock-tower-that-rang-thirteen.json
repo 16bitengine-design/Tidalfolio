@@ -1,0 +1,753 @@
+{
+ "title": "The Clock Tower That Rang Thirteen",
+ "genre": "fairytale",
+ "hook": "THIRTEEN",
+ "description": "One noon the town clock rings thirteen times, and nobody knows what to do with the extra hour.",
+ "tags": [
+  "story",
+  "fairytale",
+  "clock",
+  "time",
+  "tower",
+  "animated story",
+  "storytelling"
+ ],
+ "hashtags": [
+  "#story",
+  "#fairytale",
+  "#clock",
+  "#animatedstory"
+ ],
+ "pinned_comment": "What would you do with one extra hour a day?",
+ "scenes": [
+  {
+   "narration": "Listen! A town kept time by one great clock on a tall tower.",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "clock",
+     "x": 0.5,
+     "s": 1.5,
+     "at": "@clock"
+    },
+    {
+     "k": "crowd",
+     "x": 0.85,
+     "n": 4
+    }
+   ],
+   "card": null,
+   "key": [
+    "listen"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "It rang the hour, and the town obeyed.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.5,
+     "n": 8
+    },
+    {
+     "k": "bell",
+     "x": 0.8
+    }
+   ],
+   "card": null,
+   "key": [
+    "obeyed"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "Bakers baked, workers worked, and nobody was ever late.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.6,
+     "n": 8,
+     "act": "run"
+    }
+   ],
+   "card": null,
+   "key": [
+    "workers"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "Then, one noon, the bell began to ring.",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "bell",
+     "x": 0.5,
+     "s": 1.4
+    }
+   ],
+   "card": {
+    "kind": "big",
+    "text": "BONG",
+    "size": 150
+   },
+   "key": [
+    "began"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "One. Two. Three. All the way to twelve.",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "bell",
+     "x": 0.5
+    },
+    {
+     "k": "clock",
+     "x": 0.85
+    }
+   ],
+   "card": null,
+   "key": [
+    "twelve"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "And then, impossibly, it rang a thirteenth!",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "bell",
+     "x": 0.5,
+     "s": 1.6
+    }
+   ],
+   "card": {
+    "kind": "big",
+    "text": "THIRTEEN",
+    "size": 150
+   },
+   "key": [
+    "impossibly"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "The town froze. Every head tilted slowly toward the tower.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.5,
+     "n": 9,
+     "act": "lean",
+     "at": "@town"
+    },
+    {
+     "k": "clock",
+     "x": 0.85
+    }
+   ],
+   "card": null,
+   "key": [
+    "tilted"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "Thirteen? gasped the mayor. That is not a time!",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "act": "cower"
+    },
+    {
+     "k": "crowd",
+     "x": 0.7,
+     "n": 6
+    }
+   ],
+   "card": null,
+   "key": [
+    "thirteen"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "He called the clockmaker, who ran in a panic.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "act": "talk"
+    },
+    {
+     "k": "woman",
+     "x": 0.7,
+     "act": "run"
+    }
+   ],
+   "card": null,
+   "key": [
+    "clockmaker"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "She climbed the tower stairs, step by creaking step.",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.4,
+     "act": "climb"
+    },
+    {
+     "k": "ladder",
+     "x": 0.7
+    }
+   ],
+   "card": null,
+   "key": [
+    "creaking"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "Inside, the gears turned, smooth and silent and perfect.",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "clock",
+     "x": 0.5,
+     "s": 1.6
+    }
+   ],
+   "card": null,
+   "key": [
+    "perfect"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "She found no fault. She found only a nest.",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.3,
+     "act": "lean"
+    },
+    {
+     "k": "bird",
+     "x": 0.7
+    }
+   ],
+   "card": null,
+   "key": [
+    "found"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "A bird had built a nest inside the bell.",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "bird",
+     "x": 0.5,
+     "s": 1.4
+    },
+    {
+     "k": "bell",
+     "x": 0.8,
+     "at": "@bell"
+    }
+   ],
+   "card": null,
+   "key": [
+    "inside"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "Each time it rang, her eggs rattled and rang too.",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "bird",
+     "x": 0.5
+    },
+    {
+     "k": "star",
+     "x": 0.8
+    }
+   ],
+   "card": null,
+   "key": [
+    "rattled"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "The clockmaker carried the nest down, gently.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.4,
+     "act": "reach"
+    },
+    {
+     "k": "bird",
+     "x": 0.7
+    }
+   ],
+   "card": null,
+   "key": [
+    "clockmaker"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "The mayor sighed. Good. Now we can fix the bell.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.3,
+     "act": "talk"
+    },
+    {
+     "k": "bell",
+     "x": 0.75,
+     "at": "@bell"
+    }
+   ],
+   "card": null,
+   "key": [
+    "sighed"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "But that afternoon, something strange happened.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "clock",
+     "x": 0.5
+    }
+   ],
+   "card": null,
+   "key": [
+    "afternoon"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "The town had one hour with nothing to do.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.5,
+     "n": 8,
+     "act": "stand"
+    }
+   ],
+   "card": null,
+   "key": [
+    "nothing"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "The bakers stepped out of their shops.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.4,
+     "n": 5,
+     "act": "stand"
+    },
+    {
+     "k": "door",
+     "x": 0.8
+    }
+   ],
+   "card": null,
+   "key": [
+    "stepped"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "The workers dropped their tools and looked around, blinking.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.6,
+     "n": 7,
+     "act": "lean"
+    }
+   ],
+   "card": null,
+   "key": [
+    "blinking"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "A kid found his grandmother on a bench.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "kid",
+     "x": 0.3,
+     "act": "run"
+    },
+    {
+     "k": "woman",
+     "x": 0.7,
+     "act": "stand"
+    }
+   ],
+   "card": null,
+   "key": [
+    "grandmother"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "They had not talked in a whole year, not once.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "kid",
+     "x": 0.4,
+     "act": "talk"
+    },
+    {
+     "k": "woman",
+     "x": 0.6,
+     "act": "talk"
+    }
+   ],
+   "card": null,
+   "key": [
+    "talked"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "Neighbors waved. Dogs chased kids. Kites went up.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "dog",
+     "x": 0.3,
+     "act": "run",
+     "at": "@dogs"
+    },
+    {
+     "k": "kid",
+     "x": 0.6,
+     "act": "run"
+    },
+    {
+     "k": "bird",
+     "x": 0.85
+    }
+   ],
+   "card": null,
+   "key": [
+    "neighbors"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "Somebody laughed so hard that they forgot why.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.5,
+     "act": "cheer"
+    }
+   ],
+   "card": null,
+   "key": [
+    "somebody"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "That night, the mayor stared at his watch.",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.4,
+     "act": "lean"
+    },
+    {
+     "k": "clock",
+     "x": 0.75
+    }
+   ],
+   "card": null,
+   "key": [
+    "stared"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "He had not felt so rested in years.",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "man",
+     "x": 0.5,
+     "act": "cheer"
+    }
+   ],
+   "card": null,
+   "key": [
+    "rested"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "Next noon, the town gathered beneath the tower.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.5,
+     "n": 9,
+     "at": "@town"
+    },
+    {
+     "k": "clock",
+     "x": 0.85
+    }
+   ],
+   "card": null,
+   "key": [
+    "gathered"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "The bell rang. Twelve times. Just twelve.",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "bell",
+     "x": 0.5,
+     "at": "@bell"
+    },
+    {
+     "k": "clock",
+     "x": 0.85
+    }
+   ],
+   "card": null,
+   "key": [
+    "twelve"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "Nobody moved. Nobody breathed. Everyone waited, hearts thumping.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.5,
+     "n": 9,
+     "act": "lean"
+    }
+   ],
+   "card": null,
+   "key": [
+    "breathed"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "Silence. Then, a soft voice from the tower.",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.3,
+     "act": "point"
+    },
+    {
+     "k": "bell",
+     "x": 0.7
+    }
+   ],
+   "card": null,
+   "key": [
+    "silence"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "Ring it again, said the whole town at once!",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.5,
+     "n": 9,
+     "act": "cheer"
+    }
+   ],
+   "card": {
+    "kind": "big",
+    "text": "RING IT",
+    "size": 150
+   },
+   "key": [
+    "again"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "The clockmaker grinned and tied a long string to the bell.",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.4,
+     "act": "reach"
+    },
+    {
+     "k": "bell",
+     "x": 0.7,
+     "at": "@bell"
+    }
+   ],
+   "card": null,
+   "key": [
+    "clockmaker"
+   ],
+   "cam": "hold"
+  },
+  {
+   "narration": "She pulled it once. Thirteen! Thirteen! Thirteen, all over again!",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "woman",
+     "x": 0.3,
+     "act": "cheer"
+    },
+    {
+     "k": "bell",
+     "x": 0.7
+    }
+   ],
+   "card": null,
+   "key": [
+    "thirteen"
+   ],
+   "cam": "left"
+  },
+  {
+   "narration": "A free hour, every single day, rang out for all.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.5,
+     "n": 9,
+     "act": "cheer"
+    },
+    {
+     "k": "clock",
+     "x": 0.85
+    }
+   ],
+   "card": null,
+   "key": [
+    "single"
+   ],
+   "cam": "pull"
+  },
+  {
+   "narration": "Nobody could say who had loved it the most.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "kid",
+     "x": 0.3,
+     "act": "cheer"
+    },
+    {
+     "k": "woman",
+     "x": 0.7,
+     "act": "cheer"
+    }
+   ],
+   "card": null,
+   "key": [
+    "nobody"
+   ],
+   "cam": "right"
+  },
+  {
+   "narration": "The town stopped being late, because it stopped rushing.",
+   "set": "alley",
+   "cast": [
+    {
+     "k": "crowd",
+     "x": 0.5,
+     "n": 8,
+     "act": "stand"
+    }
+   ],
+   "card": null,
+   "key": [
+    "stopped"
+   ],
+   "cam": "push"
+  },
+  {
+   "narration": "And somewhere in the tower, a bird sat listening.",
+   "set": "tower",
+   "cast": [
+    {
+     "k": "bird",
+     "x": 0.4,
+     "at": "@bird"
+    },
+    {
+     "k": "bell",
+     "x": 0.7
+    }
+   ],
+   "card": null,
+   "key": [
+    "somewhere"
+   ],
+   "cam": "hold"
+  }
+ ],
+ "needs_time": false
+}

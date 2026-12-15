@@ -1,0 +1,820 @@
+{
+ "engine": "puppet",
+ "look": "noir",
+ "slug": "054-the-dog-that-truly-ate-the-homework",
+ "title": "The Dog That Truly Ate the Homework",
+ "short_title": "The Dog That Truly Ate the Homework",
+ "series_part": {
+  "story": "The Dog That Truly Ate the Homework",
+  "part": 1,
+  "of": 1
+ },
+ "thumbnail_scene": 3,
+ "thumbnail_hook": "NOBODY BELIEVES THE DOG",
+ "voice": {
+  "kokoro": "tidal",
+  "profile": "thunder"
+ },
+ "theme": "nursery",
+ "genre": "comic",
+ "palette": "teal",
+ "scenes": [
+  {
+   "narration": "Listen! A schoolkid finished her homework.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.3,
+      "act": "cheer"
+     },
+     {
+      "k": "book",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "schoolkid"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Perfect pages. Not one blot. Not one crossing out. Not one mistake.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "book",
+      "x": 0.5,
+      "s": 1.3
+     }
+    ],
+    "key": [
+     "crossing"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "She set it on the table and went to bed.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "table",
+      "x": 0.4
+     },
+     {
+      "k": "bed",
+      "x": 0.8,
+      "at": "@bed"
+     }
+    ],
+    "key": [
+     "table"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "In the dark of night, the dog crept in on tiptoe.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "dog",
+      "x": 0.4,
+      "at": "@dog"
+     },
+     {
+      "k": "moon",
+      "x": 0.8
+     }
+    ],
+    "key": [
+     "tiptoe"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Crunch, crunch, crunch! Every single page was gone.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "dog",
+      "x": 0.4
+     },
+     {
+      "k": "table",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "crunch"
+    ],
+    "cam": "right",
+    "card": {
+     "kind": "big",
+     "text": "CRUNCH",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Morning came. The kid gasped. Only crumbs remained!",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.3,
+      "act": "cower"
+     },
+     {
+      "k": "loaf",
+      "x": 0.7,
+      "at": "@crumbs"
+     }
+    ],
+    "key": [
+     "remained"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "She ran to class, clutching a soggy corner.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.3,
+      "act": "run"
+     },
+     {
+      "k": "book",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "clutching"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The dog ate my homework, she told the teacher.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.3,
+      "act": "talk"
+     },
+     {
+      "k": "man",
+      "x": 0.6,
+      "act": "stand"
+     },
+     {
+      "k": "dog",
+      "x": 0.85,
+      "at": "@dog"
+     }
+    ],
+    "key": [
+     "homework"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The teacher folded his arms and said, sure, and I am a clown.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.6,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "teacher"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "It is true! she cried. Truly, honestly, deeply true!",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.5,
+      "act": "point"
+     }
+    ],
+    "key": [
+     "honestly"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Every kid in class rolled their eyes.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.5,
+      "n": 7
+     },
+     {
+      "k": "eye",
+      "x": 0.85,
+      "at": "@eyes"
+     }
+    ],
+    "key": [
+     "rolled"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Somebody snorted. Somebody snickered. Somebody barked, just to be funny.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.5,
+      "n": 8,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "snickered"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Bring the dog, said the teacher. Prove it.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "point"
+     },
+     {
+      "k": "dog",
+      "x": 0.8,
+      "at": "@dog"
+     }
+    ],
+    "key": [
+     "teacher"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "So she ran home and fetched him, panting.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.3,
+      "act": "run"
+     },
+     {
+      "k": "dog",
+      "x": 0.7,
+      "act": "run"
+     }
+    ],
+    "key": [
+     "fetched"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The dog sat in the classroom, looking proud and very sleepy.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "dog",
+      "x": 0.5
+     },
+     {
+      "k": "crowd",
+      "x": 0.8,
+      "n": 4
+     }
+    ],
+    "key": [
+     "classroom"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "First test! The teacher held up a page.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "reach"
+     },
+     {
+      "k": "book",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "teacher"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Does the dog like paper? he asked, with a smirk.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "talk"
+     },
+     {
+      "k": "dog",
+      "x": 0.7,
+      "at": "@dog"
+     }
+    ],
+    "key": [
+     "paper"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The dog sniffed the page and walked away.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "dog",
+      "x": 0.5,
+      "act": "run"
+     }
+    ],
+    "key": [
+     "sniffed"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "See? said the teacher. He does not like paper.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "point"
+     }
+    ],
+    "key": [
+     "teacher"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Second test! The teacher held up a different page.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "reach"
+     },
+     {
+      "k": "book",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "different"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The dog yawned, rolled over, and went straight to sleep.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "dog",
+      "x": 0.5,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "straight"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The kids giggled loudly. The poor kid wept.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.7,
+      "n": 7,
+      "act": "cheer"
+     },
+     {
+      "k": "kid",
+      "x": 0.25,
+      "act": "slump"
+     }
+    ],
+    "key": [
+     "giggled"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Then the dog sat up, looking sick.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "dog",
+      "x": 0.5,
+      "act": "cower"
+     }
+    ],
+    "key": [
+     "looking"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He coughed once. He coughed twice.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "dog",
+      "x": 0.5,
+      "act": "cower"
+     }
+    ],
+    "key": [
+     "coughed"
+    ],
+    "cam": "pull",
+    "card": {
+     "kind": "big",
+     "text": "COUGH",
+     "size": 150
+    }
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Out came a perfect ball of paper!",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "dog",
+      "x": 0.4
+     },
+     {
+      "k": "book",
+      "x": 0.7,
+      "s": 1.2
+     }
+    ],
+    "key": [
+     "perfect"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The kid unrolled it, page by page.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.3,
+      "act": "reach"
+     },
+     {
+      "k": "book",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "unrolled"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "It was soggy and smelly, but every sum was there.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "book",
+      "x": 0.5,
+      "s": 1.5
+     }
+    ],
+    "key": [
+     "smelly"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Even the long division. Even the tricky one with the fractions.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "book",
+      "x": 0.5,
+      "s": 1.3
+     }
+    ],
+    "key": [
+     "fractions"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The teacher read it slowly, then scratched his head.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.4,
+      "act": "lean"
+     },
+     {
+      "k": "book",
+      "x": 0.75
+     }
+    ],
+    "key": [
+     "scratched"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "Every answer was right. Even the hard one!",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "answer"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The classroom burst into cheers for the dog, and the dog bowed.",
+   "noir": {
+    "set": "tower",
+    "cast": [
+     {
+      "k": "crowd",
+      "x": 0.5,
+      "n": 9,
+      "act": "cheer"
+     },
+     {
+      "k": "dog",
+      "x": 0.2,
+      "at": "@dog"
+     }
+    ],
+    "key": [
+     "classroom"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The teacher gave the kid full marks.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "talk"
+     },
+     {
+      "k": "kid",
+      "x": 0.7,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "teacher"
+    ],
+    "cam": "hold"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "And he gave the dog a gold star.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.3,
+      "act": "reach"
+     },
+     {
+      "k": "star",
+      "x": 0.7,
+      "at": "@star"
+     },
+     {
+      "k": "dog",
+      "x": 0.9,
+      "at": "@dog"
+     }
+    ],
+    "key": [
+     "gave"
+    ],
+    "cam": "left"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The next day, the kid handed in homework early, with a salute.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.3,
+      "act": "reach"
+     },
+     {
+      "k": "man",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "homework"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "The dog handed in nothing. He ate the star.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "dog",
+      "x": 0.5
+     },
+     {
+      "k": "star",
+      "x": 0.3,
+      "at": "@star"
+     }
+    ],
+    "key": [
+     "nothing"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "But the teacher did not mind a bit.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "stand"
+     }
+    ],
+    "key": [
+     "teacher"
+    ],
+    "cam": "push"
+   },
+   "tone": "tense"
+  }
+ ],
+ "youtube": {
+  "title": "The Dog That Truly Ate the Homework",
+  "description": "For once, the dog really did eat the homework. Proving it takes the whole classroom.",
+  "tags": [
+   "story",
+   "funny story",
+   "school",
+   "homework",
+   "dog",
+   "comedy",
+   "animated story",
+   "storytelling"
+  ],
+  "pinned_comment": "What is the most unbelievable true excuse you ever gave?"
+ },
+ "tiktok": {
+  "caption": "What is the most unbelievable true excuse you ever gave?",
+  "hashtags": [
+   "#story",
+   "#funnystory",
+   "#school",
+   "#animatedstory",
+   "#tidalfolio"
+  ]
+ }
+}
