@@ -584,6 +584,28 @@
    "tone": "tense"
   },
   {
+   "narration": "Mina clapped. The cat blinked once, which was progress.",
+   "noir": {
+    "set": "office",
+    "cast": [
+     {
+      "k": "kid",
+      "x": 0.3,
+      "act": "cheer"
+     },
+     {
+      "k": "cat",
+      "x": 0.7
+     }
+    ],
+    "key": [
+     "progress"
+    ],
+    "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
    "narration": "Then, one stormy night, someone pounded on the door!",
    "noir": {
     "set": "alley",
@@ -678,6 +700,24 @@
    "tone": "tense"
   },
   {
+   "narration": "Thunder rolled across the sky, and Gerald glowed.",
+   "noir": {
+    "set": "void",
+    "cast": [
+     {
+      "k": "ghost",
+      "x": 0.5,
+      "act": "cheer"
+     }
+    ],
+    "key": [
+     "glowed"
+    ],
+    "cam": "pull"
+   },
+   "tone": "tense"
+  },
+  {
    "narration": "BOO, said Gerald. Very low. No sorry.",
    "noir": {
     "set": "void",
@@ -717,6 +757,24 @@
      "ran"
     ],
     "cam": "right"
+   },
+   "tone": "tense"
+  },
+  {
+   "narration": "He is probably still running.",
+   "noir": {
+    "set": "alley",
+    "cast": [
+     {
+      "k": "man",
+      "x": 0.5,
+      "act": "run"
+     }
+    ],
+    "key": [
+     "running"
+    ],
+    "cam": "left"
    },
    "tone": "tense"
   },

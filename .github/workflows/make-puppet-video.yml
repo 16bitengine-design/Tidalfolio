@@ -148,7 +148,7 @@ jobs:
           git config user.name "tidalfolio-bot"
           git config user.email "actions@users.noreply.github.com"
           git add done-puppet.txt queue-puppet.txt scripts ideas.txt
-          for f in metrics insights.md; do [ -e "$f" ] && git add "$f"; done
+          for f in metrics insights.md blocked-puppet.txt; do [ -e "$f" ] && git add "$f"; done
           git diff --cached --quiet && exit 0
           git commit -m "Update puppet queue"
           for i in 1 2 3 4 5; do
