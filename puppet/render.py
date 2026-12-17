@@ -27,6 +27,11 @@ OUT_W, OUT_H = 720, 1280
 MIN_LEN, MAX_LEN = 90.0, 210.0       # the channel rule: every video runs 90 to 210 seconds (like the reference stories)
 LEAD, TAIL, END_CARD = 0.12, 0.3, dsl.END_SEC  # silence before the line, after it, and the closing title card (short: pictures run back to back, no dead air)
 
+class LengthError(SystemExit):
+    """The finished narration is outside MIN_LEN to MAX_LEN. A SystemExit, so a direct render still stops with this message;
+    puppet_render.py --next catches it to set the script aside and carry on with the next one in the queue."""
+
+
 FADE_OUT = 0.7  # seconds of fade to black at the very end
 _JOB = {}      # shared with the worker processes (they are forked after this is filled in)
 
@@ -292,8 +297,8 @@ def render_script(script_path, dry=False, workers=None):
     total = plan_timing(scenes)
     print(f"      total runtime: {total:.1f}s", flush=True)
     if not dry and not (MIN_LEN <= total <= MAX_LEN):
-        sys.exit(f"Video would be {total:.1f}s but every video must run {MIN_LEN:.0f} to {MAX_LEN:.0f} s. "
-                 "Nothing was rendered. Shorten or lengthen the narration (or split a very long story into parts).")
+        raise LengthError(f"Video would be {total:.1f}s but every video must run {MIN_LEN:.0f} to {MAX_LEN:.0f} s. "
+                          "Nothing was rendered. Shorten or lengthen the narration (or split a very long story into parts).")
 
     nt = narration_time(scenes)
     print("[2/5] painting the worlds", flush=True)

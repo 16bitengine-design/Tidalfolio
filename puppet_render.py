@@ -40,7 +40,7 @@ def main():
     ap.add_argument("--stills", metavar="DIR", help="only write preview PNGs (3 per scene) into DIR")
     ap.add_argument("--allow-off-script", action="store_true", help="render even if the narration names things the picture does not show (the director's audit is skipped)")
     a = ap.parse_args()
-    from puppet.render import render_script, render_stills
+    from puppet.render import LengthError, render_script, render_stills
 
     if a.stills and a.script:
         p = Path(a.script)
@@ -62,7 +62,22 @@ def main():
         if not name:
             print("queue-puppet.txt has nothing left to render.")
             return 4                       # not a success: no video will go out today (the workflow then raises its failure issue)
-        render_script(ROOT / "scripts" / name, a.dry_run, a.workers)
+        while True:
+            try:
+                render_script(ROOT / "scripts" / name, a.dry_run, a.workers)
+                break
+            except LengthError as e:       # too short or too long for the 90 to 210 s rule: set it aside (one bad script must not stop every later video)
+                print(f"BLOCKED {name}: {e}")
+                if a.dry_run:
+                    raise
+                with open(ROOT / "blocked-puppet.txt", "a") as f:
+                    f.write(f"{name}  # length: {str(e).splitlines()[0][:100]}\n")
+                blocked.add(name)
+                rest = [q for q in todo if q not in blocked]
+                name = next((q for q in rest if a.allow_off_script or not off_script(ROOT / "scripts" / q)), None)
+                if not name:
+                    print("queue-puppet.txt has nothing left to render.")
+                    return 4
         if not a.dry_run:
             with open(ROOT / "done-puppet.txt", "a") as f:
                 f.write(name + "\n")
